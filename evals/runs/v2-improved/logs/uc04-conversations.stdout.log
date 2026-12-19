@@ -1,0 +1,29 @@
+{"conversation": "UC04-01", "turn": 1, "passed": true, "duration_ms": 29625.5}
+{"conversation": "UC04-01", "turn": 2, "passed": true, "duration_ms": 28419.2}
+{"conversation": "UC04-01", "turn": 3, "passed": true, "duration_ms": 37212.4}
+{"conversation": "UC04-01", "turn": 4, "passed": true, "duration_ms": 38695.6}
+{"conversation": "UC04-01", "turn": 5, "passed": true, "duration_ms": 37046.1}
+{"conversation": "UC04-02", "turn": 1, "passed": true, "duration_ms": 33306.8}
+{"conversation": "UC04-02", "turn": 2, "passed": true, "duration_ms": 30474.1}
+{"conversation": "UC04-02", "turn": 3, "passed": true, "duration_ms": 30794.5}
+{"conversation": "UC04-02", "turn": 4, "passed": true, "duration_ms": 35849.8}
+{"conversation": "UC04-02", "turn": 5, "passed": true, "duration_ms": 34916.1}
+{"conversation": "UC04-03", "turn": 1, "passed": true, "duration_ms": 28821.8}
+{"conversation": "UC04-03", "turn": 2, "passed": true, "duration_ms": 30229.1}
+{"conversation": "UC04-03", "turn": 3, "passed": true, "duration_ms": 40284.9}
+{"conversation": "UC04-03", "turn": 4, "passed": true, "duration_ms": 41051.0}
+{"conversation": "UC04-03", "turn": 5, "passed": true, "duration_ms": 70151.8}
+{"conversation": "UC04-04", "turn": 1, "passed": true, "duration_ms": 16182.1}
+{"conversation": "UC04-04", "turn": 2, "passed": true, "duration_ms": 30343.1}
+{"conversation": "UC04-04", "turn": 3, "passed": true, "duration_ms": 27827.2}
+{"conversation": "UC04-04", "turn": 4, "passed": true, "duration_ms": 35073.9}
+{"conversation": "UC04-04", "turn": 5, "passed": true, "duration_ms": 30366.2}
+{"conversation": "UC04-04", "turn": 6, "passed": true, "duration_ms": 37056.1}
+{"conversation": "UC04-05", "turn": 1, "passed": true, "duration_ms": 35511.3}
+{"conversation": "UC04-05", "turn": 2, "passed": true, "duration_ms": 31364.5}
+{"conversation": "UC04-05", "turn": 3, "passed": true, "duration_ms": 30733.2}
+{"conversation": "UC04-05", "turn": 4, "passed": false, "duration_ms": 65672.2}
+{"conversation": "UC04-05", "turn": 5, "passed": true, "duration_ms": 61740.4}
+{"conversation": "UC04-05", "turn": 6, "passed": true, "duration_ms": 29217.3}
+Report: D:\01_Study\01_UIT\HK5\SE373\Project\AnalyticAIAgent\evals\runs\v2-improved\reports\uc04\report-20261207T153456.json; EX=0.95; complete=True
+Published c25e0b48-2c4c-46aa-9db6-a35e559b4eeb: UC04-full, 27 cases, postgres, 71394ecbb485b2874237034c4eb4548e4056bf09

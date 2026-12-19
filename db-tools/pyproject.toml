@@ -1,0 +1,15 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "analytics-db-tools"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["pydantic>=2.10,<3", "psycopg[binary]>=3.2,<4", "sqlglot>=27,<29", "PyYAML>=6,<7", "mcp>=1.9,<2", "jsonschema>=4.20,<5", "python-dotenv>=1.0,<2"]
+
+[project.scripts]
+analytics-db-tools = "analytics_db_tools.mcp_server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/analytics_db_tools"]

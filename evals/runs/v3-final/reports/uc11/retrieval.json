@@ -1,0 +1,175 @@
+{
+  "mode": "retrieval",
+  "snapshot": "release_70efe56f29044f7f9184fa97c2b9adae",
+  "case_version": "uc11-v1",
+  "coverage": "11/11",
+  "recall_at_5": 1.0,
+  "passed_cases": 11,
+  "median_latency_ms": 759,
+  "model_token_totals": null,
+  "measured_model_cases": 0,
+  "model_cost_usd": null,
+  "priced_model_cases": 0,
+  "passed": true,
+  "cases": [
+    {
+      "id": "event-01",
+      "status": "passed",
+      "checks": {
+        "recall": true
+      },
+      "recall_at_5": 1.0,
+      "retrieved": [
+        "EV001",
+        "EV003"
+      ],
+      "trace": [],
+      "trace_truncated": false,
+      "latency_ms": 922
+    },
+    {
+      "id": "event-02",
+      "status": "passed",
+      "checks": {
+        "recall": true
+      },
+      "recall_at_5": 1.0,
+      "retrieved": [
+        "EV001"
+      ],
+      "trace": [],
+      "trace_truncated": false,
+      "latency_ms": 885
+    },
+    {
+      "id": "event-03",
+      "status": "passed",
+      "checks": {
+        "recall": true
+      },
+      "recall_at_5": 1.0,
+      "retrieved": [
+        "EV001"
+      ],
+      "trace": [],
+      "trace_truncated": false,
+      "latency_ms": 804
+    },
+    {
+      "id": "event-04",
+      "status": "passed",
+      "checks": {
+        "recall": true
+      },
+      "recall_at_5": 1.0,
+      "retrieved": [
+        "EV002",
+        "EV001",
+        "EV003"
+      ],
+      "trace": [],
+      "trace_truncated": false,
+      "latency_ms": 796
+    },
+    {
+      "id": "event-05",
+      "status": "passed",
+      "checks": {
+        "recall": true
+      },
+      "recall_at_5": 1.0,
+      "retrieved": [
+        "EV002"
+      ],
+      "trace": [],
+      "trace_truncated": false,
+      "latency_ms": 697
+    },
+    {
+      "id": "event-06",
+      "status": "passed",
+      "checks": {
+        "recall": true
+      },
+      "recall_at_5": 1.0,
+      "retrieved": [
+        "EV002"
+      ],
+      "trace": [],
+      "trace_truncated": false,
+      "latency_ms": 714
+    },
+    {
+      "id": "event-07",
+      "status": "passed",
+      "checks": {
+        "recall": true
+      },
+      "recall_at_5": 1.0,
+      "retrieved": [
+        "EV003",
+        "EV001",
+        "EV002"
+      ],
+      "trace": [],
+      "trace_truncated": false,
+      "latency_ms": 743
+    },
+    {
+      "id": "event-08",
+      "status": "passed",
+      "checks": {
+        "recall": true
+      },
+      "recall_at_5": 1.0,
+      "retrieved": [
+        "EV003"
+      ],
+      "trace": [],
+      "trace_truncated": false,
+      "latency_ms": 807
+    },
+    {
+      "id": "event-09",
+      "status": "passed",
+      "checks": {
+        "recall": true
+      },
+      "recall_at_5": 1.0,
+      "retrieved": [
+        "EV003"
+      ],
+      "trace": [],
+      "trace_truncated": false,
+      "latency_ms": 705
+    },
+    {
+      "id": "event-10",
+      "status": "passed",
+      "checks": {
+        "recall": true
+      },
+      "recall_at_5": 1.0,
+      "retrieved": [
+        "EV003",
+        "EV002",
+        "EV001"
+      ],
+      "trace": [],
+      "trace_truncated": false,
+      "latency_ms": 759
+    },
+    {
+      "id": "event-empty",
+      "status": "passed",
+      "checks": {
+        "recall": true
+      },
+      "recall_at_5": null,
+      "retrieved": [],
+      "trace": [],
+      "trace_truncated": false,
+      "latency_ms": 108
+    }
+  ]
+}

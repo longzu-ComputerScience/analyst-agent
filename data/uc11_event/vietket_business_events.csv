@@ -1,0 +1,4 @@
+﻿event_id,event_date,event_name,event_description,event_type,region_id,channel_id,promotion_id
+EV001,2026-06-01,Điều chỉnh vận hành gian hàng mùa hè,Thay đổi vận hành gian hàng trong tháng 6.,operation,TRUNG,CH001,
+EV002,2026-07-01,Chiến dịch khuyến mãi tháng 7,Chương trình khuyến mãi trên kênh bán trực tuyến trong tháng 7.,promotion,NAM,CH003,PRM002
+EV003,2026-08-01,Sự cố giao vận mùa mưa,Một số đơn hàng gặp sự cố vận chuyển trong tháng 8.,logistics,BAC,CH002,

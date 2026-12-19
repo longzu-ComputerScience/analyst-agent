@@ -1,0 +1,100 @@
+{
+  "mode": "offline",
+  "snapshot": "offline-synthetic-v1",
+  "case_version": "uc11-v1",
+  "coverage": "5/5",
+  "recall_at_5": null,
+  "passed_cases": 5,
+  "median_latency_ms": 16,
+  "model_token_totals": null,
+  "measured_model_cases": 0,
+  "model_cost_usd": null,
+  "priced_model_cases": 0,
+  "passed": true,
+  "cases": [
+    {
+      "id": "normal",
+      "status": "passed",
+      "checks": {
+        "schema": true,
+        "gold": true,
+        "replay": true,
+        "scope": true,
+        "period": true,
+        "events": true,
+        "no_event_note": true,
+        "html": true
+      },
+      "latency_ms": 16
+    },
+    {
+      "id": "promotion",
+      "status": "passed",
+      "checks": {
+        "schema": true,
+        "gold": true,
+        "replay": true,
+        "scope": true,
+        "period": true,
+        "events": true,
+        "no_event_note": true,
+        "html": true,
+        "html_escape": true,
+        "repairs": true,
+        "repair_limit": true,
+        "invalid_schema": true
+      },
+      "latency_ms": 24
+    },
+    {
+      "id": "unexplained",
+      "status": "passed",
+      "checks": {
+        "schema": true,
+        "gold": true,
+        "replay": true,
+        "scope": true,
+        "period": true,
+        "events": true,
+        "no_event_note": true,
+        "html": true
+      },
+      "latency_ms": 12
+    },
+    {
+      "id": "partial",
+      "status": "passed",
+      "checks": {
+        "schema": true,
+        "gold": true,
+        "replay": true,
+        "scope": true,
+        "period": true,
+        "events": true,
+        "no_event_note": true,
+        "html": true,
+        "coverage": true
+      },
+      "latency_ms": 12
+    },
+    {
+      "id": "regional",
+      "status": "passed",
+      "checks": {
+        "schema": true,
+        "gold": true,
+        "replay": true,
+        "scope": true,
+        "period": true,
+        "events": true,
+        "no_event_note": true,
+        "html": true,
+        "html_escape": true,
+        "scope_denied": true,
+        "wrong_scope_same_replay": true,
+        "wrong_gold_same_replay": true
+      },
+      "latency_ms": 18
+    }
+  ]
+}

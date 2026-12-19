@@ -1,0 +1,11 @@
+E1  PASS scenario           completed         q=7  channel=CH001 × category=Đồ gia dụng
+E2  PASS scenario           completed         q=7  channel=CH003 × promotion=PRM002
+E3  PASS scenario           completed         q=6  metric=refund × channel=CH002 × order_status=returned
+E4  PASS false_premise      premise_false     q=1  
+E5  PASS resume             completed         q=6  metric=refund × channel=CH002 × order_status=returned
+E6  PASS edit_plan          completed         q=5  channel=CH003 × category=Sức khỏe và làm đẹp
+E7  PASS step_failure       completed         q=9  category=Đồng hồ và quà tặng
+E8  PASS limit              limit_reached     q=3  channel=CH001
+E9  PASS incomplete_period  incomplete_period q=1  
+{"root_cause_found": "3/3", "scenarios_threshold_met": true, "reconciliation_all_passed": true, "other_cases_passed": "6/6"}
+Published f576d57a-ce5b-49d0-987b-ffabf7d9f62d: UC05-full, 9 cases, postgres, unknown

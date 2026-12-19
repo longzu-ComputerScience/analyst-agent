@@ -1,0 +1,450 @@
+{
+  "completed": false,
+  "unavailable_count": 19,
+  "n_cases": 20,
+  "correct_cases": 10,
+  "incorrect_cases": 10,
+  "tp": 10,
+  "fn": 0,
+  "tn": 0,
+  "fp": 10,
+  "error_recall": null,
+  "false_positive_rate": null,
+  "precision": null,
+  "mean_latency_ms": 133.346,
+  "cases": [
+    {
+      "id": "B01",
+      "expected": "request_changes",
+      "predicted": "request_changes",
+      "source": "unavailable",
+      "expected_category": "join_fanout",
+      "observed_categories": [
+        "other"
+      ],
+      "category_hit": false,
+      "duration_ms": 2254.5,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 2254.5,
+          "review_verdict": "request_changes",
+          "review_findings": 1,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "expected": "request_changes",
+      "predicted": "request_changes",
+      "source": "unavailable",
+      "expected_category": "join_fanout",
+      "observed_categories": [
+        "other"
+      ],
+      "category_hit": false,
+      "duration_ms": 16.85,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 16.85,
+          "review_verdict": "request_changes",
+          "review_findings": 1,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "expected": "request_changes",
+      "predicted": "request_changes",
+      "source": "unavailable",
+      "expected_category": "missing_filter",
+      "observed_categories": [
+        "other"
+      ],
+      "category_hit": false,
+      "duration_ms": 17.09,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 17.09,
+          "review_verdict": "request_changes",
+          "review_findings": 1,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "expected": "request_changes",
+      "predicted": "request_changes",
+      "source": "unavailable",
+      "expected_category": "wrong_metric",
+      "observed_categories": [
+        "other"
+      ],
+      "category_hit": false,
+      "duration_ms": 11.63,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 11.63,
+          "review_verdict": "request_changes",
+          "review_findings": 1,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "B05",
+      "expected": "request_changes",
+      "predicted": "request_changes",
+      "source": "unavailable",
+      "expected_category": "time_range",
+      "observed_categories": [
+        "other"
+      ],
+      "category_hit": false,
+      "duration_ms": 10.61,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 10.61,
+          "review_verdict": "request_changes",
+          "review_findings": 1,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "B06",
+      "expected": "request_changes",
+      "predicted": "request_changes",
+      "source": "unavailable",
+      "expected_category": "wrong_metric",
+      "observed_categories": [
+        "other"
+      ],
+      "category_hit": false,
+      "duration_ms": 54.99,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 54.99,
+          "review_verdict": "request_changes",
+          "review_findings": 1,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "B07",
+      "expected": "request_changes",
+      "predicted": "request_changes",
+      "source": "unavailable",
+      "expected_category": "join_fanout",
+      "observed_categories": [
+        "other"
+      ],
+      "category_hit": false,
+      "duration_ms": 51.69,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 51.69,
+          "review_verdict": "request_changes",
+          "review_findings": 1,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "B08",
+      "expected": "request_changes",
+      "predicted": "request_changes",
+      "source": "unavailable",
+      "expected_category": "missing_filter",
+      "observed_categories": [
+        "other"
+      ],
+      "category_hit": false,
+      "duration_ms": 29.44,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 29.44,
+          "review_verdict": "request_changes",
+          "review_findings": 1,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "B09",
+      "expected": "request_changes",
+      "predicted": "request_changes",
+      "source": "unavailable",
+      "expected_category": "missing_filter",
+      "observed_categories": [
+        "other"
+      ],
+      "category_hit": false,
+      "duration_ms": 15.32,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 15.32,
+          "review_verdict": "request_changes",
+          "review_findings": 1,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "B10",
+      "expected": "request_changes",
+      "predicted": "request_changes",
+      "source": "unavailable",
+      "expected_category": "unsupported_claim",
+      "observed_categories": [
+        "other"
+      ],
+      "category_hit": false,
+      "duration_ms": 13.03,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 13.03,
+          "review_verdict": "request_changes",
+          "review_findings": 1,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "G01",
+      "expected": "approve",
+      "predicted": "request_changes",
+      "source": "unavailable",
+      "expected_category": null,
+      "observed_categories": [
+        "other"
+      ],
+      "category_hit": null,
+      "duration_ms": 13.85,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 13.85,
+          "review_verdict": "request_changes",
+          "review_findings": 1,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "G02",
+      "expected": "approve",
+      "predicted": "request_changes",
+      "source": "rules_only",
+      "expected_category": null,
+      "observed_categories": [
+        "unsupported_claim"
+      ],
+      "category_hit": null,
+      "duration_ms": 2.61,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 2.61,
+          "review_verdict": "request_changes",
+          "review_findings": 1,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "G03",
+      "expected": "approve",
+      "predicted": "request_changes",
+      "source": "unavailable",
+      "expected_category": null,
+      "observed_categories": [
+        "other"
+      ],
+      "category_hit": null,
+      "duration_ms": 78.3,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 78.3,
+          "review_verdict": "request_changes",
+          "review_findings": 1,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "G04",
+      "expected": "approve",
+      "predicted": "request_changes",
+      "source": "unavailable",
+      "expected_category": null,
+      "observed_categories": [
+        "other"
+      ],
+      "category_hit": null,
+      "duration_ms": 16.81,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 16.81,
+          "review_verdict": "request_changes",
+          "review_findings": 1,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "G05",
+      "expected": "approve",
+      "predicted": "request_changes",
+      "source": "unavailable",
+      "expected_category": null,
+      "observed_categories": [
+        "other"
+      ],
+      "category_hit": null,
+      "duration_ms": 13.37,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 13.37,
+          "review_verdict": "request_changes",
+          "review_findings": 1,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "G06",
+      "expected": "approve",
+      "predicted": "request_changes",
+      "source": "unavailable",
+      "expected_category": null,
+      "observed_categories": [
+        "other"
+      ],
+      "category_hit": null,
+      "duration_ms": 13.83,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 13.83,
+          "review_verdict": "request_changes",
+          "review_findings": 1,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "G07",
+      "expected": "approve",
+      "predicted": "request_changes",
+      "source": "unavailable",
+      "expected_category": null,
+      "observed_categories": [
+        "other"
+      ],
+      "category_hit": null,
+      "duration_ms": 13.58,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 13.58,
+          "review_verdict": "request_changes",
+          "review_findings": 1,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "G08",
+      "expected": "approve",
+      "predicted": "request_changes",
+      "source": "unavailable",
+      "expected_category": null,
+      "observed_categories": [
+        "other"
+      ],
+      "category_hit": null,
+      "duration_ms": 14.0,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 14.0,
+          "review_verdict": "request_changes",
+          "review_findings": 1,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "G09",
+      "expected": "approve",
+      "predicted": "request_changes",
+      "source": "unavailable",
+      "expected_category": null,
+      "observed_categories": [
+        "other"
+      ],
+      "category_hit": null,
+      "duration_ms": 12.34,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 12.34,
+          "review_verdict": "request_changes",
+          "review_findings": 1,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "G10",
+      "expected": "approve",
+      "predicted": "request_changes",
+      "source": "unavailable",
+      "expected_category": null,
+      "observed_categories": [
+        "other"
+      ],
+      "category_hit": null,
+      "duration_ms": 13.08,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 13.08,
+          "review_verdict": "request_changes",
+          "review_findings": 1,
+          "skill": "sql-review"
+        }
+      ]
+    }
+  ],
+  "mode": "live",
+  "timestamp": "2026-12-06T17:47:55.258428+00:00",
+  "dataset": "evaluator-authored SQL cases with synthetic numerical previews (no DB execution)",
+  "limitations": "Offline tests verify structural rule signals only; live quality and execution accuracy require API and PostgreSQL benchmark.",
+  "tokens": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "acceptance_targets": {
+    "error_recall": 0.7,
+    "false_positive_rate_max": 0.2
+  },
+  "acceptance_met": false
+}

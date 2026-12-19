@@ -1,0 +1,126 @@
+name: analytics-agent
+
+services:
+  postgres:
+    image: ${POSTGRES_IMAGE:-pgvector/pgvector:0.8.7-pg17-bookworm}
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: bootstrap_admin
+      POSTGRES_DB: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run scripts/init-env.ps1 first}
+      POSTGRES_INITDB_ARGS: --encoding=UTF8 --locale=C.UTF-8 --auth-host=scram-sha-256
+      ANALYTICS_MIGRATOR_PASSWORD: ${ANALYTICS_MIGRATOR_PASSWORD:?Missing migration password}
+      APP_MIGRATOR_PASSWORD: ${APP_MIGRATOR_PASSWORD:?Missing migration password}
+      RAG_MIGRATOR_PASSWORD: ${RAG_MIGRATOR_PASSWORD:?Missing migration password}
+      LOADER_PASSWORD: ${LOADER_PASSWORD:?Missing loader password}
+      MCP_READER_PASSWORD: ${MCP_READER_PASSWORD:?Missing MCP password}
+      MCP_APP_ACCESS_PASSWORD: ${MCP_APP_ACCESS_PASSWORD:?Missing MCP app access password}
+      APP_RUNTIME_PASSWORD: ${APP_RUNTIME_PASSWORD:?Missing application password}
+      RAG_READER_PASSWORD: ${RAG_READER_PASSWORD:?Missing RAG password}
+      RAG_WRITER_PASSWORD: ${RAG_WRITER_PASSWORD:?Missing RAG password}
+      TZ: Asia/Ho_Chi_Minh
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./docker/postgres/init:/docker-entrypoint-initdb.d:ro
+      - ./docker/postgres/healthcheck.sh:/usr/local/bin/project-db-healthcheck.sh:ro
+    healthcheck:
+      test: ["CMD", "bash", "/usr/local/bin/project-db-healthcheck.sh"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+    shm_size: 256mb
+    stop_grace_period: 60s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  backend:
+    profiles: [backend]
+    build:
+      context: .
+      dockerfile: docker/backend/Dockerfile
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: 5432
+      APP_RUNTIME_PASSWORD: ${APP_RUNTIME_PASSWORD}
+      RAG_READER_PASSWORD: ${RAG_READER_PASSWORD}
+      RAG_WRITER_PASSWORD: ${RAG_WRITER_PASSWORD}
+      AGENT_EMBEDDING_MODEL: ${AGENT_EMBEDDING_MODEL:-text-embedding-3-small}
+      EMBEDDING_MODEL: ${EMBEDDING_MODEL:-}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://127.0.0.1:5173,http://localhost:5173}
+      EVENT_TTL_HOURS: ${EVENT_TTL_HOURS:-24}
+      LANGSMITH_TRACING: "false"
+      UC02_ENABLED: ${UC02_ENABLED:-false}
+      UC02_SQL_CONTEXT_ENABLED: ${UC02_SQL_CONTEXT_ENABLED:-false}
+      UC02_INDEXER_ENABLED: ${UC02_INDEXER_ENABLED:-false}
+    ports:
+      - "127.0.0.1:${API_PORT:-8000}:8000"
+    volumes:
+      - type: bind
+        source: ${EVAL_DASHBOARD_DIR:-./_local/artifacts/dashboard}
+        target: /app/_local/artifacts/dashboard
+        read_only: true
+    healthcheck:
+      test: [CMD, python, -c, "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/api/v1/health/ready', timeout=5)"]
+      interval: 15s
+      timeout: 6s
+      retries: 5
+
+  worker:
+    profiles: [backend]
+    build:
+      context: .
+      dockerfile: docker/backend/Dockerfile
+    command: [python, -m, analytics_backend.worker]
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: 5432
+      APP_RUNTIME_PASSWORD: ${APP_RUNTIME_PASSWORD}
+      MCP_READER_PASSWORD: ${MCP_READER_PASSWORD}
+      RAG_READER_PASSWORD: ${RAG_READER_PASSWORD}
+      RAG_WRITER_PASSWORD: ${RAG_WRITER_PASSWORD}
+      AGENT_API_KEY: ${AGENT_API_KEY:-}
+      AGENT_MODEL: ${AGENT_MODEL:-}
+      AGENT_ENDPOINT: ${AGENT_ENDPOINT:-}
+      AGENT_EMBEDDING_MODEL: ${AGENT_EMBEDDING_MODEL:-text-embedding-3-small}
+      AGENT_EMBEDDING_DIMENSIONS: ${AGENT_EMBEDDING_DIMENSIONS:-1536}
+      AGENT_EMBEDDING_ENDPOINT: ${AGENT_EMBEDDING_ENDPOINT:-}
+      AGENT_EMBEDDING_API_KEY: ${AGENT_EMBEDDING_API_KEY:-}
+      EMBEDDING_MODEL: ${EMBEDDING_MODEL:-}
+      EMBEDDING_ENDPOINT: ${EMBEDDING_ENDPOINT:-}
+      EMBEDDING_API_KEY: ${EMBEDDING_API_KEY:-}
+      EMBEDDING_DIMENSIONS: ${EMBEDDING_DIMENSIONS:-}
+      UC02_CHAT_MODEL: ${UC02_CHAT_MODEL:-}
+      UC02_CHAT_ENDPOINT: ${UC02_CHAT_ENDPOINT:-}
+      UC02_QUERY_TRANSFORM_ENABLED: ${UC02_QUERY_TRANSFORM_ENABLED:-true}
+      UC02_AGENTIC_RETRIEVAL_ENABLED: ${UC02_AGENTIC_RETRIEVAL_ENABLED:-true}
+      UC02_CANDIDATE_K: ${UC02_CANDIDATE_K:-50}
+      UC02_RERANKER_MODEL: ${UC02_RERANKER_MODEL:-cross-encoder/mmarco-mMiniLMv2-L12-H384-v1}
+      UC02_RERANK_MIN_SCORE: ${UC02_RERANK_MIN_SCORE:-0.5}
+      SEMANTIC_MIN_SCORE: ${SEMANTIC_MIN_SCORE:-0.30}
+      UC07_COST_THRESHOLD: ${UC07_COST_THRESHOLD:-50000}
+      UC07_SCAN_ROWS_THRESHOLD: ${UC07_SCAN_ROWS_THRESHOLD:-1000000}
+      RESULT_TTL_HOURS: ${RESULT_TTL_HOURS:-24}
+      LANGSMITH_TRACING: "false"
+      UC02_ENABLED: ${UC02_ENABLED:-false}
+      UC02_SQL_CONTEXT_ENABLED: ${UC02_SQL_CONTEXT_ENABLED:-false}
+      UC02_INDEXER_ENABLED: ${UC02_INDEXER_ENABLED:-false}
+    volumes:
+      - uc07_queries:/app/_local/protected/uc07
+
+volumes:
+  pgdata:
+  uc07_queries:

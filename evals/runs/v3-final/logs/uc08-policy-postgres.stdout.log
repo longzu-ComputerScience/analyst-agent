@@ -1,0 +1,2 @@
+UC08 postgres: passed=24/24; EX=1.0; cost_policy=uc08_isolated; report=evals\runs\v3-final\reports\uc08\report-20261208T184440046075.json
+Published f818ccbc-2036-4b46-92b2-03ebf2b49f65: UC08, 24 cases, postgres, 938d1f4c84338c9904c56c977b1d609c4f4aaf56

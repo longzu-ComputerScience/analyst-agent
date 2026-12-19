@@ -1,0 +1,44 @@
+db-tools: starting MCP server
+[12/07/26 18:48:11] INFO     Processing request of type           server.py:733
+                             ListToolsRequest                                  
+                    INFO     Processing request of type           server.py:733
+                             ListResourcesRequest                              
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "list_tables",                            
+                             "client_id":                                      
+                             "53dd55c0-b1b9-501f-ba6b-cf672                    
+                             6d7174c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 57.786,                            
+                             "row_count": 15, "error_code":                    
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "53dd55c0-b1b9-501f-ba6b-cf672                    
+                             6d7174c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 57.306,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+[12/07/26 18:48:12] INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "run_query",                              
+                             "client_id":                                      
+                             "53dd55c0-b1b9-501f-ba6b-cf672                    
+                             6d7174c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 91.048,                            
+                             "row_count": 3, "error_code":                     
+                             null, "sql_fingerprint":                          
+                             "d6a420a138fde07b29cff3ea24899                    
+                             b1e22cda2f0dd8b1f561cfa695c219                    
+                             e9ba2"}                                           

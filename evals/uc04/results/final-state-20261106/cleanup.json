@@ -1,0 +1,97 @@
+{
+  "retained_results": [
+    "acceptance-final-20261106.json",
+    "final-review-20261106.md",
+    "README.md",
+    "final-state-20261106"
+  ],
+  "deleted": [
+    {
+      "path": "evals\\uc04\\results\\fix-20261106",
+      "files": 6
+    },
+    {
+      "path": "evals\\uc04\\results\\full-20261106",
+      "files": 6
+    },
+    {
+      "path": "evals\\uc04\\results\\full-after-fix-20261106",
+      "files": 9
+    },
+    {
+      "path": "evals\\uc04\\results\\state-fix-20261106",
+      "files": 4
+    },
+    {
+      "path": "evals\\uc04\\results\\acceptance-20261105.json",
+      "files": 1
+    },
+    {
+      "path": "evals\\uc04\\results\\acceptance-20261106.json",
+      "files": 1
+    },
+    {
+      "path": "evals\\uc04\\results\\acceptance-after-fix-20261106.json",
+      "files": 1
+    },
+    {
+      "path": "evals\\uc04\\results\\preference-semantic-20261106.json",
+      "files": 1
+    },
+    {
+      "path": "evals\\uc04\\results\\prompt-language-20261106.json",
+      "files": 1
+    },
+    {
+      "path": "_local\\artifacts\\uc04\\acceptance",
+      "files": 46
+    },
+    {
+      "path": "_local\\artifacts\\uc04\\final-20261106",
+      "files": 42
+    },
+    {
+      "path": "_local\\artifacts\\uc04\\fix-20261106",
+      "files": 11
+    },
+    {
+      "path": "_local\\artifacts\\uc04\\full-after-fix-20261106",
+      "files": 47
+    },
+    {
+      "path": "_local\\artifacts\\uc04\\gold",
+      "files": 26
+    },
+    {
+      "path": "_local\\artifacts\\uc04\\state-fix-20261106",
+      "files": 9
+    },
+    {
+      "path": "_local\\artifacts\\uc04\\planner-smoke.json",
+      "files": 1
+    },
+    {
+      "path": "_local\\artifacts\\uc04\\preference-semantic-smoke.json",
+      "files": 1
+    },
+    {
+      "path": "_local\\artifacts\\uc04\\prompt-language-before.json",
+      "files": 1
+    },
+    {
+      "path": "_local\\artifacts\\uc04\\prompt-language-token-estimate.json",
+      "files": 1
+    },
+    {
+      "path": "_local\\artifacts\\uc04\\report-20261105T123817.json",
+      "files": 1
+    },
+    {
+      "path": "_local\\artifacts\\uc04\\UC04_Design.before-structure-review-20261106.md",
+      "files": 1
+    }
+  ],
+  "reason": "User requested keeping only the final accepted UC04 run",
+  "retained_local_artifacts": "final-state-20261106",
+  "deleted_file_count": 217
+}

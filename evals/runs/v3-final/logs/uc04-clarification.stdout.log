@@ -1,0 +1,6 @@
+{"conversation": "UC04-CLARIFY", "turn": 1, "passed": true, "duration_ms": 26905.6}
+{"conversation": "UC04-CLARIFY", "turn": 2, "passed": true, "duration_ms": 27596.9}
+{"conversation": "UC04-CLARIFY", "turn": 3, "passed": true, "duration_ms": 19857.5}
+{"conversation": "UC04-CLARIFY", "turn": 4, "passed": true, "duration_ms": 27401.7}
+Report: D:\01_Study\01_UIT\HK5\SE373\Project\AnalyticAIAgent\evals\runs\v3-final\reports\uc04-clarification\report-20261208T194740.json; EX=1.0; complete=True
+Published 0951c94d-1d37-45fa-8399-2a86a3e34752: UC04-full, 4 cases, postgres, 938d1f4c84338c9904c56c977b1d609c4f4aaf56

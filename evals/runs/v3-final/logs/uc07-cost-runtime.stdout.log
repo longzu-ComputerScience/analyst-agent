@@ -1,0 +1,2 @@
+{"executed": true, "completed_queries": 12, "spearman": 0.8811188811188811, "meets_target": true, "timing": "executor wall-clock ms including connection/fetch/output scan; EXPLAIN excluded", "repeats": 3}
+Published b1c7260f-27db-4641-b32e-aef3afe2b382: UC07, 12 cases, postgres, unknown

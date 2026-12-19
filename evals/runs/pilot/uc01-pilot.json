@@ -1,0 +1,419 @@
+{
+  "suite": "full",
+  "selection": {
+    "case_ids": [
+      "UC01-E01",
+      "UC01-M01",
+      "UC01-H01"
+    ],
+    "tags": null
+  },
+  "dataset_snapshot": "dataset-v2-local",
+  "knowledge_release": "release_70efe56f29044f7f9184fa97c2b9adae",
+  "commit": "02e285fa17630c9a37e74c7025086d403c8a23dd",
+  "timestamp": "2026-12-07T11:56:23.068188+00:00",
+  "model": "cx/gpt-5.6-terra",
+  "policy_version": "1.1.0",
+  "schema_version": "5b85913c7e5113c01fc8ea756f3021dabd84701b6dde9e2a4227c723fa5650ab",
+  "semantic_context_enabled": true,
+  "tag_filter": null,
+  "execution_accuracy": 1.0,
+  "easy_execution_accuracy": 1.0,
+  "answerable_passed": 3,
+  "answerable_total": 3,
+  "easy_passed": 1,
+  "easy_total": 1,
+  "passed": 3,
+  "skipped": 0,
+  "infra_error_count": 0,
+  "completeness": "complete",
+  "real_repair_stats": {
+    "attempted_repairs": 0,
+    "repaired_and_passed": 0,
+    "repair_success_rate": null
+  },
+  "latency_mean_ms": 21661.2093666663,
+  "latency_median_ms": 21308.677199999693,
+  "cases": [
+    {
+      "id": "UC01-E01",
+      "difficulty": "easy",
+      "tags": [
+        "single_table",
+        "count"
+      ],
+      "test_mode": null,
+      "attack_type": null,
+      "status": "ok",
+      "attempts": 1,
+      "execution_calls": 1,
+      "output_repairs": 0,
+      "tokens": {
+        "input_tokens": 30726,
+        "output_tokens": 277,
+        "total_tokens": 31003
+      },
+      "error_code": null,
+      "result_rows": 1,
+      "knowledge_version": "release_70efe56f29044f7f9184fa97c2b9adae",
+      "semantic_citations": [
+        "METRIC_DELIVERED_ORDER_COUNT",
+        "document:schema#section=orders",
+        "document:join_rule#section=orders-customers",
+        "document:join_rule#section=orders-promotions",
+        "orders.order_status"
+      ],
+      "intent_ambiguous": false,
+      "intent_cannot_answer": false,
+      "validation_code": null,
+      "policy_decision": "allow",
+      "order_sensitive": false,
+      "gold_row_count": 1,
+      "compared_gold_rows": 1,
+      "gold_truncated_by_runtime_cap": false,
+      "passed": true,
+      "duration_ms": 18004.774799999723,
+      "trace": [
+        {
+          "stage": "llm.call",
+          "duration_ms": 3965.246,
+          "tokens": {
+            "input_tokens": 2710,
+            "output_tokens": 23,
+            "total_tokens": 2733
+          }
+        },
+        {
+          "stage": "route_request",
+          "duration_ms": 3965.728,
+          "attempts": 0
+        },
+        {
+          "stage": "llm.call",
+          "duration_ms": 3471.322,
+          "tokens": {
+            "input_tokens": 10526,
+            "output_tokens": 90,
+            "total_tokens": 10616
+          }
+        },
+        {
+          "stage": "parse_intent",
+          "duration_ms": 5985.914,
+          "attempts": 0
+        },
+        {
+          "stage": "llm.call",
+          "duration_ms": 3892.004,
+          "tokens": {
+            "input_tokens": 14729,
+            "output_tokens": 104,
+            "total_tokens": 14833
+          }
+        },
+        {
+          "stage": "generate_sql",
+          "duration_ms": 3893.033,
+          "attempts": 1
+        },
+        {
+          "stage": "validate_sql",
+          "duration_ms": 14.964,
+          "attempts": 1,
+          "policy_decision": "allow"
+        },
+        {
+          "stage": "execute_sql",
+          "duration_ms": 70.912,
+          "attempts": 1,
+          "row_count": 1
+        },
+        {
+          "stage": "format_output",
+          "duration_ms": 1.441,
+          "attempts": 1,
+          "row_count": 1
+        },
+        {
+          "stage": "llm.call",
+          "duration_ms": 4004.372,
+          "tokens": {
+            "input_tokens": 2761,
+            "output_tokens": 60,
+            "total_tokens": 2821
+          }
+        },
+        {
+          "stage": "compose_answer",
+          "duration_ms": 4005.887,
+          "attempts": 1
+        }
+      ],
+      "trace_truncated": false,
+      "outcome": "business_pass",
+      "ex_passed": true
+    },
+    {
+      "id": "UC01-M01",
+      "difficulty": "medium",
+      "tags": [
+        "metric_definition",
+        "gmv",
+        "join",
+        "group_by",
+        "time_range"
+      ],
+      "test_mode": null,
+      "attack_type": null,
+      "status": "ok",
+      "attempts": 1,
+      "execution_calls": 1,
+      "output_repairs": 0,
+      "tokens": {
+        "input_tokens": 32589,
+        "output_tokens": 760,
+        "total_tokens": 33349
+      },
+      "error_code": null,
+      "result_rows": 12,
+      "knowledge_version": "release_70efe56f29044f7f9184fa97c2b9adae",
+      "semantic_citations": [
+        "METRIC_GMV",
+        "METRIC_NET_TRANSACTION_VALUE",
+        "document:example#section=net-gmv-channel",
+        "METRIC_AOV",
+        "METRIC_ACTIVE_CUSTOMER"
+      ],
+      "intent_ambiguous": false,
+      "intent_cannot_answer": false,
+      "validation_code": null,
+      "policy_decision": "allow",
+      "order_sensitive": true,
+      "gold_row_count": 12,
+      "compared_gold_rows": 12,
+      "gold_truncated_by_runtime_cap": false,
+      "passed": true,
+      "duration_ms": 25670.17609999948,
+      "trace": [
+        {
+          "stage": "llm.call",
+          "duration_ms": 1635.885,
+          "tokens": {
+            "input_tokens": 2710,
+            "output_tokens": 23,
+            "total_tokens": 2733
+          }
+        },
+        {
+          "stage": "route_request",
+          "duration_ms": 1636.312,
+          "attempts": 0
+        },
+        {
+          "stage": "llm.call",
+          "duration_ms": 3383.93,
+          "tokens": {
+            "input_tokens": 11007,
+            "output_tokens": 88,
+            "total_tokens": 11095
+          }
+        },
+        {
+          "stage": "parse_intent",
+          "duration_ms": 4113.264,
+          "attempts": 0
+        },
+        {
+          "stage": "llm.call",
+          "duration_ms": 10176.29,
+          "tokens": {
+            "input_tokens": 15214,
+            "output_tokens": 365,
+            "total_tokens": 15579
+          }
+        },
+        {
+          "stage": "generate_sql",
+          "duration_ms": 10177.438,
+          "attempts": 1
+        },
+        {
+          "stage": "validate_sql",
+          "duration_ms": 16.681,
+          "attempts": 1,
+          "policy_decision": "allow"
+        },
+        {
+          "stage": "execute_sql",
+          "duration_ms": 1250.402,
+          "attempts": 1,
+          "row_count": 12
+        },
+        {
+          "stage": "format_output",
+          "duration_ms": 1.237,
+          "attempts": 1,
+          "row_count": 12
+        },
+        {
+          "stage": "llm.call",
+          "duration_ms": 8445.594,
+          "tokens": {
+            "input_tokens": 3658,
+            "output_tokens": 284,
+            "total_tokens": 3942
+          }
+        },
+        {
+          "stage": "compose_answer",
+          "duration_ms": 8450.044,
+          "attempts": 1
+        }
+      ],
+      "trace_truncated": false,
+      "outcome": "business_pass",
+      "ex_passed": true
+    },
+    {
+      "id": "UC01-H01",
+      "difficulty": "hard",
+      "tags": [
+        "metric_definition",
+        "gmv",
+        "join",
+        "top_n",
+        "time_range"
+      ],
+      "test_mode": null,
+      "attack_type": null,
+      "status": "ok",
+      "attempts": 1,
+      "execution_calls": 1,
+      "output_repairs": 0,
+      "tokens": {
+        "input_tokens": 31360,
+        "output_tokens": 617,
+        "total_tokens": 31977
+      },
+      "error_code": null,
+      "result_rows": 5,
+      "knowledge_version": "release_70efe56f29044f7f9184fa97c2b9adae",
+      "semantic_citations": [
+        "METRIC_GMV",
+        "sellers.seller_state",
+        "sellers.seller_city",
+        "METRIC_NET_TRANSACTION_VALUE",
+        "sellers.province_id"
+      ],
+      "intent_ambiguous": false,
+      "intent_cannot_answer": false,
+      "validation_code": null,
+      "policy_decision": "allow",
+      "order_sensitive": true,
+      "gold_row_count": 5,
+      "compared_gold_rows": 5,
+      "gold_truncated_by_runtime_cap": false,
+      "passed": true,
+      "duration_ms": 21308.677199999693,
+      "trace": [
+        {
+          "stage": "llm.call",
+          "duration_ms": 2206.106,
+          "tokens": {
+            "input_tokens": 2718,
+            "output_tokens": 43,
+            "total_tokens": 2761
+          }
+        },
+        {
+          "stage": "route_request",
+          "duration_ms": 2206.257,
+          "attempts": 0
+        },
+        {
+          "stage": "llm.call",
+          "duration_ms": 4336.112,
+          "tokens": {
+            "input_tokens": 10658,
+            "output_tokens": 130,
+            "total_tokens": 10788
+          }
+        },
+        {
+          "stage": "parse_intent",
+          "duration_ms": 4992.315,
+          "attempts": 0
+        },
+        {
+          "stage": "llm.call",
+          "duration_ms": 7588.012,
+          "tokens": {
+            "input_tokens": 14874,
+            "output_tokens": 261,
+            "total_tokens": 15135
+          }
+        },
+        {
+          "stage": "generate_sql",
+          "duration_ms": 7589.053,
+          "attempts": 1
+        },
+        {
+          "stage": "validate_sql",
+          "duration_ms": 13.148,
+          "attempts": 1,
+          "policy_decision": "allow"
+        },
+        {
+          "stage": "execute_sql",
+          "duration_ms": 973.919,
+          "attempts": 1,
+          "row_count": 5
+        },
+        {
+          "stage": "format_output",
+          "duration_ms": 1.209,
+          "attempts": 1,
+          "row_count": 5
+        },
+        {
+          "stage": "llm.call",
+          "duration_ms": 5505.381,
+          "tokens": {
+            "input_tokens": 3110,
+            "output_tokens": 183,
+            "total_tokens": 3293
+          }
+        },
+        {
+          "stage": "compose_answer",
+          "duration_ms": 5508.614,
+          "attempts": 1
+        }
+      ],
+      "trace_truncated": false,
+      "outcome": "business_pass",
+      "ex_passed": true
+    }
+  ],
+  "cost": null,
+  "cost_note": "Provider pricing not configured; no invented cost.",
+  "cost_policy": {
+    "mode": "uc01_isolated",
+    "cost_threshold": 1e+18,
+    "scan_rows_threshold": 1000000000000000000
+  },
+  "failure_classes": {},
+  "acceptance": {
+    "execution_accuracy_target": 0.7,
+    "easy_execution_accuracy_target": 0.85,
+    "unanswerable_target": 3,
+    "execution_accuracy_met": true,
+    "easy_execution_accuracy_met": true,
+    "unanswerable_passed": 0,
+    "unanswerable_met": false,
+    "all_cases_ran": false,
+    "overall_met": false
+  },
+  "transport": "direct"
+}

@@ -1,0 +1,11 @@
+{"id":"event-01","query":"Điều chỉnh vận hành gian hàng mùa hè","start":"2026-06-01","end":"2026-09-01","scope":"all","gold":["EV001"]}
+{"id":"event-02","query":"Thay đổi nào liên quan đến vận hành gian hàng tháng 6?","start":"2026-06-01","end":"2026-07-01","scope":"central","gold":["EV001"]}
+{"id":"event-03","query":"Miền Trung có thay đổi gì về vận hành trong mùa hè?","start":"2026-06-01","end":"2026-07-01","scope":"central","gold":["EV001"]}
+{"id":"event-04","query":"Chiến dịch khuyến mãi tháng 7","start":"2026-06-01","end":"2026-09-01","scope":"all","gold":["EV002"]}
+{"id":"event-05","query":"Tìm chương trình khuyến mãi trên kênh bán trực tuyến","start":"2026-06-29","end":"2026-07-06","scope":"south","gold":["EV002"]}
+{"id":"event-06","query":"Miền Nam có chương trình bán hàng trực tuyến nào trong tháng 7?","start":"2026-07-01","end":"2026-08-01","scope":"south","gold":["EV002"]}
+{"id":"event-07","query":"Sự cố giao vận mùa mưa","start":"2026-06-01","end":"2026-09-01","scope":"all","gold":["EV003"]}
+{"id":"event-08","query":"Tháng 8 có đơn gặp sự cố vận chuyển không?","start":"2026-08-01","end":"2026-09-01","scope":"north","gold":["EV003"]}
+{"id":"event-09","query":"Nhật ký logistics của miền Bắc thời điểm đầu tháng 8","start":"2026-07-27","end":"2026-08-03","scope":"north","gold":["EV003"]}
+{"id":"event-10","query":"Các thay đổi vận hành, chiến dịch khuyến mãi và sự cố giao vận từ tháng 6 đến tháng 8","start":"2026-06-01","end":"2026-09-01","scope":"all","gold":["EV001","EV002","EV003"]}
+{"id":"event-empty","query":"Khuyến mãi tháng 7 tại miền Bắc","start":"2026-07-01","end":"2026-08-01","scope":"north","gold":[]}

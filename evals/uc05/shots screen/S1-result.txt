@@ -1,0 +1,154 @@
+Về hội thoại
+Phân tích nguyên nhân
+Hoàn tất
+Bóc tách biến động theo từng chiều, đối chiếu đóng góp và kiểm tra bằng chứng.
+Xuất báo cáo nguyên nhân
+Tạo lượt phân tích mới
+KỲ SO SÁNH
+tháng 6/2026 so với tháng 5/2026
+CHỈ SỐ KHẢO SÁT
+Số đơn
+PHẠM VI DỮ LIỆU
+Miền Trung
+QUY TẮC CHUẨN HÓA
+Đơn ở mọi trạng thái, theo ngày đặt hàng
+CHIỀU PHÂN TÍCH
+4 chiều
+4 hoàn tất · 0 đang chạy
+TỶ TRỌNG ĐÓNG GÓP LỚN NHẤT
+27,17%
+Miền Trung × Shopee Việt Kết × Đồ gia dụng (-166 đơn)
+THỜI GIAN TRUY VẤN PHÂN RÃ
+3,59 giây
+7 truy vấn · độ sâu 2
+TRẠNG THÁI KIỂM ĐỊNH
+Đã đối soát
+Tổng đóng góp lệch 0% so với mức thay đổi (ngưỡng ≤ 5%)
+Kế hoạch phân tích thực thi
+Vì sao số đơn tháng 6/2026 giảm so với tháng 5?
+4 chiều phân tích
+Bước 1: Kênh bán hàng
+Phân rã theo kênh bán hàng.
+Hoàn tất
+Bước 2: Chương trình khuyến mãi
+Phân rã theo chương trình khuyến mãi.
+Hoàn tất
+Bước 3: Danh mục sản phẩm
+Phân rã theo danh mục sản phẩm.
+Hoàn tất
+Bước 4: Sản phẩm
+Phân rã theo sản phẩm.
+Hoàn tất
+Hoàn tất
+Tiến trình
+Kết quả đã sẵn sàng
+Bảng phân rã mức độ đóng góp
+Tổng biến động: -611 đơn (-6,94%)
+Đơn vị: đơn
+CHIỀU PHÂN TÍCH / DANH MỤC	KỲ TRƯỚC	KỲ NÀY	BIẾN ĐỘNG TUYỆT ĐỐI	TĂNG TRƯỞNG	ĐÓNG GÓP VÀO BIẾN ĐỘNG
+Miền Trung — kênh bán hàng khác	4.362	4.196	-166	-3,81%	
+27,17%
+Miền Trung × Shopee Việt Kết — danh mục sản phẩm khác	4.204	3.925	-279	-6,64%	
+45,66%
+Miền Trung × Shopee Việt Kết × Đồ gia dụng	236	70	-166	-70,34%	
+27,17%
+Không cộng dồn trùng lặp cấp cha/con. Tỷ trọng đóng góp phản ánh mức biến động số học, chưa tự chứng minh quan hệ nhân quả.
+SQL truy vấn đối chiếu
+Kênh bán hàng
+Chương trình khuyến mãi
+Danh mục sản phẩm
+Sản phẩm
+Kênh bán hàng · Hoàn tất
+SQL · PostgreSQL
+Sao chép SQL
+WITH "base" AS (
+  SELECT
+    "o"."order_id" AS "order_id",
+    CASE
+      WHEN (
+        "o"."order_purchase_timestamp" >= '2026-06-01'
+        AND "o"."order_purchase_timestamp" < '2026-07-01'
+      )
+      THEN 1
+      ELSE 0
+    END AS "is_current",
+    CASE WHEN "o"."region_id" = 'TRUNG' THEN 1 ELSE 0 END AS "in_focus",
+    COALESCE("o"."channel_id", 'UNKNOWN') AS "segment",
+    1 AS "value"
+  FROM (
+    SELECT
+      *
+    FROM public.orders
+    WHERE
+      region_id = 'TRUNG'
+  ) AS o
+  WHERE
+    (
+      (
+        "o"."order_purchase_timestamp" >= '2026-05-01'
+        AND "o"."order_purchase_timestamp" < '2026-06-01'
+      )
+      OR (
+        "o"."order_purchase_timestamp" >= '2026-06-01'
+        AND "o"."order_purchase_timestamp" < '2026-07-01'
+      )
+    )
+), "agg" AS (
+  SELECT
+    "b"."segment" AS "segment",
+    SUM(
+      CASE WHEN "b"."in_focus" = 1 AND "b"."is_current" = 0 THEN "b"."value" ELSE 0 END
+    ) AS "v0",
+    SUM(
+      CASE WHEN "b"."in_focus" = 1 AND "b"."is_current" = 1 THEN "b"."value" ELSE 0 END
+    ) AS "v1",
+    SUM(
+      CASE WHEN "b"."in_focus" = 0 AND "b"."is_current" = 0 THEN "b"."value" ELSE 0 END
+    ) AS "p0",
+    SUM(
+      CASE WHEN "b"."in_focus" = 0 AND "b"."is_current" = 1 THEN "b"."value" ELSE 0 END
+    ) AS "p1",
+    COUNT(
+      DISTINCT CASE WHEN "b"."in_focus" = 1 AND "b"."is_current" = 0 THEN "b"."order_id" END
+    ) AS "n0",
+    COUNT(
+      DISTINCT CASE WHEN "b"."in_focus" = 1 AND "b"."is_current" = 1 THEN "b"."order_id" END
+    ) AS "n1"
+  FROM "base" AS "b"
+  GROUP BY
+    "b"."segment"
+), "ranked" AS (
+  SELECT
+    "a"."segment" AS "segment",
+    "a"."v0" AS "v0",
+    "a"."v1" AS "v1",
+    "a"."p0" AS "p0",
+    "a"."p1" AS "p1",
+    "a"."n0" AS "n0",
+    "a"."n1" AS "n1",
+    ROW_NUMBER() OVER (ORDER BY ABS("a"."v1" - "a"."v0") DESC, "a"."segment") AS "rn"
+  FROM "agg" AS "a"
+)
+SELECT
+  CASE WHEN "r"."rn" <= 30 THEN "r"."segment" ELSE '__OTHER__' END AS "segment",
+  SUM("r"."v0") AS "v0",
+  SUM("r"."v1") AS "v1",
+  SUM("r"."p0") AS "p0",
+  SUM("r"."p1") AS "p1",
+  SUM("r"."n0") AS "n0",
+  SUM("r"."n1") AS "n1"
+FROM "ranked" AS "r"
+GROUP BY
+  CASE WHEN "r"."rn" <= 30 THEN "r"."segment" ELSE '__OTHER__' END
+ORDER BY
+  ABS(SUM("r"."v1") - SUM("r"."v0")) DESC
+LIMIT 1001
+Kết luận và giới hạn phân tích
+Kết luận từ kết quả phân tích
+Số đơn (Miền Trung) tháng 6/2026 giảm 611 đơn (6,9%) so với tháng 5/2026 (8.802 → 8.191). Nguyên nhân chính khoanh vùng được: Miền Trung × Shopee Việt Kết × Đồ gia dụng, đóng góp -166 đơn (27,2% mức thay đổi). Đóng góp theo từng tầng: Shopee Việt Kết: -445 (72,8%); Đồ gia dụng: -166 (27,2%).
+Giới hạn và phần chưa phân tích
+Kiểm tra đóng góp: tổng các yếu tố -611 so với mức thay đổi -611, lệch 0% (đạt ngưỡng ≤ 5%).
+Sự kiện cùng kỳ và phạm vi: “Điều chỉnh vận hành gian hàng mùa hè” (2026-06-01). Đây là bối cảnh, không phải bằng chứng số liệu.
+Đóng góp số học không tự chứng minh quan hệ nhân quả.
+Đơn có nhiều danh mục/sản phẩm được quy về một danh mục/sản phẩm đại diện để số đơn cộng đúng.
+Phân tích giúp khoanh vùng yếu tố cần kiểm tra; kết luận nguyên nhân cần thêm bằng chứng độc lập và ngữ cảnh nghiệp vụ.

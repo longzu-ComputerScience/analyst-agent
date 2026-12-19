@@ -1,0 +1,6 @@
+{"conversation": "UC04-CLARIFY", "turn": 1, "passed": true, "duration_ms": 32072.6}
+{"conversation": "UC04-CLARIFY", "turn": 2, "passed": true, "duration_ms": 28820.9}
+{"conversation": "UC04-CLARIFY", "turn": 3, "passed": true, "duration_ms": 19452.2}
+{"conversation": "UC04-CLARIFY", "turn": 4, "passed": true, "duration_ms": 34597.5}
+Report: D:\01_Study\01_UIT\HK5\SE373\Project\AnalyticAIAgent\evals\runs\v1-baseline\reports\uc04-clarification\report-20261207T131505.json; EX=1.0; complete=False
+Published e36d3bda-8512-41cf-8dbe-03c45f6457dd: UC04-smoke, 4 cases, postgres, 02e285fa17630c9a37e74c7025086d403c8a23dd

@@ -1,0 +1,12 @@
+title = "Nhóm 24 secret scanning (historical mock storage key exception)"
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "One historical mock localStorage key string; no credential or authentication secret"
+targetRules = ["generic-api-key"]
+condition = "AND"
+commits = ["f38477bec74ebf8189a300c2763210dd7a98d79f"]
+paths = ['''^frontend/src/mocks/server\.ts$''']
+regexTarget = "line"
+regexes = ["storageKey"]

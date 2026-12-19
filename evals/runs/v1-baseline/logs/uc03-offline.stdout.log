@@ -1,0 +1,26 @@
+{
+  "mode": "offline",
+  "passed": true,
+  "runs": 16,
+  "chart_accuracy": 1,
+  "valid_charts": 16,
+  "correct_axes": 16,
+  "runs_with_required_claim_count": 16,
+  "runs_with_required_caveat": 16,
+  "claims_proposed": 29,
+  "claims_rejected": 0,
+  "claims_published": 29,
+  "claims_verified": 29,
+  "numeric_fidelity": 1.0,
+  "mean_latency_ms_per_run": 1.4756874999193315,
+  "mean_input_tokens_per_known_run": 0,
+  "mean_output_tokens_per_known_run": 0,
+  "usage_known_runs": 16,
+  "provider_requests": 0,
+  "usage_observations": 0,
+  "provider_usage_coverage": null,
+  "fallbacks": 0,
+  "adverse_passed": 19,
+  "adverse_runs": 19
+}
+Published 068a4721-87b5-4c75-aa06-961c8575ff52: UC03, 16 cases, offline, unknown

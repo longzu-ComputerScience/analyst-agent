@@ -1,0 +1,127 @@
+{
+  "comparison_verified": true,
+  "status": "two_complete_same_suite_runs",
+  "baseline": {
+    "turns": 27,
+    "followup_sql": {
+      "passed": 18,
+      "total": 20,
+      "ex": 0.9
+    },
+    "followup_sql_by_difficulty": {
+      "easy": {
+        "passed": 2,
+        "total": 2,
+        "ex": 1.0
+      },
+      "hard": {
+        "passed": 6,
+        "total": 6,
+        "ex": 1.0
+      },
+      "medium": {
+        "passed": 10,
+        "total": 12,
+        "ex": 0.8333333333333334
+      }
+    },
+    "difficulty_rubric": "uc04-difficulty-v1",
+    "latency_ms": {
+      "measured_turns": 27,
+      "missing_turns": 0,
+      "mean": 15711.411111111109
+    },
+    "tokens": {
+      "measured_turns": 27,
+      "missing_turns": 0,
+      "total": {
+        "input_tokens": 301756,
+        "output_tokens": 11050,
+        "total_tokens": 312806
+      },
+      "mean_per_measured_turn": {
+        "input_tokens": 11176.148148148148,
+        "output_tokens": 409.25925925925924,
+        "total_tokens": 11585.407407407407
+      }
+    },
+    "cost": null,
+    "cost_status": "not_estimated_missing_prices_or_usage"
+  },
+  "candidate": {
+    "turns": 27,
+    "followup_sql": {
+      "passed": 20,
+      "total": 20,
+      "ex": 1.0
+    },
+    "followup_sql_by_difficulty": {
+      "easy": {
+        "passed": 2,
+        "total": 2,
+        "ex": 1.0
+      },
+      "hard": {
+        "passed": 6,
+        "total": 6,
+        "ex": 1.0
+      },
+      "medium": {
+        "passed": 12,
+        "total": 12,
+        "ex": 1.0
+      }
+    },
+    "difficulty_rubric": "uc04-difficulty-v1",
+    "latency_ms": {
+      "measured_turns": 27,
+      "missing_turns": 0,
+      "mean": 15997.974074074076
+    },
+    "tokens": {
+      "measured_turns": 27,
+      "missing_turns": 0,
+      "total": {
+        "input_tokens": 304396,
+        "output_tokens": 10727,
+        "total_tokens": 315123
+      },
+      "mean_per_measured_turn": {
+        "input_tokens": 11273.925925925925,
+        "output_tokens": 397.2962962962963,
+        "total_tokens": 11671.222222222223
+      }
+    },
+    "cost": null,
+    "cost_status": "not_estimated_missing_prices_or_usage"
+  },
+  "configuration": {
+    "model": {
+      "baseline": "cx/gpt-5.6-terra",
+      "candidate": "cx/gpt-5.6-terra"
+    },
+    "snapshot": {
+      "baseline": "local-20261106-final",
+      "candidate": "local-20261106-final"
+    },
+    "narration": {
+      "baseline": "model",
+      "candidate": "model"
+    },
+    "commit": {
+      "baseline": "0f37ed12018b28c9a7d1db14d822994b252b7830",
+      "candidate": "0f37ed12018b28c9a7d1db14d822994b252b7830"
+    }
+  },
+  "provisional_deltas": {
+    "followup_ex": 0.09999999999999998,
+    "mean_latency_ms": 286.5629629629675,
+    "mean_tokens": 85.81481481481569
+  },
+  "change_note": "Filter set/add updates only supplied keys; explicit remove for deletion; fresh topics still start empty. Updated planner schema/rules; eval retains analysis planner changes and prior committed state.",
+  "gold_results_unchanged": {
+    "files": 37,
+    "same_sql_and_result_rows": true,
+    "baseline": "full-after-fix-20261106"
+  }
+}

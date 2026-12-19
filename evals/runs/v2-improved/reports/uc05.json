@@ -1,0 +1,317 @@
+{
+  "cost_policy": "isolated",
+  "cases": [
+    {
+      "id": "E1",
+      "kind": "scenario",
+      "scenario": "S1",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "scope": true,
+        "root_cause": true,
+        "reconciliation_within_5pct": true,
+        "evidence_sql": true,
+        "within_limits": true
+      },
+      "status": "completed",
+      "causal_path": [
+        "channel=CH001",
+        "category=Đồ gia dụng"
+      ],
+      "reconciliation": {
+        "total_change": -611.0,
+        "explained_sum": -611.0,
+        "gap_percent": 0.0,
+        "passed": true
+      },
+      "query_count": 7,
+      "seconds": 7.57,
+      "trace": [
+        {
+          "stage": "uc05.plan"
+        },
+        {
+          "stage": "uc05_finished",
+          "duration_ms": 7570.54
+        }
+      ],
+      "trace_truncated": false
+    },
+    {
+      "id": "E2",
+      "kind": "scenario",
+      "scenario": "S2",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "scope": true,
+        "root_cause": true,
+        "reconciliation_within_5pct": true,
+        "evidence_sql": true,
+        "within_limits": true
+      },
+      "status": "completed",
+      "causal_path": [
+        "channel=CH003",
+        "promotion=PRM002"
+      ],
+      "reconciliation": {
+        "total_change": 535.0,
+        "explained_sum": 535.0,
+        "gap_percent": 0.0,
+        "passed": true
+      },
+      "query_count": 7,
+      "seconds": 3.55,
+      "trace": [
+        {
+          "stage": "uc05.plan"
+        },
+        {
+          "stage": "uc05_finished",
+          "duration_ms": 3554.37
+        }
+      ],
+      "trace_truncated": false
+    },
+    {
+      "id": "E3",
+      "kind": "scenario",
+      "scenario": "S3",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "scope": true,
+        "root_cause": true,
+        "reconciliation_within_5pct": true,
+        "evidence_sql": true,
+        "within_limits": true
+      },
+      "status": "completed",
+      "causal_path": [
+        "metric=refund",
+        "channel=CH002",
+        "order_status=returned"
+      ],
+      "reconciliation": {
+        "total_change": -1202253850.0,
+        "explained_sum": -1202253850.0,
+        "gap_percent": 0.0,
+        "passed": true
+      },
+      "query_count": 6,
+      "seconds": 2.31,
+      "trace": [
+        {
+          "stage": "uc05.plan"
+        },
+        {
+          "stage": "uc05_finished",
+          "duration_ms": 2307.9
+        }
+      ],
+      "trace_truncated": false
+    },
+    {
+      "id": "E4",
+      "kind": "false_premise",
+      "scenario": null,
+      "passed": true,
+      "checks": {
+        "status": true,
+        "no_cause_built": true,
+        "single_query": true,
+        "says_premise_wrong": true
+      },
+      "status": "premise_false",
+      "causal_path": [],
+      "reconciliation": null,
+      "query_count": 1,
+      "seconds": 0.19,
+      "trace": [
+        {
+          "stage": "uc05.plan"
+        },
+        {
+          "stage": "uc05_finished",
+          "duration_ms": 185.42
+        }
+      ],
+      "trace_truncated": false
+    },
+    {
+      "id": "E5",
+      "kind": "resume",
+      "scenario": null,
+      "passed": true,
+      "checks": {
+        "crashed_after_step_2": true,
+        "plan_has_4_plus_steps": true,
+        "no_completed_query_rerun": true,
+        "same_conclusion_as_uninterrupted": true
+      },
+      "status": "completed",
+      "causal_path": [
+        "metric=refund",
+        "channel=CH002",
+        "order_status=returned"
+      ],
+      "reconciliation": {
+        "total_change": -1202253850.0,
+        "explained_sum": -1202253850.0,
+        "gap_percent": 0.0,
+        "passed": true
+      },
+      "query_count": 6,
+      "seconds": 4.32,
+      "trace": [
+        {
+          "stage": "uc05.plan"
+        },
+        {
+          "stage": "uc05_finished",
+          "duration_ms": 4317.31
+        }
+      ],
+      "trace_truncated": false
+    },
+    {
+      "id": "E6",
+      "kind": "edit_plan",
+      "scenario": null,
+      "passed": true,
+      "checks": {
+        "paused_for_review": true,
+        "invalid_patch_rejected": true,
+        "plan_follows_edit": true,
+        "dropped_dimension_not_queried": true,
+        "edited_flag": true,
+        "completed": true
+      },
+      "status": "completed",
+      "causal_path": [
+        "channel=CH003",
+        "category=Sức khỏe và làm đẹp"
+      ],
+      "reconciliation": {
+        "total_change": 535.0,
+        "explained_sum": 535.0,
+        "gap_percent": 0.0,
+        "passed": true
+      },
+      "query_count": 5,
+      "seconds": 2.72,
+      "trace": [
+        {
+          "stage": "uc05.plan"
+        },
+        {
+          "stage": "uc05_finished",
+          "duration_ms": 2721.19
+        }
+      ],
+      "trace_truncated": false
+    },
+    {
+      "id": "E7",
+      "kind": "step_failure",
+      "scenario": null,
+      "passed": true,
+      "checks": {
+        "step_failed": true,
+        "bounded_retry": true,
+        "other_branches_continued": true,
+        "analysis_not_broken": true,
+        "failure_reported": true
+      },
+      "status": "completed",
+      "causal_path": [
+        "category=Đồng hồ và quà tặng"
+      ],
+      "reconciliation": {
+        "total_change": -611.0,
+        "explained_sum": -611.0,
+        "gap_percent": 0.0,
+        "passed": true
+      },
+      "query_count": 9,
+      "seconds": 2.38,
+      "trace": [
+        {
+          "stage": "uc05.plan"
+        },
+        {
+          "stage": "uc05_finished",
+          "duration_ms": 2382.84
+        }
+      ],
+      "trace_truncated": false
+    },
+    {
+      "id": "E8",
+      "kind": "limit",
+      "scenario": null,
+      "passed": true,
+      "checks": {
+        "status": true,
+        "query_budget_respected": true,
+        "reports_unanalyzed": true
+      },
+      "status": "limit_reached",
+      "causal_path": [
+        "channel=CH001"
+      ],
+      "reconciliation": {
+        "total_change": -611.0,
+        "explained_sum": -611.0,
+        "gap_percent": 0.0,
+        "passed": true
+      },
+      "query_count": 3,
+      "seconds": 1.02,
+      "trace": [
+        {
+          "stage": "uc05.plan"
+        },
+        {
+          "stage": "uc05_finished",
+          "duration_ms": 1019.82
+        }
+      ],
+      "trace_truncated": false
+    },
+    {
+      "id": "E9",
+      "kind": "incomplete_period",
+      "scenario": null,
+      "passed": true,
+      "checks": {
+        "status": true,
+        "no_cause_built": true
+      },
+      "status": "incomplete_period",
+      "causal_path": [],
+      "reconciliation": null,
+      "query_count": 1,
+      "seconds": 0.72,
+      "trace": [
+        {
+          "stage": "uc05.plan"
+        },
+        {
+          "stage": "uc05_finished",
+          "duration_ms": 716.73
+        }
+      ],
+      "trace_truncated": false
+    }
+  ],
+  "summary": {
+    "root_cause_found": "3/3",
+    "scenarios_threshold_met": true,
+    "reconciliation_all_passed": true,
+    "other_cases_passed": "6/6"
+  },
+  "passed": true
+}

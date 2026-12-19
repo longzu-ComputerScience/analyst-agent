@@ -1,0 +1,870 @@
+db-tools: starting MCP server
+[12/09/26 02:46:00] INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "list_tables",                            
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 32.652,                            
+                             "row_count": 15, "error_code":                    
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             ListToolsRequest                                  
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+[12/09/26 02:46:01] INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 139.975,                           
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 25.525,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 26.798,                            
+                             "row_count": 3, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 25.669,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 31.802,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 27.101,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 26.659,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 24.588,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 25.136,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 45.62,                             
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+[12/09/26 02:46:02] INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 26.971,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 25.43,                             
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 27.199,                            
+                             "row_count": 3, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 25.367,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 27.725,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+[12/09/26 02:46:19] INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "explain_query",                          
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 102.286,                           
+                             "row_count": 1, "error_code":                     
+                             null, "sql_fingerprint":                          
+                             "64ac6bd6fe6617b115e8b5545e0f2                    
+                             cbf42a3d896ab4d5ca8683e70fed37                    
+                             b17f4"}                                           
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "run_query",                              
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 135.851,                           
+                             "row_count": 1, "error_code":                     
+                             null, "sql_fingerprint":                          
+                             "64ac6bd6fe6617b115e8b5545e0f2                    
+                             cbf42a3d896ab4d5ca8683e70fed37                    
+                             b17f4"}                                           
+db-tools: starting MCP server
+[12/09/26 02:46:27] INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "list_tables",                            
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 31.281,                            
+                             "row_count": 15, "error_code":                    
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             ListToolsRequest                                  
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 26.457,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 50.491,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 25.257,                            
+                             "row_count": 3, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 23.843,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+[12/09/26 02:46:28] INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 24.071,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 24.256,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 24.033,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 28.591,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 48.625,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 27.66,                             
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 43.298,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 45.865,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 26.869,                            
+                             "row_count": 3, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 35.61,                             
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+[12/09/26 02:46:29] INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 44.969,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+[12/09/26 02:46:45] INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "explain_query",                          
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 65.944,                            
+                             "row_count": 1, "error_code":                     
+                             null, "sql_fingerprint":                          
+                             "6e54cc74cd07133b2f8a6ca1d1a99                    
+                             9ce061ae5ff342af915fd64f345bbc                    
+                             fb35a"}                                           
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+[12/09/26 02:46:46] INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "run_query",                              
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 193.656,                           
+                             "row_count": 1, "error_code":                     
+                             null, "sql_fingerprint":                          
+                             "6e54cc74cd07133b2f8a6ca1d1a99                    
+                             9ce061ae5ff342af915fd64f345bbc                    
+                             fb35a"}                                           
+db-tools: starting MCP server
+[12/09/26 02:46:55] INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "list_tables",                            
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 29.591,                            
+                             "row_count": 15, "error_code":                    
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             ListToolsRequest                                  
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 29.072,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 48.879,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 30.385,                            
+                             "row_count": 3, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 46.58,                             
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 27.821,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 44.645,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+[12/09/26 02:46:56] INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 26.792,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 26.017,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 48.358,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 37.218,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 28.031,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 25.093,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 49.474,                            
+                             "row_count": 3, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 25.492,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 27.9,                              
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+db-tools: starting MCP server
+[12/09/26 02:47:15] INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "list_tables",                            
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 45.377,                            
+                             "row_count": 15, "error_code":                    
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             ListToolsRequest                                  
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 55.499,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 44.999,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 99.895,                            
+                             "row_count": 3, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 58.315,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+[12/09/26 02:47:16] INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 100.622,                           
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 31.661,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 28.206,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 48.547,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 27.99,                             
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 107.944,                           
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+[12/09/26 02:47:17] INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 52.811,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 39.643,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 106.174,                           
+                             "row_count": 3, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 25.114,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "describe_table",                         
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 52.363,                            
+                             "row_count": 0, "error_code":                     
+                             null, "sql_fingerprint": null}                    
+[12/09/26 02:47:33] INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "explain_query",                          
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 67.907,                            
+                             "row_count": 1, "error_code":                     
+                             null, "sql_fingerprint":                          
+                             "64ac6bd6fe6617b115e8b5545e0f2                    
+                             cbf42a3d896ab4d5ca8683e70fed37                    
+                             b17f4"}                                           
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     {"stage": "mcp.tool_call",     output_safety.py:30
+                             "tool": "run_query",                              
+                             "client_id":                                      
+                             "b62209de-ca95-4ec0-93b8-43e01                    
+                             66fd37c", "scope":                                
+                             "business:read,data:read",                        
+                             "transport": "stdio",                             
+                             "duration_ms": 136.946,                           
+                             "row_count": 1, "error_code":                     
+                             null, "sql_fingerprint":                          
+                             "64ac6bd6fe6617b115e8b5545e0f2                    
+                             cbf42a3d896ab4d5ca8683e70fed37                    
+                             b17f4"}                                           

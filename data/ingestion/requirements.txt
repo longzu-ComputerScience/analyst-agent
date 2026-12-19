@@ -1,0 +1,5 @@
+psycopg[binary]==3.3.6
+pglast==7.21
+psutil==7.2.2
+python-dotenv==1.2.4
+argon2-cffi==25.1.0

@@ -1,0 +1,134 @@
+{
+  "date": "2026-11-06T18:56:35.551029+07:00",
+  "scope": "UC04 only",
+  "model": "cx/gpt-5.6-terra",
+  "snapshot": "local-20261106-final",
+  "narration": "model",
+  "coverage_complete": true,
+  "conversations": 5,
+  "turns": 27,
+  "passed_turns": 27,
+  "followup_sql_turns": 20,
+  "passed_followup_sql_turns": 20,
+  "execution_accuracy": 1.0,
+  "compaction": {
+    "passed": true,
+    "turns": 8,
+    "compacted_at": [
+      7
+    ],
+    "summary_fields": [
+      "analysis_state",
+      "conclusions",
+      "goal",
+      "open_questions"
+    ],
+    "state_preserved": true,
+    "context_stats": [
+      {
+        "before_tokens": 8182,
+        "trigger": "turns",
+        "compacted": true,
+        "summarized_turns": 4,
+        "summary_through": 4,
+        "summary_output_format": "json_content",
+        "after_tokens": 8272,
+        "retained_turns": 2
+      }
+    ]
+  },
+  "clarification": {
+    "passed": true,
+    "turns": 4,
+    "same_run_resume": true
+  },
+  "checks": {
+    "python_passed": 214,
+    "frontend_passed": 163,
+    "frontend_typecheck": true
+  },
+  "uc04_acceptance_passed": true,
+  "conversation_results": [
+    {
+      "id": "UC04-01",
+      "passed": 5,
+      "turns": 5
+    },
+    {
+      "id": "UC04-02",
+      "passed": 5,
+      "turns": 5
+    },
+    {
+      "id": "UC04-03",
+      "passed": 5,
+      "turns": 5
+    },
+    {
+      "id": "UC04-04",
+      "passed": 6,
+      "turns": 6
+    },
+    {
+      "id": "UC04-05",
+      "passed": 6,
+      "turns": 6
+    }
+  ],
+  "provenance": [
+    {
+      "path": "evals\\uc04\\results\\final-state-20261106\\core.json",
+      "sha256": "12403e24de91ff3996a467d7dbdaed2e9241e5f0477f0d235340a4d6398fc949"
+    },
+    {
+      "path": "evals\\uc04\\results\\final-state-20261106\\compaction.json",
+      "sha256": "7824bdc50474b06bfefb2c90e5d370fd74501d7681779e883f4826ed3e7c5f5d"
+    },
+    {
+      "path": "evals\\uc04\\results\\final-state-20261106\\clarification.json",
+      "sha256": "7b0f10f467885b25dbde4c4a3f1ac3e4cd6a632ad688b7ead363a99e064373ad"
+    }
+  ],
+  "method": "Full core run, optional whole-conversation replacements, and independent compaction/clarification runs. Source reports are retained with SHA256 provenance.",
+  "limits": [
+    "One reviewed dataset snapshot and one model configuration; not a universal accuracy guarantee.",
+    "Planning, SQL, summary and narration use the configured model; result validation may use the application narration fallback.",
+    "Short-history compaction checks correctness and scheduling, not token reduction.",
+    "UC07 implementation and integration are outside this acceptance."
+  ],
+  "validation_usage": {
+    "reports": [
+      {
+        "path": "evals\\uc04\\results\\final-state-20261106\\core.json",
+        "tokens": {
+          "input_tokens": 304396,
+          "output_tokens": 10727,
+          "total_tokens": 315123
+        }
+      },
+      {
+        "path": "evals\\uc04\\results\\final-state-20261106\\compaction.json",
+        "tokens": {
+          "input_tokens": 96397,
+          "output_tokens": 3454,
+          "total_tokens": 99851
+        }
+      },
+      {
+        "path": "evals\\uc04\\results\\final-state-20261106\\clarification.json",
+        "tokens": {
+          "input_tokens": 37688,
+          "output_tokens": 1151,
+          "total_tokens": 38839
+        }
+      }
+    ],
+    "tokens": {
+      "input_tokens": 438481,
+      "output_tokens": 15332,
+      "total_tokens": 453813
+    },
+    "scope": "Only provenance source reports; unrelated historical/diagnostic runs are excluded.",
+    "pricing": null
+  }
+}

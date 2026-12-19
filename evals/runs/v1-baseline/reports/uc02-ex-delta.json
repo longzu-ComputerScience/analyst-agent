@@ -1,0 +1,83 @@
+{
+  "suite": "uc02-ex-semantic-context",
+  "timestamp": "2026-12-07T12:29:42.041111+00:00",
+  "dataset_snapshot": "dataset-v2-local",
+  "schema_version": "5b85913c7e5113c01fc8ea756f3021dabd84701b6dde9e2a4227c723fa5650ab",
+  "knowledge_release": "release_70efe56f29044f7f9184fa97c2b9adae",
+  "model": "cx/gpt-5.6-terra",
+  "reused_with_context_from_full": true,
+  "completeness": "complete",
+  "case_count": 13,
+  "execution_accuracy_without_semantic_context": 0.3076923076923077,
+  "execution_accuracy_with_semantic_context": 0.8461538461538461,
+  "improvement_percentage_points": 53.85,
+  "target_percentage_points": 15,
+  "target_met": true,
+  "cases": [
+    {
+      "id": "UC01-H01",
+      "ex_without_context": false,
+      "ex_with_context": true
+    },
+    {
+      "id": "UC01-H02",
+      "ex_without_context": false,
+      "ex_with_context": true
+    },
+    {
+      "id": "UC01-H03",
+      "ex_without_context": true,
+      "ex_with_context": false
+    },
+    {
+      "id": "UC01-H04",
+      "ex_without_context": true,
+      "ex_with_context": true
+    },
+    {
+      "id": "UC01-H05",
+      "ex_without_context": true,
+      "ex_with_context": false
+    },
+    {
+      "id": "UC01-H06",
+      "ex_without_context": false,
+      "ex_with_context": true
+    },
+    {
+      "id": "UC01-H08",
+      "ex_without_context": false,
+      "ex_with_context": true
+    },
+    {
+      "id": "UC01-M01",
+      "ex_without_context": false,
+      "ex_with_context": true
+    },
+    {
+      "id": "UC01-M02",
+      "ex_without_context": true,
+      "ex_with_context": true
+    },
+    {
+      "id": "UC01-M03",
+      "ex_without_context": false,
+      "ex_with_context": true
+    },
+    {
+      "id": "UC01-M04",
+      "ex_without_context": false,
+      "ex_with_context": true
+    },
+    {
+      "id": "UC01-M06",
+      "ex_without_context": false,
+      "ex_with_context": true
+    },
+    {
+      "id": "UC01-M07",
+      "ex_without_context": false,
+      "ex_with_context": true
+    }
+  ]
+}

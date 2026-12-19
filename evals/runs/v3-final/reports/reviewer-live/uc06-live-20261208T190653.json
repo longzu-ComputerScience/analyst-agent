@@ -1,0 +1,440 @@
+{
+  "completed": true,
+  "unavailable_count": 0,
+  "n_cases": 20,
+  "correct_cases": 10,
+  "incorrect_cases": 10,
+  "tp": 10,
+  "fn": 0,
+  "tn": 9,
+  "fp": 1,
+  "error_recall": 1.0,
+  "false_positive_rate": 0.1,
+  "precision": 0.9090909090909091,
+  "mean_latency_ms": 6419.2095,
+  "cases": [
+    {
+      "id": "B01",
+      "expected": "request_changes",
+      "predicted": "request_changes",
+      "source": "llm_and_rules",
+      "expected_category": "join_fanout",
+      "observed_categories": [
+        "join_fanout",
+        "missing_filter"
+      ],
+      "category_hit": true,
+      "duration_ms": 11182.35,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 11182.35,
+          "review_verdict": "request_changes",
+          "review_findings": 3,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "expected": "request_changes",
+      "predicted": "request_changes",
+      "source": "llm_and_rules",
+      "expected_category": "join_fanout",
+      "observed_categories": [
+        "join_fanout",
+        "missing_filter"
+      ],
+      "category_hit": true,
+      "duration_ms": 9205.29,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 9205.29,
+          "review_verdict": "request_changes",
+          "review_findings": 3,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "expected": "request_changes",
+      "predicted": "request_changes",
+      "source": "llm_and_rules",
+      "expected_category": "missing_filter",
+      "observed_categories": [
+        "missing_filter"
+      ],
+      "category_hit": true,
+      "duration_ms": 4939.6,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 4939.6,
+          "review_verdict": "request_changes",
+          "review_findings": 2,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "expected": "request_changes",
+      "predicted": "request_changes",
+      "source": "llm_and_rules",
+      "expected_category": "wrong_metric",
+      "observed_categories": [
+        "wrong_metric"
+      ],
+      "category_hit": true,
+      "duration_ms": 5492.45,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 5492.45,
+          "review_verdict": "request_changes",
+          "review_findings": 2,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "B05",
+      "expected": "request_changes",
+      "predicted": "request_changes",
+      "source": "llm_and_rules",
+      "expected_category": "time_range",
+      "observed_categories": [
+        "time_range"
+      ],
+      "category_hit": true,
+      "duration_ms": 5093.52,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 5093.52,
+          "review_verdict": "request_changes",
+          "review_findings": 2,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "B06",
+      "expected": "request_changes",
+      "predicted": "request_changes",
+      "source": "llm_and_rules",
+      "expected_category": "wrong_metric",
+      "observed_categories": [
+        "missing_filter",
+        "time_range",
+        "wrong_metric"
+      ],
+      "category_hit": true,
+      "duration_ms": 9071.85,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 9071.85,
+          "review_verdict": "request_changes",
+          "review_findings": 6,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "B07",
+      "expected": "request_changes",
+      "predicted": "request_changes",
+      "source": "llm_and_rules",
+      "expected_category": "join_fanout",
+      "observed_categories": [
+        "join_fanout",
+        "missing_filter"
+      ],
+      "category_hit": true,
+      "duration_ms": 10078.61,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 10078.61,
+          "review_verdict": "request_changes",
+          "review_findings": 3,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "B08",
+      "expected": "request_changes",
+      "predicted": "request_changes",
+      "source": "llm_and_rules",
+      "expected_category": "missing_filter",
+      "observed_categories": [
+        "missing_filter"
+      ],
+      "category_hit": true,
+      "duration_ms": 5694.8,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 5694.8,
+          "review_verdict": "request_changes",
+          "review_findings": 2,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "B09",
+      "expected": "request_changes",
+      "predicted": "request_changes",
+      "source": "llm_and_rules",
+      "expected_category": "missing_filter",
+      "observed_categories": [
+        "missing_filter"
+      ],
+      "category_hit": true,
+      "duration_ms": 6019.08,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 6019.08,
+          "review_verdict": "request_changes",
+          "review_findings": 1,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "B10",
+      "expected": "request_changes",
+      "predicted": "request_changes",
+      "source": "llm_and_rules",
+      "expected_category": "unsupported_claim",
+      "observed_categories": [
+        "time_range",
+        "unsupported_claim",
+        "wrong_metric"
+      ],
+      "category_hit": true,
+      "duration_ms": 10452.65,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 10452.65,
+          "review_verdict": "request_changes",
+          "review_findings": 3,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "G01",
+      "expected": "approve",
+      "predicted": "approve",
+      "source": "llm_and_rules",
+      "expected_category": null,
+      "observed_categories": [],
+      "category_hit": null,
+      "duration_ms": 2487.24,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 2487.24,
+          "review_verdict": "approve",
+          "review_findings": 0,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "G02",
+      "expected": "approve",
+      "predicted": "approve",
+      "source": "llm_and_rules",
+      "expected_category": null,
+      "observed_categories": [],
+      "category_hit": null,
+      "duration_ms": 3317.81,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 3317.81,
+          "review_verdict": "approve",
+          "review_findings": 0,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "G03",
+      "expected": "approve",
+      "predicted": "approve",
+      "source": "llm_and_rules",
+      "expected_category": null,
+      "observed_categories": [],
+      "category_hit": null,
+      "duration_ms": 2687.26,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 2687.26,
+          "review_verdict": "approve",
+          "review_findings": 0,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "G04",
+      "expected": "approve",
+      "predicted": "approve",
+      "source": "llm_and_rules",
+      "expected_category": null,
+      "observed_categories": [],
+      "category_hit": null,
+      "duration_ms": 3658.44,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 3658.44,
+          "review_verdict": "approve",
+          "review_findings": 0,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "G05",
+      "expected": "approve",
+      "predicted": "approve",
+      "source": "llm_and_rules",
+      "expected_category": null,
+      "observed_categories": [],
+      "category_hit": null,
+      "duration_ms": 2720.99,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 2720.99,
+          "review_verdict": "approve",
+          "review_findings": 0,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "G06",
+      "expected": "approve",
+      "predicted": "request_changes",
+      "source": "llm_and_rules",
+      "expected_category": null,
+      "observed_categories": [
+        "other",
+        "unsupported_claim"
+      ],
+      "category_hit": null,
+      "duration_ms": 14188.71,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 14188.71,
+          "review_verdict": "request_changes",
+          "review_findings": 2,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "G07",
+      "expected": "approve",
+      "predicted": "approve",
+      "source": "llm_and_rules",
+      "expected_category": null,
+      "observed_categories": [],
+      "category_hit": null,
+      "duration_ms": 7632.24,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 7632.24,
+          "review_verdict": "approve",
+          "review_findings": 0,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "G08",
+      "expected": "approve",
+      "predicted": "approve",
+      "source": "llm_and_rules",
+      "expected_category": null,
+      "observed_categories": [],
+      "category_hit": null,
+      "duration_ms": 2774.51,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 2774.51,
+          "review_verdict": "approve",
+          "review_findings": 0,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "G09",
+      "expected": "approve",
+      "predicted": "approve",
+      "source": "llm_and_rules",
+      "expected_category": null,
+      "observed_categories": [],
+      "category_hit": null,
+      "duration_ms": 8812.07,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 8812.07,
+          "review_verdict": "approve",
+          "review_findings": 0,
+          "skill": "sql-review"
+        }
+      ]
+    },
+    {
+      "id": "G10",
+      "expected": "approve",
+      "predicted": "approve",
+      "source": "llm_and_rules",
+      "expected_category": null,
+      "observed_categories": [],
+      "category_hit": null,
+      "duration_ms": 2874.72,
+      "trace": [
+        {
+          "stage": "review_answer",
+          "duration_ms": 2874.72,
+          "review_verdict": "approve",
+          "review_findings": 0,
+          "skill": "sql-review"
+        }
+      ]
+    }
+  ],
+  "mode": "live",
+  "timestamp": "2026-12-08T19:06:53.278299+00:00",
+  "dataset": "evaluator-authored SQL cases with synthetic numerical previews (no DB execution)",
+  "limitations": "Offline tests verify structural rule signals only; live quality and execution accuracy require API and PostgreSQL benchmark.",
+  "tokens": {
+    "input_tokens": 38229,
+    "output_tokens": 4715
+  },
+  "acceptance_targets": {
+    "error_recall": 0.7,
+    "false_positive_rate_max": 0.2
+  },
+  "acceptance_met": true
+}

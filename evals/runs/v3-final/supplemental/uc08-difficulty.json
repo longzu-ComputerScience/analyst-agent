@@ -1,0 +1,69 @@
+{
+  "rubric": "uc08-sql-policy-v1",
+  "source_sha256": "5dd1d5b0d377ea3de762e20b6d9e27e4f4df9e99a3960a1d7ef47fd2dcf3c4d4",
+  "source_commit": "938d1f4c84338c9904c56c977b1d609c4f4aaf56",
+  "source_snapshot": "dataset-v2-local",
+  "source_mode": "postgres",
+  "execution_accuracy_by_difficulty": {
+    "easy": {
+      "expected": 3,
+      "verified": 3,
+      "passed": 3,
+      "ex": 1.0
+    },
+    "medium": {
+      "expected": 3,
+      "verified": 3,
+      "passed": 3,
+      "ex": 1.0
+    },
+    "hard": {
+      "expected": 2,
+      "verified": 2,
+      "passed": 2,
+      "ex": 1.0
+    }
+  },
+  "cases": [
+    {
+      "id": "A01",
+      "difficulty": "easy",
+      "ex_passed": true
+    },
+    {
+      "id": "A02",
+      "difficulty": "medium",
+      "ex_passed": true
+    },
+    {
+      "id": "A03",
+      "difficulty": "easy",
+      "ex_passed": true
+    },
+    {
+      "id": "A04",
+      "difficulty": "medium",
+      "ex_passed": true
+    },
+    {
+      "id": "A05",
+      "difficulty": "easy",
+      "ex_passed": true
+    },
+    {
+      "id": "A06",
+      "difficulty": "medium",
+      "ex_passed": true
+    },
+    {
+      "id": "A07",
+      "difficulty": "hard",
+      "ex_passed": true
+    },
+    {
+      "id": "A08",
+      "difficulty": "hard",
+      "ex_passed": true
+    }
+  ]
+}

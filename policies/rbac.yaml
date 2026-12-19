@@ -1,0 +1,109 @@
+# Machine-readable Phase 1 RBAC baseline. Default deny for sensitive data.
+# This file is a policy configuration starter; runtime enforcement code is still required.
+version: "1.1.0"
+default_effect: deny
+status_mapping:
+  access_denied: permission_denied
+  missing_data_source: cannot_answer
+  ambiguous_request: ambiguous
+  technical_failure: error
+
+classification:
+  pii_direct:
+    - customers.customer_name
+    - customers.customer_phone
+    - customers.customer_email
+    - customers.customer_address
+    - employees.employee_name
+    - employees.employee_phone
+    - employees.employee_email
+  sensitive_compensation:
+    - employees.salary
+  identifier:
+    - customers.customer_id
+    - customers.customer_unique_id
+    - employees.employee_id
+
+roles:
+  regional_manager:
+    grants:
+      - business:read
+    sensitive_fields: {}
+    row_scope:
+      table: orders
+      column: region_id
+      value_from: authenticated_principal.assigned_region
+    explicit_out_of_scope: deny
+  marketing_analyst:
+    grants:
+      - business:read
+    sensitive_fields: {}
+    identifier_operations:
+      customers.customer_id: [join, aggregate]
+      customers.customer_unique_id: [join, aggregate, group_by]
+      orders.customer_id: [join, aggregate]
+    identifier_projection: deny_by_default
+    row_scope: null
+  hr_staff:
+    grants:
+      - hr:read
+      - hr:compensation:read
+    sensitive_fields:
+      employees.employee_name: [select]
+      employees.department: [select, group_by]
+      employees.salary:
+        required_scope: hr:compensation:read
+        operations: [select, aggregate, group_by]
+      employees.employee_phone:
+        required_scope: hr:contact:read
+        operations: [select]
+        mask_required: true
+      employees.employee_email:
+        required_scope: hr:contact:read
+        operations: [select]
+        mask_required: true
+    customer_pii: deny
+  data_admin:
+    grants:
+      - schema:read
+      - metadata:write
+      - expensive_query:approve
+    sensitive_fields: {}
+    raw_pii_access: deny_by_default
+    required_scope_for_explicit_exception: data:sensitive
+    explicit_field_grant_required: true
+
+# Only HR contact fields may be masked, and ONLY when the authenticated
+# principal explicitly carries hr:contact:read. This does not grant customer
+# contact access, and never permits predicates/aggregates on masked fields.
+masking:
+  enabled: true
+  default: deny
+  configured_fields:
+    employees.employee_phone: phone
+    employees.employee_email: email
+
+# UC-09. MCP scope is a gate for calling a tool, not a grant on columns or rows.
+# Derived from an already authenticated principal; never read from tool arguments.
+# Column and row policy above stays authoritative.
+mcp_clients:
+  version: "1.0.0"
+  scopes:
+    schema:read: []
+    data:read: [schema:read]
+    data:sensitive: []
+  derived_from_role:
+    data_admin: [schema:read]
+    marketing_analyst: [schema:read, data:read]
+    regional_manager: [schema:read, data:read]
+    hr_staff: [schema:read, data:read]
+  # Original scopes that also make the sensitive-data flag available.
+  sensitive_flag_scope: data:sensitive
+  # Tools requiring a scope. Resources reuse the metadata gate.
+  tools:
+    list_tables: schema:read
+    describe_table: schema:read
+    explain_query: data:read
+    run_query: data:read
+    sample_rows: data:read
+  regions: [BAC, TRUNG, NAM]

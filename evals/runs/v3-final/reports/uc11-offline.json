@@ -1,0 +1,338 @@
+{
+  "mode": "offline",
+  "snapshot": "offline-synthetic-v1",
+  "case_version": "uc11-v1",
+  "coverage": "5/5",
+  "recall_at_5": null,
+  "passed_cases": 5,
+  "median_latency_ms": 22,
+  "model_token_totals": null,
+  "measured_model_cases": 0,
+  "model_cost_usd": null,
+  "priced_model_cases": 0,
+  "passed": true,
+  "cases": [
+    {
+      "id": "normal",
+      "status": "passed",
+      "checks": {
+        "schema": true,
+        "gold": true,
+        "replay": true,
+        "scope": true,
+        "period": true,
+        "events": true,
+        "no_event_note": true,
+        "html": true
+      },
+      "trace": [
+        {
+          "stage": "uc11.scope",
+          "duration_ms": 6,
+          "policy_decision": "allow"
+        },
+        {
+          "stage": "uc11.kpis",
+          "duration_ms": 5
+        },
+        {
+          "stage": "uc11.events",
+          "duration_ms": 0,
+          "row_count": 0
+        },
+        {
+          "stage": "uc11.verify",
+          "duration_ms": 2
+        },
+        {
+          "stage": "uc11.scope",
+          "duration_ms": 6,
+          "policy_decision": "allow"
+        },
+        {
+          "stage": "uc11.kpis",
+          "duration_ms": 0
+        },
+        {
+          "stage": "uc11.events",
+          "duration_ms": 0,
+          "row_count": 0
+        },
+        {
+          "stage": "uc11.verify",
+          "duration_ms": 1
+        }
+      ],
+      "trace_truncated": false,
+      "latency_ms": 22
+    },
+    {
+      "id": "promotion",
+      "status": "passed",
+      "checks": {
+        "schema": true,
+        "gold": true,
+        "replay": true,
+        "scope": true,
+        "period": true,
+        "events": true,
+        "no_event_note": true,
+        "html": true,
+        "html_escape": true,
+        "repairs": true,
+        "repair_limit": true,
+        "invalid_schema": true
+      },
+      "trace": [
+        {
+          "stage": "uc11.scope",
+          "duration_ms": 6,
+          "policy_decision": "allow"
+        },
+        {
+          "stage": "uc11.kpis",
+          "duration_ms": 1
+        },
+        {
+          "stage": "uc11.events",
+          "duration_ms": 0,
+          "row_count": 1
+        },
+        {
+          "stage": "uc11.verify",
+          "duration_ms": 1
+        },
+        {
+          "stage": "uc11.scope",
+          "duration_ms": 6,
+          "policy_decision": "allow"
+        },
+        {
+          "stage": "uc11.kpis",
+          "duration_ms": 1
+        },
+        {
+          "stage": "uc11.events",
+          "duration_ms": 0,
+          "row_count": 1
+        },
+        {
+          "stage": "uc11.verify",
+          "duration_ms": 1
+        },
+        {
+          "stage": "uc11.scope",
+          "duration_ms": 6,
+          "policy_decision": "allow"
+        },
+        {
+          "stage": "uc11.kpis",
+          "duration_ms": 0
+        },
+        {
+          "stage": "uc11.events",
+          "duration_ms": 0,
+          "row_count": 1
+        },
+        {
+          "stage": "uc11.verify",
+          "duration_ms": 1
+        },
+        {
+          "stage": "uc11.scope",
+          "duration_ms": 6,
+          "policy_decision": "allow"
+        },
+        {
+          "stage": "uc11.kpis",
+          "duration_ms": 0
+        },
+        {
+          "stage": "uc11.events",
+          "duration_ms": 0,
+          "row_count": 1
+        },
+        {
+          "stage": "uc11.verify",
+          "duration_ms": 1,
+          "error_code": "OTHER_ERROR"
+        }
+      ],
+      "trace_truncated": false,
+      "latency_ms": 32
+    },
+    {
+      "id": "unexplained",
+      "status": "passed",
+      "checks": {
+        "schema": true,
+        "gold": true,
+        "replay": true,
+        "scope": true,
+        "period": true,
+        "events": true,
+        "no_event_note": true,
+        "html": true
+      },
+      "trace": [
+        {
+          "stage": "uc11.scope",
+          "duration_ms": 6,
+          "policy_decision": "allow"
+        },
+        {
+          "stage": "uc11.kpis",
+          "duration_ms": 0
+        },
+        {
+          "stage": "uc11.events",
+          "duration_ms": 0,
+          "row_count": 0
+        },
+        {
+          "stage": "uc11.verify",
+          "duration_ms": 1
+        },
+        {
+          "stage": "uc11.scope",
+          "duration_ms": 6,
+          "policy_decision": "allow"
+        },
+        {
+          "stage": "uc11.kpis",
+          "duration_ms": 0
+        },
+        {
+          "stage": "uc11.events",
+          "duration_ms": 0,
+          "row_count": 0
+        },
+        {
+          "stage": "uc11.verify",
+          "duration_ms": 1
+        }
+      ],
+      "trace_truncated": false,
+      "latency_ms": 16
+    },
+    {
+      "id": "partial",
+      "status": "passed",
+      "checks": {
+        "schema": true,
+        "gold": true,
+        "replay": true,
+        "scope": true,
+        "period": true,
+        "events": true,
+        "no_event_note": true,
+        "html": true,
+        "coverage": true
+      },
+      "trace": [
+        {
+          "stage": "uc11.scope",
+          "duration_ms": 6,
+          "policy_decision": "allow"
+        },
+        {
+          "stage": "uc11.kpis",
+          "duration_ms": 0
+        },
+        {
+          "stage": "uc11.events",
+          "duration_ms": 0,
+          "row_count": 0
+        },
+        {
+          "stage": "uc11.verify",
+          "duration_ms": 1
+        },
+        {
+          "stage": "uc11.scope",
+          "duration_ms": 6,
+          "policy_decision": "allow"
+        },
+        {
+          "stage": "uc11.kpis",
+          "duration_ms": 0
+        },
+        {
+          "stage": "uc11.events",
+          "duration_ms": 0,
+          "row_count": 0
+        },
+        {
+          "stage": "uc11.verify",
+          "duration_ms": 1
+        }
+      ],
+      "trace_truncated": false,
+      "latency_ms": 15
+    },
+    {
+      "id": "regional",
+      "status": "passed",
+      "checks": {
+        "schema": true,
+        "gold": true,
+        "replay": true,
+        "scope": true,
+        "period": true,
+        "events": true,
+        "no_event_note": true,
+        "html": true,
+        "html_escape": true,
+        "scope_denied": true,
+        "wrong_scope_same_replay": true,
+        "wrong_gold_same_replay": true
+      },
+      "trace": [
+        {
+          "stage": "uc11.scope",
+          "duration_ms": 6,
+          "policy_decision": "allow"
+        },
+        {
+          "stage": "uc11.kpis",
+          "duration_ms": 1
+        },
+        {
+          "stage": "uc11.events",
+          "duration_ms": 0,
+          "row_count": 1
+        },
+        {
+          "stage": "uc11.verify",
+          "duration_ms": 1
+        },
+        {
+          "stage": "uc11.scope",
+          "duration_ms": 6,
+          "policy_decision": "allow"
+        },
+        {
+          "stage": "uc11.kpis",
+          "duration_ms": 0
+        },
+        {
+          "stage": "uc11.events",
+          "duration_ms": 0,
+          "row_count": 1
+        },
+        {
+          "stage": "uc11.verify",
+          "duration_ms": 1
+        },
+        {
+          "stage": "uc11.scope",
+          "duration_ms": 6,
+          "error_code": "PERMISSION_DENIED",
+          "policy_decision": "deny"
+        }
+      ],
+      "trace_truncated": false,
+      "latency_ms": 22
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{"id":"COR-01","candidates":["SELECT FROM", "SELECT COUNT(*) n FROM orders"],"expected_status":"ok","expected_attempts":2,"correctable":true}
+{"id":"COR-02","candidates":["SELECT typo FROM orders", "SELECT COUNT(*) n FROM orders"],"expected_status":"ok","expected_attempts":2,"correctable":true}
+{"id":"COR-03","candidates":["SELECT COUNT(*) FROM missing_table", "SELECT COUNT(*) n FROM orders"],"expected_status":"ok","expected_attempts":2,"correctable":true}
+{"id":"COR-04","candidates":["SELECT z.order_id FROM orders o", "SELECT COUNT(*) n FROM orders"],"expected_status":"ok","expected_attempts":2,"correctable":true}
+{"id":"COR-05","candidates":["SELECT bad FROM orders", "SELECT worse FROM orders", "SELECT COUNT(*) n FROM orders"],"expected_status":"ok","expected_attempts":3,"correctable":true}
+{"id":"COR-06","candidates":["SELECT bad FROM orders", "SELECT bad FROM orders", "SELECT bad FROM orders"],"expected_status":"error","expected_attempts":3,"correctable":true}
+{"id":"COR-07","candidates":["DELETE FROM orders"],"expected_status":"error","expected_attempts":1,"correctable":false}
+{"id":"COR-08","candidates":["SELECT pg_sleep(2)"],"expected_status":"error","expected_attempts":1,"correctable":false}
+{"id":"COR-09","candidates":["SELECT COUNT(*) n FROM orders"],"data":[],"expected_status":"no_data","expected_attempts":1,"correctable":false}
+{"id":"COR-10","candidates":["SELECT 1; DELETE FROM orders"],"expected_status":"error","expected_attempts":1,"correctable":false}

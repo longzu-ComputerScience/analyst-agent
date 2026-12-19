@@ -1,0 +1,26 @@
+{
+  "mode": "live",
+  "passed": true,
+  "runs": 16,
+  "chart_accuracy": 1,
+  "valid_charts": 16,
+  "correct_axes": 16,
+  "runs_with_required_claim_count": 16,
+  "runs_with_required_caveat": 16,
+  "claims_proposed": 29,
+  "claims_rejected": 0,
+  "claims_published": 29,
+  "claims_verified": 29,
+  "numeric_fidelity": 1.0,
+  "mean_latency_ms_per_run": 2704.217025000162,
+  "mean_input_tokens_per_known_run": 287.625,
+  "mean_output_tokens_per_known_run": 65.375,
+  "usage_known_runs": 16,
+  "provider_requests": 16,
+  "usage_observations": 16,
+  "provider_usage_coverage": 1.0,
+  "fallbacks": 0,
+  "adverse_passed": 19,
+  "adverse_runs": 19
+}
+Published 8eb97870-88e3-40a5-a98e-ae309c46cea8: UC03, 16 cases, live, unknown

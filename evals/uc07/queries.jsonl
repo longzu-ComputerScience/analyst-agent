@@ -1,0 +1,12 @@
+{"id":"q01","sql":"SELECT COUNT(*) AS n FROM orders"}
+{"id":"q02","sql":"SELECT order_status, COUNT(*) AS n FROM orders GROUP BY order_status"}
+{"id":"q03","sql":"SELECT channel_id, COUNT(*) AS n FROM orders GROUP BY channel_id"}
+{"id":"q04","sql":"SELECT region_id, COUNT(*) AS n FROM orders GROUP BY region_id"}
+{"id":"q05","sql":"SELECT province_id, COUNT(*) AS n FROM orders GROUP BY province_id ORDER BY n DESC"}
+{"id":"q06","sql":"SELECT DATE_TRUNC('month', order_purchase_timestamp) AS month, COUNT(*) AS n FROM orders GROUP BY month ORDER BY month"}
+{"id":"q07","sql":"SELECT COUNT(*) AS n FROM orders WHERE order_purchase_timestamp >= '2026-06-01' AND order_purchase_timestamp < '2026-07-01'"}
+{"id":"q08","sql":"SELECT COUNT(*) AS n FROM orders WHERE order_purchase_timestamp >= '2026-01-01' AND order_purchase_timestamp < '2027-01-01'"}
+{"id":"q09","sql":"SELECT SUM(price) AS total FROM order_items"}
+{"id":"q10","sql":"SELECT o.channel_id, SUM(i.price) AS total FROM orders o JOIN order_items i ON o.order_id=i.order_id GROUP BY o.channel_id"}
+{"id":"q11","sql":"SELECT p.category_id, SUM(i.price) AS total FROM order_items i JOIN products p ON i.product_id=p.product_id GROUP BY p.category_id ORDER BY total DESC"}
+{"id":"q12","sql":"SELECT channel_id, COUNT(*) AS n, RANK() OVER (ORDER BY COUNT(*) DESC) AS rank FROM orders GROUP BY channel_id"}

@@ -1,0 +1,2026 @@
+{
+  "timestamp": "2026-12-07T14:28:44.366798+00:00",
+  "snapshot": "dataset-v2-local",
+  "model": "cx/gpt-5.6-terra",
+  "commit": "71394ecbb485b2874237034c4eb4548e4056bf09",
+  "coverage_complete": false,
+  "followup_execution_accuracy": 1.0,
+  "followup_sql_turns": 7,
+  "ex_gate_passed": false,
+  "cases": [
+    {
+      "conversation": "UC04-COMPACT",
+      "turn": 1,
+      "expected": "sql",
+      "followup": false,
+      "difficulty": "easy",
+      "run_id": "5d74f313-1b9a-4c20-ab01-6472dc2bcfe3",
+      "resumed_same_run": false,
+      "prior_analysis_state": null,
+      "trace": [
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 131.555,
+          "tool": "list_tables"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 84.731,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 77.965,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 91.196,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 156.717,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 105.19,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 124.717,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 106.433,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 105.699,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 106.875,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 152.191,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 120.349,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 94.112,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 183.087,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 207.014,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 200.883,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "uc04.context"
+        },
+        {
+          "stage": "llm.call",
+          "duration_ms": 5074.77,
+          "tokens": {
+            "input_tokens": 3428,
+            "output_tokens": 165,
+            "total_tokens": 3593
+          }
+        },
+        {
+          "stage": "route_request",
+          "duration_ms": 5156.915,
+          "attempts": 0
+        },
+        {
+          "stage": "parse_intent",
+          "duration_ms": 1115.164,
+          "attempts": 0
+        },
+        {
+          "stage": "llm.call",
+          "duration_ms": 5004.91,
+          "tokens": {
+            "input_tokens": 9505,
+            "output_tokens": 155,
+            "total_tokens": 9660
+          }
+        },
+        {
+          "stage": "generate_sql",
+          "duration_ms": 5161.184,
+          "attempts": 1
+        },
+        {
+          "stage": "validate_sql",
+          "duration_ms": 51.681,
+          "attempts": 1,
+          "policy_decision": "allow"
+        },
+        {
+          "stage": "execute_sql",
+          "attempts": 1
+        }
+      ],
+      "trace_truncated": true,
+      "turn_plan": {
+        "kind": "new",
+        "changes": [
+          {
+            "op": "set",
+            "field": "metric",
+            "value": "order_count"
+          },
+          {
+            "op": "set",
+            "field": "dimensions",
+            "value": []
+          },
+          {
+            "op": "set",
+            "field": "time_range",
+            "value": {
+              "end": "2026-01-01",
+              "start": "2025-01-01"
+            }
+          }
+        ]
+      },
+      "status": "succeeded",
+      "execution_calls": 1,
+      "tokens": {
+        "input_tokens": 13181,
+        "output_tokens": 375,
+        "total_tokens": 13556
+      },
+      "transport": "mcp",
+      "usage_complete": true,
+      "context_stats": [
+        {
+          "before_tokens": 10717,
+          "trigger": null,
+          "compacted": false,
+          "summarized_turns": 0,
+          "after_tokens": 10717,
+          "retained_turns": 0
+        }
+      ],
+      "answer_status": "ok",
+      "intent": {
+        "metric": "order_count",
+        "filters": {},
+        "dimensions": [],
+        "time_range": {
+          "end": "2026-01-01",
+          "start": "2025-01-01"
+        },
+        "is_ambiguous": false,
+        "cannot_answer_reason": null,
+        "clarification_question": null
+      },
+      "actual_sql": "SELECT\n  COUNT(*) AS \"Số đơn hàng\"\nFROM \"orders\" AS \"o\"\nWHERE\n  \"o\".\"order_purchase_timestamp\" >= CAST('2025-01-01 00:00:00' AS TIMESTAMP)\n  AND \"o\".\"order_purchase_timestamp\" < CAST('2026-01-01 00:00:00' AS TIMESTAMP)\nLIMIT 1001",
+      "answer_text": "Số đơn hàng từ ngày 01/01/2025 đến trước ngày 01/01/2026 là 451.001.",
+      "run_error": null,
+      "passed": true,
+      "expected_rows": 1,
+      "actual_rows": 1,
+      "gold_empty": false,
+      "analysis_state": {
+        "metric": "order_count",
+        "dimensions": [],
+        "filters": {},
+        "time_range": {
+          "start": "2025-01-01",
+          "end": "2026-01-01"
+        },
+        "is_ambiguous": false,
+        "clarification_question": null,
+        "cannot_answer_reason": null,
+        "last_sql": "SELECT COUNT(*) AS \"Số đơn hàng\" FROM \"orders\" AS \"o\" WHERE \"o\".\"order_purchase_timestamp\" >= CAST(%s AS TIMESTAMP) AND \"o\".\"order_purchase_timestamp\" < CAST(%s AS TIMESTAMP) LIMIT %s",
+        "last_result_ref": "242f74bb-4dac-4ca9-971f-31b4fc7570ce"
+      },
+      "summary_through": 0,
+      "summary": null,
+      "compacted": false,
+      "display_unit": "vnd",
+      "compaction_passed": true,
+      "duration_ms": 31338.7
+    },
+    {
+      "conversation": "UC04-COMPACT",
+      "turn": 2,
+      "expected": "sql",
+      "followup": true,
+      "difficulty": "easy",
+      "run_id": "b4b25521-7afa-46c7-b424-37f0ed3250a6",
+      "resumed_same_run": false,
+      "prior_analysis_state": {
+        "metric": "order_count",
+        "dimensions": [],
+        "filters": {},
+        "time_range": {
+          "start": "2025-01-01",
+          "end": "2026-01-01"
+        },
+        "is_ambiguous": false,
+        "clarification_question": null,
+        "cannot_answer_reason": null,
+        "last_sql": "SELECT COUNT(*) AS \"Số đơn hàng\" FROM \"orders\" AS \"o\" WHERE \"o\".\"order_purchase_timestamp\" >= CAST(%s AS TIMESTAMP) AND \"o\".\"order_purchase_timestamp\" < CAST(%s AS TIMESTAMP) LIMIT %s",
+        "last_result_ref": "242f74bb-4dac-4ca9-971f-31b4fc7570ce"
+      },
+      "trace": [
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 102.794,
+          "tool": "list_tables"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 138.924,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 68.98,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 151.615,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 125.658,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 77.257,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 92.502,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 102.489,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 162.996,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 161.318,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 141.666,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 108.961,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 126.025,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 124.878,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 180.457,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 170.688,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "uc04.context"
+        },
+        {
+          "stage": "llm.call",
+          "duration_ms": 4034.136,
+          "tokens": {
+            "input_tokens": 3597,
+            "output_tokens": 117,
+            "total_tokens": 3714
+          }
+        },
+        {
+          "stage": "route_request",
+          "duration_ms": 4187.132,
+          "attempts": 0
+        },
+        {
+          "stage": "parse_intent",
+          "duration_ms": 776.823,
+          "attempts": 0
+        },
+        {
+          "stage": "llm.call",
+          "duration_ms": 5295.207,
+          "tokens": {
+            "input_tokens": 9615,
+            "output_tokens": 176,
+            "total_tokens": 9791
+          }
+        },
+        {
+          "stage": "generate_sql",
+          "duration_ms": 5440.629,
+          "attempts": 1
+        },
+        {
+          "stage": "validate_sql",
+          "duration_ms": 122.522,
+          "attempts": 1,
+          "policy_decision": "allow"
+        },
+        {
+          "stage": "execute_sql",
+          "attempts": 1
+        }
+      ],
+      "trace_truncated": true,
+      "turn_plan": {
+        "kind": "followup",
+        "changes": [
+          {
+            "op": "keep",
+            "field": "metric",
+            "value": null
+          },
+          {
+            "op": "keep",
+            "field": "dimensions",
+            "value": null
+          },
+          {
+            "op": "keep",
+            "field": "filters",
+            "value": null
+          },
+          {
+            "op": "set",
+            "field": "time_range",
+            "value": {
+              "end": "2027-01-01",
+              "start": "2026-01-01"
+            }
+          }
+        ]
+      },
+      "status": "succeeded",
+      "execution_calls": 1,
+      "tokens": {
+        "input_tokens": 13458,
+        "output_tokens": 344,
+        "total_tokens": 13802
+      },
+      "transport": "mcp",
+      "usage_complete": true,
+      "context_stats": [
+        {
+          "before_tokens": 10892,
+          "trigger": null,
+          "compacted": false,
+          "summarized_turns": 0,
+          "after_tokens": 10892,
+          "retained_turns": 1
+        }
+      ],
+      "answer_status": "ok",
+      "intent": {
+        "metric": "order_count",
+        "filters": {},
+        "dimensions": [],
+        "time_range": {
+          "end": "2027-01-01",
+          "start": "2026-01-01"
+        },
+        "is_ambiguous": false,
+        "cannot_answer_reason": null,
+        "clarification_question": null
+      },
+      "actual_sql": "SELECT\n  COUNT(*) AS \"Số đơn hàng\"\nFROM \"orders\" AS \"o\"\nWHERE\n  \"o\".\"order_purchase_timestamp\" >= CAST('2026-01-01 00:00:00' AS TIMESTAMP)\n  AND \"o\".\"order_purchase_timestamp\" < CAST('2027-01-01 00:00:00' AS TIMESTAMP)\nLIMIT 1001",
+      "answer_text": "Số đơn hàng từ ngày 01/01/2026 đến trước ngày 01/01/2027 là 541.299.",
+      "run_error": null,
+      "passed": true,
+      "expected_rows": 1,
+      "actual_rows": 1,
+      "gold_empty": false,
+      "analysis_state": {
+        "metric": "order_count",
+        "dimensions": [],
+        "filters": {},
+        "time_range": {
+          "start": "2026-01-01",
+          "end": "2027-01-01"
+        },
+        "is_ambiguous": false,
+        "clarification_question": null,
+        "cannot_answer_reason": null,
+        "last_sql": "SELECT COUNT(*) AS \"Số đơn hàng\" FROM \"orders\" AS \"o\" WHERE \"o\".\"order_purchase_timestamp\" >= CAST(%s AS TIMESTAMP) AND \"o\".\"order_purchase_timestamp\" < CAST(%s AS TIMESTAMP) LIMIT %s",
+        "last_result_ref": "32f75418-9fa2-42ae-bef0-815711227dc7"
+      },
+      "summary_through": 0,
+      "summary": null,
+      "compacted": false,
+      "display_unit": "vnd",
+      "compaction_passed": true,
+      "duration_ms": 30144.5
+    },
+    {
+      "conversation": "UC04-COMPACT",
+      "turn": 3,
+      "expected": "sql",
+      "followup": true,
+      "difficulty": "easy",
+      "run_id": "a2012f57-525b-4fba-909a-627f008bf082",
+      "resumed_same_run": false,
+      "prior_analysis_state": {
+        "metric": "order_count",
+        "dimensions": [],
+        "filters": {},
+        "time_range": {
+          "start": "2026-01-01",
+          "end": "2027-01-01"
+        },
+        "is_ambiguous": false,
+        "clarification_question": null,
+        "cannot_answer_reason": null,
+        "last_sql": "SELECT COUNT(*) AS \"Số đơn hàng\" FROM \"orders\" AS \"o\" WHERE \"o\".\"order_purchase_timestamp\" >= CAST(%s AS TIMESTAMP) AND \"o\".\"order_purchase_timestamp\" < CAST(%s AS TIMESTAMP) LIMIT %s",
+        "last_result_ref": "32f75418-9fa2-42ae-bef0-815711227dc7"
+      },
+      "trace": [
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 125.824,
+          "tool": "list_tables"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 87.416,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 85.641,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 144.814,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 131.127,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 99.635,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 112.458,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 136.141,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 109.977,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 116.387,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 74.369,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 116.232,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 85.965,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 141.797,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 156.697,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 184.769,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "uc04.context"
+        },
+        {
+          "stage": "llm.call",
+          "duration_ms": 4161.539,
+          "tokens": {
+            "input_tokens": 3675,
+            "output_tokens": 123,
+            "total_tokens": 3798
+          }
+        },
+        {
+          "stage": "route_request",
+          "duration_ms": 4241.355,
+          "attempts": 0
+        },
+        {
+          "stage": "parse_intent",
+          "duration_ms": 840.019,
+          "attempts": 0
+        },
+        {
+          "stage": "llm.call",
+          "duration_ms": 6097.188,
+          "tokens": {
+            "input_tokens": 9614,
+            "output_tokens": 191,
+            "total_tokens": 9805
+          }
+        },
+        {
+          "stage": "generate_sql",
+          "duration_ms": 6193.878,
+          "attempts": 1
+        },
+        {
+          "stage": "validate_sql",
+          "duration_ms": 77.069,
+          "attempts": 1,
+          "policy_decision": "allow"
+        },
+        {
+          "stage": "execute_sql",
+          "attempts": 1
+        }
+      ],
+      "trace_truncated": true,
+      "turn_plan": {
+        "kind": "followup",
+        "changes": [
+          {
+            "op": "keep",
+            "field": "metric",
+            "value": null
+          },
+          {
+            "op": "keep",
+            "field": "dimensions",
+            "value": null
+          },
+          {
+            "op": "keep",
+            "field": "filters",
+            "value": null
+          },
+          {
+            "op": "set",
+            "field": "time_range",
+            "value": {
+              "end": "2026-01-01",
+              "start": "2025-01-01"
+            }
+          }
+        ]
+      },
+      "status": "succeeded",
+      "execution_calls": 1,
+      "tokens": {
+        "input_tokens": 13536,
+        "output_tokens": 369,
+        "total_tokens": 13905
+      },
+      "transport": "mcp",
+      "usage_complete": true,
+      "context_stats": [
+        {
+          "before_tokens": 10977,
+          "trigger": null,
+          "compacted": false,
+          "summarized_turns": 0,
+          "after_tokens": 10977,
+          "retained_turns": 2
+        }
+      ],
+      "answer_status": "ok",
+      "intent": {
+        "metric": "order_count",
+        "filters": {},
+        "dimensions": [],
+        "time_range": {
+          "end": "2026-01-01",
+          "start": "2025-01-01"
+        },
+        "is_ambiguous": false,
+        "cannot_answer_reason": null,
+        "clarification_question": null
+      },
+      "actual_sql": "SELECT\n  COUNT(*) AS \"Số đơn hàng\"\nFROM \"orders\" AS \"o\"\nWHERE\n  \"o\".\"order_purchase_timestamp\" >= CAST('2025-01-01' AS DATE)\n  AND \"o\".\"order_purchase_timestamp\" < CAST('2026-01-01' AS DATE)\nLIMIT 1001",
+      "answer_text": "Số đơn hàng từ ngày 01/01/2025 đến trước ngày 01/01/2026 là 451.001.",
+      "run_error": null,
+      "passed": true,
+      "expected_rows": 1,
+      "actual_rows": 1,
+      "gold_empty": false,
+      "analysis_state": {
+        "metric": "order_count",
+        "dimensions": [],
+        "filters": {},
+        "time_range": {
+          "start": "2025-01-01",
+          "end": "2026-01-01"
+        },
+        "is_ambiguous": false,
+        "clarification_question": null,
+        "cannot_answer_reason": null,
+        "last_sql": "SELECT COUNT(*) AS \"Số đơn hàng\" FROM \"orders\" AS \"o\" WHERE \"o\".\"order_purchase_timestamp\" >= CAST(%s AS DATE) AND \"o\".\"order_purchase_timestamp\" < CAST(%s AS DATE) LIMIT %s",
+        "last_result_ref": "db9df271-e11a-4179-bd61-dfc92eb4d697"
+      },
+      "summary_through": 0,
+      "summary": null,
+      "compacted": false,
+      "display_unit": "vnd",
+      "compaction_passed": true,
+      "duration_ms": 30492.2
+    },
+    {
+      "conversation": "UC04-COMPACT",
+      "turn": 4,
+      "expected": "sql",
+      "followup": true,
+      "difficulty": "medium",
+      "run_id": "1d06f90c-ef68-42f7-8d1f-0f3ea743102a",
+      "resumed_same_run": false,
+      "prior_analysis_state": {
+        "metric": "order_count",
+        "dimensions": [],
+        "filters": {},
+        "time_range": {
+          "start": "2025-01-01",
+          "end": "2026-01-01"
+        },
+        "is_ambiguous": false,
+        "clarification_question": null,
+        "cannot_answer_reason": null,
+        "last_sql": "SELECT COUNT(*) AS \"Số đơn hàng\" FROM \"orders\" AS \"o\" WHERE \"o\".\"order_purchase_timestamp\" >= CAST(%s AS DATE) AND \"o\".\"order_purchase_timestamp\" < CAST(%s AS DATE) LIMIT %s",
+        "last_result_ref": "db9df271-e11a-4179-bd61-dfc92eb4d697"
+      },
+      "trace": [
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 155.136,
+          "tool": "list_tables"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 128.27,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 129.612,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 138.21,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 111.412,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 101.164,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 105.521,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 114.745,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 91.761,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 93.742,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 100.482,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 97.248,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 115.865,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 96.236,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 160.547,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 123.231,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "uc04.context"
+        },
+        {
+          "stage": "llm.call",
+          "duration_ms": 3938.029,
+          "tokens": {
+            "input_tokens": 3751,
+            "output_tokens": 106,
+            "total_tokens": 3857
+          }
+        },
+        {
+          "stage": "route_request",
+          "duration_ms": 4032.088,
+          "attempts": 0
+        },
+        {
+          "stage": "parse_intent",
+          "duration_ms": 737.788,
+          "attempts": 0
+        },
+        {
+          "stage": "llm.call",
+          "duration_ms": 7446.601,
+          "tokens": {
+            "input_tokens": 9594,
+            "output_tokens": 265,
+            "total_tokens": 9859
+          }
+        },
+        {
+          "stage": "generate_sql",
+          "duration_ms": 7561.832,
+          "attempts": 1
+        },
+        {
+          "stage": "validate_sql",
+          "duration_ms": 94.946,
+          "attempts": 1,
+          "policy_decision": "allow"
+        },
+        {
+          "stage": "execute_sql",
+          "attempts": 1
+        }
+      ],
+      "trace_truncated": true,
+      "turn_plan": {
+        "kind": "followup",
+        "changes": [
+          {
+            "op": "keep",
+            "field": "metric",
+            "value": null
+          },
+          {
+            "op": "add",
+            "field": "dimensions",
+            "value": [
+              "channel"
+            ]
+          },
+          {
+            "op": "keep",
+            "field": "filters",
+            "value": null
+          },
+          {
+            "op": "keep",
+            "field": "time_range",
+            "value": null
+          }
+        ]
+      },
+      "status": "succeeded",
+      "execution_calls": 1,
+      "tokens": {
+        "input_tokens": 13658,
+        "output_tokens": 432,
+        "total_tokens": 14090
+      },
+      "transport": "mcp",
+      "usage_complete": true,
+      "context_stats": [
+        {
+          "before_tokens": 11062,
+          "trigger": null,
+          "compacted": false,
+          "summarized_turns": 0,
+          "after_tokens": 11062,
+          "retained_turns": 3
+        }
+      ],
+      "answer_status": "ok",
+      "intent": {
+        "metric": "order_count",
+        "filters": {},
+        "dimensions": [
+          "channel"
+        ],
+        "time_range": {
+          "end": "2026-01-01",
+          "start": "2025-01-01"
+        },
+        "is_ambiguous": false,
+        "cannot_answer_reason": null,
+        "clarification_question": null
+      },
+      "actual_sql": "SELECT\n  \"ch\".\"channel_name\" AS \"Kênh\",\n  COUNT(\"o\".\"order_id\") AS \"Số đơn hàng\"\nFROM \"channels\" AS \"ch\"\nLEFT JOIN \"orders\" AS \"o\"\n  ON \"o\".\"channel_id\" = \"ch\".\"channel_id\"\n  AND \"o\".\"order_purchase_timestamp\" >= CAST('2025-01-01' AS DATE)\n  AND \"o\".\"order_purchase_timestamp\" < CAST('2026-01-01' AS DATE)\nGROUP BY\n  \"ch\".\"channel_id\",\n  \"ch\".\"channel_name\"\nORDER BY\n  \"Kênh\"\nLIMIT 1001",
+      "answer_text": "Mình tìm thấy 3 kết quả phù hợp từ ngày 01/01/2025 đến trước ngày 01/01/2026.\n• Kênh: Lazada Việt Kết; Số đơn hàng: 135.390\n• Kênh: Shopee Việt Kết; Số đơn hàng: 225.317\n• Kênh: Web Việt Kết; Số đơn hàng: 90.294",
+      "run_error": null,
+      "passed": true,
+      "expected_rows": 3,
+      "actual_rows": 3,
+      "gold_empty": false,
+      "analysis_state": {
+        "metric": "order_count",
+        "dimensions": [
+          "channel"
+        ],
+        "filters": {},
+        "time_range": {
+          "start": "2025-01-01",
+          "end": "2026-01-01"
+        },
+        "is_ambiguous": false,
+        "clarification_question": null,
+        "cannot_answer_reason": null,
+        "last_sql": "SELECT \"ch\".\"channel_name\" AS \"Kênh\", COUNT(\"o\".\"order_id\") AS \"Số đơn hàng\" FROM \"channels\" AS \"ch\" LEFT JOIN \"orders\" AS \"o\" ON \"o\".\"channel_id\" = \"ch\".\"channel_id\" AND \"o\".\"order_purchase_timestamp\" >= CAST(%s AS DATE) AND \"o\".\"order_purchase_timestamp\" < CAST(%s AS DATE) GROUP BY \"ch\".\"channel_id\", \"ch\".\"channel_name\" ORDER BY \"Kênh\" LIMIT %s",
+        "last_result_ref": "fc9237f5-824d-4b12-ab53-eb2a3599a320"
+      },
+      "summary_through": 0,
+      "summary": null,
+      "compacted": false,
+      "display_unit": "vnd",
+      "compaction_passed": true,
+      "duration_ms": 35713.9
+    },
+    {
+      "conversation": "UC04-COMPACT",
+      "turn": 5,
+      "expected": "sql",
+      "followup": true,
+      "difficulty": "hard",
+      "run_id": "f54c8345-5b65-48d4-a258-8a01de3a9a7d",
+      "resumed_same_run": false,
+      "prior_analysis_state": {
+        "metric": "order_count",
+        "dimensions": [
+          "channel"
+        ],
+        "filters": {},
+        "time_range": {
+          "start": "2025-01-01",
+          "end": "2026-01-01"
+        },
+        "is_ambiguous": false,
+        "clarification_question": null,
+        "cannot_answer_reason": null,
+        "last_sql": "SELECT \"ch\".\"channel_name\" AS \"Kênh\", COUNT(\"o\".\"order_id\") AS \"Số đơn hàng\" FROM \"channels\" AS \"ch\" LEFT JOIN \"orders\" AS \"o\" ON \"o\".\"channel_id\" = \"ch\".\"channel_id\" AND \"o\".\"order_purchase_timestamp\" >= CAST(%s AS DATE) AND \"o\".\"order_purchase_timestamp\" < CAST(%s AS DATE) GROUP BY \"ch\".\"channel_id\", \"ch\".\"channel_name\" ORDER BY \"Kênh\" LIMIT %s",
+        "last_result_ref": "fc9237f5-824d-4b12-ab53-eb2a3599a320"
+      },
+      "trace": [
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 151.037,
+          "tool": "list_tables"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 72.89,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 95.188,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 120.042,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 75.411,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 120.998,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 73.073,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 98.041,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 77.005,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 73.298,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 133.812,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 126.568,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 132.169,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 199.711,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 116.377,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 123.713,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "uc04.context"
+        },
+        {
+          "stage": "llm.call",
+          "duration_ms": 3825.89,
+          "tokens": {
+            "input_tokens": 3966,
+            "output_tokens": 94,
+            "total_tokens": 4060
+          }
+        },
+        {
+          "stage": "route_request",
+          "duration_ms": 3928.262,
+          "attempts": 0
+        },
+        {
+          "stage": "parse_intent",
+          "duration_ms": 1466.511,
+          "attempts": 0
+        },
+        {
+          "stage": "llm.call",
+          "duration_ms": 9226.004,
+          "tokens": {
+            "input_tokens": 9803,
+            "output_tokens": 332,
+            "total_tokens": 10135
+          }
+        },
+        {
+          "stage": "generate_sql",
+          "duration_ms": 9305.661,
+          "attempts": 1
+        },
+        {
+          "stage": "validate_sql",
+          "duration_ms": 47.614,
+          "attempts": 1,
+          "policy_decision": "allow"
+        },
+        {
+          "stage": "execute_sql",
+          "attempts": 1
+        }
+      ],
+      "trace_truncated": true,
+      "turn_plan": {
+        "kind": "followup",
+        "changes": [
+          {
+            "op": "add",
+            "field": "filters",
+            "value": {
+              "channel": {
+                "exclude": [
+                  "Lazada Việt Kết"
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "status": "succeeded",
+      "execution_calls": 1,
+      "tokens": {
+        "input_tokens": 14080,
+        "output_tokens": 497,
+        "total_tokens": 14577
+      },
+      "transport": "mcp",
+      "usage_complete": true,
+      "context_stats": [
+        {
+          "before_tokens": 11301,
+          "trigger": null,
+          "compacted": false,
+          "summarized_turns": 0,
+          "after_tokens": 11301,
+          "retained_turns": 4
+        }
+      ],
+      "answer_status": "ok",
+      "intent": {
+        "metric": "order_count",
+        "filters": {
+          "channel": {
+            "exclude": [
+              "Lazada Việt Kết"
+            ]
+          }
+        },
+        "dimensions": [
+          "channel"
+        ],
+        "time_range": {
+          "end": "2026-01-01",
+          "start": "2025-01-01"
+        },
+        "is_ambiguous": false,
+        "cannot_answer_reason": null,
+        "clarification_question": null
+      },
+      "actual_sql": "SELECT\n  \"c\".\"channel_name\" AS \"Kênh\",\n  COUNT(\"o\".\"order_id\") AS \"Số đơn hàng\"\nFROM \"channels\" AS \"c\"\nLEFT JOIN \"orders\" AS \"o\"\n  ON \"o\".\"channel_id\" = \"c\".\"channel_id\"\n  AND \"o\".\"order_purchase_timestamp\" >= CAST('2025-01-01 00:00:00' AS TIMESTAMP)\n  AND \"o\".\"order_purchase_timestamp\" < CAST('2026-01-01 00:00:00' AS TIMESTAMP)\nWHERE\n  \"c\".\"channel_id\" <> 'CH002'\nGROUP BY\n  \"c\".\"channel_id\",\n  \"c\".\"channel_name\"\nORDER BY\n  \"Kênh\"\nLIMIT 1001",
+      "answer_text": "Mình tìm thấy 2 kết quả phù hợp từ ngày 01/01/2025 đến trước ngày 01/01/2026.\n• Kênh: Shopee Việt Kết; Số đơn hàng: 225.317\n• Kênh: Web Việt Kết; Số đơn hàng: 90.294",
+      "run_error": null,
+      "passed": true,
+      "expected_rows": 2,
+      "actual_rows": 2,
+      "gold_empty": false,
+      "analysis_state": {
+        "metric": "order_count",
+        "dimensions": [
+          "channel"
+        ],
+        "filters": {
+          "channel": {
+            "exclude": [
+              "Lazada Việt Kết"
+            ]
+          }
+        },
+        "time_range": {
+          "start": "2025-01-01",
+          "end": "2026-01-01"
+        },
+        "is_ambiguous": false,
+        "clarification_question": null,
+        "cannot_answer_reason": null,
+        "last_sql": "SELECT \"c\".\"channel_name\" AS \"Kênh\", COUNT(\"o\".\"order_id\") AS \"Số đơn hàng\" FROM \"channels\" AS \"c\" LEFT JOIN \"orders\" AS \"o\" ON \"o\".\"channel_id\" = \"c\".\"channel_id\" AND \"o\".\"order_purchase_timestamp\" >= CAST(%s AS TIMESTAMP) AND \"o\".\"order_purchase_timestamp\" < CAST(%s AS TIMESTAMP) WHERE \"c\".\"channel_id\" <> %s GROUP BY \"c\".\"channel_id\", \"c\".\"channel_name\" ORDER BY \"Kênh\" LIMIT %s",
+        "last_result_ref": "f9993b72-2255-4c75-b966-fb40463e6a71"
+      },
+      "summary_through": 0,
+      "summary": null,
+      "compacted": false,
+      "display_unit": "vnd",
+      "compaction_passed": true,
+      "duration_ms": 38058.0
+    },
+    {
+      "conversation": "UC04-COMPACT",
+      "turn": 6,
+      "expected": "sql",
+      "followup": true,
+      "difficulty": "medium",
+      "run_id": "ed8e244a-13a3-4716-b6cc-622831edd263",
+      "resumed_same_run": false,
+      "prior_analysis_state": {
+        "metric": "order_count",
+        "dimensions": [
+          "channel"
+        ],
+        "filters": {
+          "channel": {
+            "exclude": [
+              "Lazada Việt Kết"
+            ]
+          }
+        },
+        "time_range": {
+          "start": "2025-01-01",
+          "end": "2026-01-01"
+        },
+        "is_ambiguous": false,
+        "clarification_question": null,
+        "cannot_answer_reason": null,
+        "last_sql": "SELECT \"c\".\"channel_name\" AS \"Kênh\", COUNT(\"o\".\"order_id\") AS \"Số đơn hàng\" FROM \"channels\" AS \"c\" LEFT JOIN \"orders\" AS \"o\" ON \"o\".\"channel_id\" = \"c\".\"channel_id\" AND \"o\".\"order_purchase_timestamp\" >= CAST(%s AS TIMESTAMP) AND \"o\".\"order_purchase_timestamp\" < CAST(%s AS TIMESTAMP) WHERE \"c\".\"channel_id\" <> %s GROUP BY \"c\".\"channel_id\", \"c\".\"channel_name\" ORDER BY \"Kênh\" LIMIT %s",
+        "last_result_ref": "f9993b72-2255-4c75-b966-fb40463e6a71"
+      },
+      "trace": [
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 109.135,
+          "tool": "list_tables"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 119.616,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 138.021,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 89.923,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 126.122,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 112.717,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 103.947,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 74.788,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 69.945,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 96.135,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 102.342,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 110.864,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 94.946,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 119.748,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 79.003,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 143.381,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "uc04.context"
+        },
+        {
+          "stage": "llm.call",
+          "duration_ms": 3957.445,
+          "tokens": {
+            "input_tokens": 4120,
+            "output_tokens": 100,
+            "total_tokens": 4220
+          }
+        },
+        {
+          "stage": "route_request",
+          "duration_ms": 4081.105,
+          "attempts": 0
+        },
+        {
+          "stage": "parse_intent",
+          "duration_ms": 738.33,
+          "attempts": 0
+        },
+        {
+          "stage": "llm.call",
+          "duration_ms": 8343.436,
+          "tokens": {
+            "input_tokens": 9636,
+            "output_tokens": 293,
+            "total_tokens": 9929
+          }
+        },
+        {
+          "stage": "generate_sql",
+          "duration_ms": 8457.968,
+          "attempts": 1
+        },
+        {
+          "stage": "validate_sql",
+          "duration_ms": 56.703,
+          "attempts": 1,
+          "policy_decision": "allow"
+        },
+        {
+          "stage": "execute_sql",
+          "attempts": 1
+        }
+      ],
+      "trace_truncated": true,
+      "turn_plan": {
+        "kind": "followup",
+        "changes": [
+          {
+            "op": "keep",
+            "field": "metric",
+            "value": null
+          },
+          {
+            "op": "keep",
+            "field": "dimensions",
+            "value": null
+          },
+          {
+            "op": "remove",
+            "field": "filters",
+            "value": [
+              "channel"
+            ]
+          },
+          {
+            "op": "keep",
+            "field": "time_range",
+            "value": null
+          }
+        ]
+      },
+      "status": "succeeded",
+      "execution_calls": 1,
+      "tokens": {
+        "input_tokens": 14075,
+        "output_tokens": 465,
+        "total_tokens": 14540
+      },
+      "transport": "mcp",
+      "usage_complete": true,
+      "context_stats": [
+        {
+          "before_tokens": 11476,
+          "trigger": null,
+          "compacted": false,
+          "summarized_turns": 0,
+          "after_tokens": 11476,
+          "retained_turns": 5
+        }
+      ],
+      "answer_status": "ok",
+      "intent": {
+        "metric": "order_count",
+        "filters": {},
+        "dimensions": [
+          "channel"
+        ],
+        "time_range": {
+          "end": "2026-01-01",
+          "start": "2025-01-01"
+        },
+        "is_ambiguous": false,
+        "cannot_answer_reason": null,
+        "clarification_question": null
+      },
+      "actual_sql": "SELECT\n  \"c\".\"channel_name\" AS \"Kênh bán\",\n  COUNT(\"o\".\"order_id\") AS \"Số đơn hàng\"\nFROM \"channels\" AS \"c\"\nLEFT JOIN \"orders\" AS \"o\"\n  ON \"o\".\"channel_id\" = \"c\".\"channel_id\"\n  AND \"o\".\"order_purchase_timestamp\" >= CAST('2025-01-01' AS DATE)\n  AND \"o\".\"order_purchase_timestamp\" < CAST('2026-01-01' AS DATE)\nGROUP BY\n  \"c\".\"channel_id\",\n  \"c\".\"channel_name\"\nORDER BY\n  \"Kênh bán\"\nLIMIT 1001",
+      "answer_text": "Mình tìm thấy 3 kết quả phù hợp từ ngày 01/01/2025 đến trước ngày 01/01/2026.\n• Kênh bán: Lazada Việt Kết; Số đơn hàng: 135.390\n• Kênh bán: Shopee Việt Kết; Số đơn hàng: 225.317\n• Kênh bán: Web Việt Kết; Số đơn hàng: 90.294",
+      "run_error": null,
+      "passed": true,
+      "expected_rows": 3,
+      "actual_rows": 3,
+      "gold_empty": false,
+      "analysis_state": {
+        "metric": "order_count",
+        "dimensions": [
+          "channel"
+        ],
+        "filters": {},
+        "time_range": {
+          "start": "2025-01-01",
+          "end": "2026-01-01"
+        },
+        "is_ambiguous": false,
+        "clarification_question": null,
+        "cannot_answer_reason": null,
+        "last_sql": "SELECT \"c\".\"channel_name\" AS \"Kênh bán\", COUNT(\"o\".\"order_id\") AS \"Số đơn hàng\" FROM \"channels\" AS \"c\" LEFT JOIN \"orders\" AS \"o\" ON \"o\".\"channel_id\" = \"c\".\"channel_id\" AND \"o\".\"order_purchase_timestamp\" >= CAST(%s AS DATE) AND \"o\".\"order_purchase_timestamp\" < CAST(%s AS DATE) GROUP BY \"c\".\"channel_id\", \"c\".\"channel_name\" ORDER BY \"Kênh bán\" LIMIT %s",
+        "last_result_ref": "5d0a8f46-075f-42ee-959f-31155a77181a"
+      },
+      "summary_through": 0,
+      "summary": null,
+      "compacted": false,
+      "display_unit": "vnd",
+      "compaction_passed": true,
+      "duration_ms": 39226.4
+    },
+    {
+      "conversation": "UC04-COMPACT",
+      "turn": 7,
+      "expected": "sql",
+      "followup": true,
+      "difficulty": "hard",
+      "run_id": "0693cd7d-db36-42ca-a70d-6e91cfd046f4",
+      "resumed_same_run": false,
+      "prior_analysis_state": {
+        "metric": "order_count",
+        "dimensions": [
+          "channel"
+        ],
+        "filters": {},
+        "time_range": {
+          "start": "2025-01-01",
+          "end": "2026-01-01"
+        },
+        "is_ambiguous": false,
+        "clarification_question": null,
+        "cannot_answer_reason": null,
+        "last_sql": "SELECT \"c\".\"channel_name\" AS \"Kênh bán\", COUNT(\"o\".\"order_id\") AS \"Số đơn hàng\" FROM \"channels\" AS \"c\" LEFT JOIN \"orders\" AS \"o\" ON \"o\".\"channel_id\" = \"c\".\"channel_id\" AND \"o\".\"order_purchase_timestamp\" >= CAST(%s AS DATE) AND \"o\".\"order_purchase_timestamp\" < CAST(%s AS DATE) GROUP BY \"c\".\"channel_id\", \"c\".\"channel_name\" ORDER BY \"Kênh bán\" LIMIT %s",
+        "last_result_ref": "5d0a8f46-075f-42ee-959f-31155a77181a"
+      },
+      "trace": [
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 212.513,
+          "tool": "list_tables"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 154.019,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 93.365,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 75.257,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 310.372,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 279.699,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 134.868,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 248.849,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 78.02,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 122.502,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 321.121,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 111.723,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 204.064,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 234.198,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 311.289,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 280.662,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "llm.call",
+          "duration_ms": 6774.981,
+          "tokens": {
+            "input_tokens": 907,
+            "output_tokens": 229,
+            "total_tokens": 1136
+          }
+        },
+        {
+          "stage": "uc04.context"
+        },
+        {
+          "stage": "llm.call",
+          "duration_ms": 5836.333,
+          "tokens": {
+            "input_tokens": 4312,
+            "output_tokens": 136,
+            "total_tokens": 4448
+          }
+        },
+        {
+          "stage": "route_request",
+          "duration_ms": 5953.477,
+          "attempts": 0
+        },
+        {
+          "stage": "parse_intent",
+          "duration_ms": 715.581,
+          "attempts": 0
+        },
+        {
+          "stage": "llm.call",
+          "duration_ms": 6995.773,
+          "tokens": {
+            "input_tokens": 9617,
+            "output_tokens": 173,
+            "total_tokens": 9790
+          }
+        },
+        {
+          "stage": "generate_sql",
+          "duration_ms": 7127.803,
+          "attempts": 1
+        },
+        {
+          "stage": "validate_sql",
+          "duration_ms": 80.79,
+          "attempts": 1,
+          "policy_decision": "allow"
+        }
+      ],
+      "trace_truncated": true,
+      "turn_plan": {
+        "kind": "followup",
+        "changes": [
+          {
+            "op": "keep",
+            "field": "metric",
+            "value": null
+          },
+          {
+            "op": "set",
+            "field": "dimensions",
+            "value": []
+          },
+          {
+            "op": "keep",
+            "field": "filters",
+            "value": null
+          },
+          {
+            "op": "keep",
+            "field": "time_range",
+            "value": null
+          }
+        ]
+      },
+      "status": "succeeded",
+      "execution_calls": 1,
+      "tokens": {
+        "input_tokens": 15085,
+        "output_tokens": 593,
+        "total_tokens": 15678
+      },
+      "transport": "mcp",
+      "usage_complete": true,
+      "context_stats": [
+        {
+          "before_tokens": 11625,
+          "trigger": "turns",
+          "compacted": true,
+          "summarized_turns": 4,
+          "summary_through": 4,
+          "summary_output_format": "json_content",
+          "after_tokens": 11683,
+          "retained_turns": 2
+        }
+      ],
+      "answer_status": "ok",
+      "intent": {
+        "metric": "order_count",
+        "filters": {},
+        "dimensions": [],
+        "time_range": {
+          "end": "2026-01-01",
+          "start": "2025-01-01"
+        },
+        "is_ambiguous": false,
+        "cannot_answer_reason": null,
+        "clarification_question": null
+      },
+      "actual_sql": "SELECT\n  COUNT(*) AS \"Tổng số đơn hàng\"\nFROM \"orders\" AS \"o\"\nWHERE\n  \"o\".\"order_purchase_timestamp\" >= CAST('2025-01-01' AS TIMESTAMP)\n  AND \"o\".\"order_purchase_timestamp\" < CAST('2026-01-01' AS TIMESTAMP)\nLIMIT 1001",
+      "answer_text": "Tổng số đơn hàng từ ngày 01/01/2025 đến trước ngày 01/01/2026 là 451.001.",
+      "run_error": null,
+      "passed": true,
+      "expected_rows": 1,
+      "actual_rows": 1,
+      "gold_empty": false,
+      "analysis_state": {
+        "metric": "order_count",
+        "dimensions": [],
+        "filters": {},
+        "time_range": {
+          "start": "2025-01-01",
+          "end": "2026-01-01"
+        },
+        "is_ambiguous": false,
+        "clarification_question": null,
+        "cannot_answer_reason": null,
+        "last_sql": "SELECT COUNT(*) AS \"Tổng số đơn hàng\" FROM \"orders\" AS \"o\" WHERE \"o\".\"order_purchase_timestamp\" >= CAST(%s AS TIMESTAMP) AND \"o\".\"order_purchase_timestamp\" < CAST(%s AS TIMESTAMP) LIMIT %s",
+        "last_result_ref": "2582a599-e917-4912-958f-841bf3e2acc5"
+      },
+      "summary_through": 4,
+      "summary": {
+        "goal": "Phân tích số đơn hàng năm 2025, tách theo kênh bán.",
+        "conclusions": [
+          "Tổng số đơn hàng từ 01/01/2025 đến trước 01/01/2026 là 451.001. Nguồn: run_id 5d74f313-1b9a-4c20-ab01-6472dc2bcfe3.",
+          "Theo kênh năm 2025: Lazada Việt Kết 135.390; Shopee Việt Kết 225.317; Web Việt Kết 90.294. Nguồn: run_id 1d06f90c-ef68-42f7-8d1f-0f3ea743102a.",
+          "Số đơn năm 2026 là 541.299, áp dụng từ 01/01/2026 đến trước 01/01/2027. Nguồn: run_id b4b25521-7afa-46c7-b424-37f0ed3250a6."
+        ],
+        "analysis_state": {
+          "metric": "order_count",
+          "filters": {},
+          "last_sql": "SELECT \"c\".\"channel_name\" AS \"Kênh bán\", COUNT(\"o\".\"order_id\") AS \"Số đơn hàng\" FROM \"channels\" AS \"c\" LEFT JOIN \"orders\" AS \"o\" ON \"o\".\"channel_id\" = \"c\".\"channel_id\" AND \"o\".\"order_purchase_timestamp\" >= CAST(%s AS DATE) AND \"o\".\"order_purchase_timestamp\" < CAST(%s AS DATE) GROUP BY \"c\".\"channel_id\", \"c\".\"channel_name\" ORDER BY \"Kênh bán\" LIMIT %s",
+          "dimensions": [
+            "channel"
+          ],
+          "time_range": {
+            "end": "2026-01-01",
+            "start": "2025-01-01"
+          },
+          "is_ambiguous": false,
+          "last_result_ref": "5d0a8f46-075f-42ee-959f-31155a77181a",
+          "cannot_answer_reason": null,
+          "clarification_question": null
+        },
+        "open_questions": []
+      },
+      "compacted": true,
+      "display_unit": "vnd",
+      "compaction_passed": true,
+      "duration_ms": 43730.5
+    },
+    {
+      "conversation": "UC04-COMPACT",
+      "turn": 8,
+      "expected": "sql",
+      "followup": true,
+      "difficulty": "easy",
+      "run_id": "c547271f-2b33-49ac-bfd7-473c29d518ff",
+      "resumed_same_run": false,
+      "prior_analysis_state": {
+        "metric": "order_count",
+        "dimensions": [],
+        "filters": {},
+        "time_range": {
+          "start": "2025-01-01",
+          "end": "2026-01-01"
+        },
+        "is_ambiguous": false,
+        "clarification_question": null,
+        "cannot_answer_reason": null,
+        "last_sql": "SELECT COUNT(*) AS \"Tổng số đơn hàng\" FROM \"orders\" AS \"o\" WHERE \"o\".\"order_purchase_timestamp\" >= CAST(%s AS TIMESTAMP) AND \"o\".\"order_purchase_timestamp\" < CAST(%s AS TIMESTAMP) LIMIT %s",
+        "last_result_ref": "2582a599-e917-4912-958f-841bf3e2acc5"
+      },
+      "trace": [
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 190.152,
+          "tool": "list_tables"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 158.206,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 205.537,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 109.074,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 256.402,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 200.333,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 100.913,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 128.207,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 196.419,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 144.405,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 119.189,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 121.371,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 161.281,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 152.924,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 188.42,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 235.105,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "uc04.context"
+        },
+        {
+          "stage": "llm.call",
+          "duration_ms": 3574.366,
+          "tokens": {
+            "input_tokens": 4319,
+            "output_tokens": 104,
+            "total_tokens": 4423
+          }
+        },
+        {
+          "stage": "route_request",
+          "duration_ms": 3710.946,
+          "attempts": 0
+        },
+        {
+          "stage": "parse_intent",
+          "duration_ms": 763.063,
+          "attempts": 0
+        },
+        {
+          "stage": "llm.call",
+          "duration_ms": 5418.239,
+          "tokens": {
+            "input_tokens": 9614,
+            "output_tokens": 169,
+            "total_tokens": 9783
+          }
+        },
+        {
+          "stage": "generate_sql",
+          "duration_ms": 5528.221,
+          "attempts": 1
+        },
+        {
+          "stage": "validate_sql",
+          "duration_ms": 64.816,
+          "attempts": 1,
+          "policy_decision": "allow"
+        },
+        {
+          "stage": "execute_sql",
+          "attempts": 1
+        }
+      ],
+      "trace_truncated": true,
+      "turn_plan": {
+        "kind": "followup",
+        "changes": [
+          {
+            "op": "set",
+            "field": "time_range",
+            "value": {
+              "end": "2027-01-01",
+              "start": "2026-01-01"
+            }
+          }
+        ]
+      },
+      "status": "succeeded",
+      "execution_calls": 1,
+      "tokens": {
+        "input_tokens": 14181,
+        "output_tokens": 332,
+        "total_tokens": 14513
+      },
+      "transport": "mcp",
+      "usage_complete": true,
+      "context_stats": [
+        {
+          "before_tokens": 11694,
+          "trigger": null,
+          "compacted": false,
+          "summarized_turns": 0,
+          "after_tokens": 11694,
+          "retained_turns": 3
+        }
+      ],
+      "answer_status": "ok",
+      "intent": {
+        "metric": "order_count",
+        "filters": {},
+        "dimensions": [],
+        "time_range": {
+          "end": "2027-01-01",
+          "start": "2026-01-01"
+        },
+        "is_ambiguous": false,
+        "cannot_answer_reason": null,
+        "clarification_question": null
+      },
+      "actual_sql": "SELECT\n  COUNT(*) AS \"Tổng số đơn hàng\"\nFROM \"orders\" AS \"o\"\nWHERE\n  \"o\".\"order_purchase_timestamp\" >= CAST('2026-01-01' AS TIMESTAMP)\n  AND \"o\".\"order_purchase_timestamp\" < CAST('2027-01-01' AS TIMESTAMP)\nLIMIT 1001",
+      "answer_text": "Tổng số đơn hàng từ ngày 01/01/2026 đến trước ngày 01/01/2027 là 541.299.",
+      "run_error": null,
+      "passed": true,
+      "expected_rows": 1,
+      "actual_rows": 1,
+      "gold_empty": false,
+      "analysis_state": {
+        "metric": "order_count",
+        "dimensions": [],
+        "filters": {},
+        "time_range": {
+          "start": "2026-01-01",
+          "end": "2027-01-01"
+        },
+        "is_ambiguous": false,
+        "clarification_question": null,
+        "cannot_answer_reason": null,
+        "last_sql": "SELECT COUNT(*) AS \"Tổng số đơn hàng\" FROM \"orders\" AS \"o\" WHERE \"o\".\"order_purchase_timestamp\" >= CAST(%s AS TIMESTAMP) AND \"o\".\"order_purchase_timestamp\" < CAST(%s AS TIMESTAMP) LIMIT %s",
+        "last_result_ref": "4e595a6b-c96c-4019-a01c-34e1dedb4371"
+      },
+      "summary_through": 4,
+      "summary": {
+        "goal": "Phân tích số đơn hàng năm 2025, tách theo kênh bán.",
+        "conclusions": [
+          "Tổng số đơn hàng từ 01/01/2025 đến trước 01/01/2026 là 451.001. Nguồn: run_id 5d74f313-1b9a-4c20-ab01-6472dc2bcfe3.",
+          "Theo kênh năm 2025: Lazada Việt Kết 135.390; Shopee Việt Kết 225.317; Web Việt Kết 90.294. Nguồn: run_id 1d06f90c-ef68-42f7-8d1f-0f3ea743102a.",
+          "Số đơn năm 2026 là 541.299, áp dụng từ 01/01/2026 đến trước 01/01/2027. Nguồn: run_id b4b25521-7afa-46c7-b424-37f0ed3250a6."
+        ],
+        "analysis_state": {
+          "metric": "order_count",
+          "filters": {},
+          "last_sql": "SELECT \"c\".\"channel_name\" AS \"Kênh bán\", COUNT(\"o\".\"order_id\") AS \"Số đơn hàng\" FROM \"channels\" AS \"c\" LEFT JOIN \"orders\" AS \"o\" ON \"o\".\"channel_id\" = \"c\".\"channel_id\" AND \"o\".\"order_purchase_timestamp\" >= CAST(%s AS DATE) AND \"o\".\"order_purchase_timestamp\" < CAST(%s AS DATE) GROUP BY \"c\".\"channel_id\", \"c\".\"channel_name\" ORDER BY \"Kênh bán\" LIMIT %s",
+          "dimensions": [
+            "channel"
+          ],
+          "time_range": {
+            "end": "2026-01-01",
+            "start": "2025-01-01"
+          },
+          "is_ambiguous": false,
+          "last_result_ref": "5d0a8f46-075f-42ee-959f-31155a77181a",
+          "cannot_answer_reason": null,
+          "clarification_question": null
+        },
+        "open_questions": []
+      },
+      "compacted": false,
+      "display_unit": "vnd",
+      "compaction_passed": true,
+      "duration_ms": 28732.5
+    }
+  ],
+  "narration": "deterministic",
+  "cost_policy": {
+    "mode": "uc04_isolated",
+    "cost_threshold": 1e+18,
+    "scan_rows_threshold": 1000000000000000000
+  },
+  "tokens": {
+    "input_tokens": 111254,
+    "output_tokens": 3407,
+    "total_tokens": 114661
+  },
+  "note": "UC04 only; integration with other use cases is outside this eval.",
+  "suite_fingerprint": "83db7b397024fa9ccf036d472f4be64b72b7be3de3e176d8a762116ca4269054",
+  "evaluation_id": "c9f48d0d548540a7a2535c7ab2547acf",
+  "metrics": {
+    "turns": 8,
+    "followup_sql": {
+      "passed": 7,
+      "total": 7,
+      "ex": 1.0
+    },
+    "followup_sql_by_difficulty": {
+      "easy": {
+        "passed": 3,
+        "total": 3,
+        "ex": 1.0
+      },
+      "hard": {
+        "passed": 2,
+        "total": 2,
+        "ex": 1.0
+      },
+      "medium": {
+        "passed": 2,
+        "total": 2,
+        "ex": 1.0
+      }
+    },
+    "difficulty_rubric": "uc04-difficulty-v1",
+    "latency_ms": {
+      "measured_turns": 8,
+      "missing_turns": 0,
+      "mean": 34679.587499999994
+    },
+    "tokens": {
+      "measured_turns": 8,
+      "missing_turns": 0,
+      "total": {
+        "input_tokens": 111254,
+        "output_tokens": 3407,
+        "total_tokens": 114661
+      },
+      "mean_per_measured_turn": {
+        "input_tokens": 13906.75,
+        "output_tokens": 425.875,
+        "total_tokens": 14332.625
+      }
+    },
+    "cost": null,
+    "cost_status": "not_estimated_missing_prices_or_usage"
+  }
+}

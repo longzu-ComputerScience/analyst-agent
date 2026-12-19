@@ -1,0 +1,32 @@
+name: nhom24-jenkins
+services:
+  workspace-init:
+    image: alpine:3.21
+    command: ["sh", "-c", "chown -R 1000:1000 /workspace"]
+    volumes:
+      - jenkins_workspace:/workspace
+    restart: "no"
+  jenkins:
+    depends_on:
+      workspace-init:
+        condition: service_completed_successfully
+    build: .
+    image: nhom24/jenkins-ci:local
+    container_name: nhom24-jenkins
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8088:8080"
+    environment:
+      JAVA_OPTS: "-Djenkins.install.runSetupWizard=false -Dhudson.plugins.git.GitSCM.ALLOW_LOCAL_CHECKOUT=true"
+    group_add:
+      - "${DOCKER_SOCKET_GID:-0}"
+    volumes:
+      - jenkins_home:/var/jenkins_home
+      - jenkins_workspace:/var/jenkins_home/workspace
+      - ../../:/source:ro
+      - ./init.groovy:/var/jenkins_home/init.groovy.d/01-nhom24.groovy:ro
+      - /var/run/docker.sock:/var/run/docker.sock
+      - "${JENKINS_LOCAL_CONFIG:?Set JENKINS_LOCAL_CONFIG to your private local folder}:/run/jenkins:ro"
+volumes:
+  jenkins_home:
+  jenkins_workspace:

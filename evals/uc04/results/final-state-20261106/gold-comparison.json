@@ -1,0 +1,5 @@
+{
+  "files": 37,
+  "same_sql_and_result_rows": true,
+  "baseline": "full-after-fix-20261106"
+}

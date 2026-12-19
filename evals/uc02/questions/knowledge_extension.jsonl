@@ -1,0 +1,9 @@
+{"id":"UC02-K01","question":"Giá trị trung bình mỗi đơn được tính thế nào theo quy định Việt Kết?","gold_citations":["METRIC_AOV"]}
+{"id":"UC02-K02","question":"Tỷ lệ hoàn đơn lấy những trạng thái nào trong mẫu số?","gold_citations":["METRIC_RETURN_RATE"]}
+{"id":"UC02-K03","question":"Những đơn thiếu ngày giao dự kiến được xử lý ra sao khi tính tỷ lệ giao hàng trễ?","gold_citations":["METRIC_LATE_DELIVERY_RATE"]}
+{"id":"UC02-K04","question":"Tỷ lệ khách quay lại trong kỳ được định nghĩa thế nào?","gold_citations":["METRIC_REPEAT_CUSTOMER_RATE"]}
+{"id":"UC02-K05","question":"Số đơn đã giao có tính đơn hoàn sau giao không theo từ điển?","gold_citations":["METRIC_DELIVERED_ORDER_COUNT"]}
+{"id":"UC02-K06","question":"Tổng phí vận chuyển đơn đã giao dùng cột nào theo định nghĩa?","gold_citations":["METRIC_DELIVERED_FREIGHT_TOTAL"]}
+{"id":"UC02-K07","question":"Tỷ lệ hủy đơn khi kỳ mua không phát sinh đơn thì được hiểu thế nào?","gold_citations":["METRIC_CANCEL_RATE"]}
+{"id":"UC02-K08","question":"Cột orders.refund_amount biểu diễn khoản gì và dùng đơn vị nào?","gold_citations":["orders.refund_amount"]}
+{"id":"UC02-K09","question":"Quan hệ giữa đơn hàng và chương trình khuyến mãi là gì và vì sao phép nối có thể nhân đơn?","gold_citations":["document:join_rule#section=orders-promotions"]}

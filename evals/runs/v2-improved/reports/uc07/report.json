@@ -1,0 +1,8 @@
+{
+  "executed": true,
+  "completed_queries": 12,
+  "spearman": 0.9020979020979021,
+  "meets_target": true,
+  "timing": "executor wall-clock ms including connection/fetch/output scan; EXPLAIN excluded",
+  "repeats": 3
+}

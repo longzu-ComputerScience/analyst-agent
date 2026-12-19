@@ -1,0 +1,79 @@
+{
+  "suite": "uc02-ex-semantic-context",
+  "timestamp": "2026-12-06T18:09:07.477116+00:00",
+  "dataset_snapshot": "vietket-v2-fixed",
+  "schema_version": "5b85913c7e5113c01fc8ea756f3021dabd84701b6dde9e2a4227c723fa5650ab",
+  "case_count": 13,
+  "execution_accuracy_without_semantic_context": 0,
+  "execution_accuracy_with_semantic_context": 0,
+  "improvement_percentage_points": 0,
+  "target_percentage_points": 15,
+  "target_met": false,
+  "cases": [
+    {
+      "id": "UC01-H01",
+      "ex_without_context": false,
+      "ex_with_context": false
+    },
+    {
+      "id": "UC01-H02",
+      "ex_without_context": false,
+      "ex_with_context": false
+    },
+    {
+      "id": "UC01-H03",
+      "ex_without_context": false,
+      "ex_with_context": false
+    },
+    {
+      "id": "UC01-H04",
+      "ex_without_context": false,
+      "ex_with_context": false
+    },
+    {
+      "id": "UC01-H05",
+      "ex_without_context": false,
+      "ex_with_context": false
+    },
+    {
+      "id": "UC01-H06",
+      "ex_without_context": false,
+      "ex_with_context": false
+    },
+    {
+      "id": "UC01-H08",
+      "ex_without_context": false,
+      "ex_with_context": false
+    },
+    {
+      "id": "UC01-M01",
+      "ex_without_context": false,
+      "ex_with_context": false
+    },
+    {
+      "id": "UC01-M02",
+      "ex_without_context": false,
+      "ex_with_context": false
+    },
+    {
+      "id": "UC01-M03",
+      "ex_without_context": false,
+      "ex_with_context": false
+    },
+    {
+      "id": "UC01-M04",
+      "ex_without_context": false,
+      "ex_with_context": false
+    },
+    {
+      "id": "UC01-M06",
+      "ex_without_context": false,
+      "ex_with_context": false
+    },
+    {
+      "id": "UC01-M07",
+      "ex_without_context": false,
+      "ex_with_context": false
+    }
+  ]
+}

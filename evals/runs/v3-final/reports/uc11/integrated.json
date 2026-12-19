@@ -1,0 +1,762 @@
+{
+  "mode": "integrated",
+  "snapshot": "vietket-v2-uc11",
+  "case_version": "uc11-v1",
+  "coverage": "5/5",
+  "recall_at_5": null,
+  "passed_cases": 5,
+  "median_latency_ms": 14418,
+  "model_token_totals": {
+    "input_tokens": 786,
+    "output_tokens": 300,
+    "total_tokens": 1086
+  },
+  "measured_model_cases": 5,
+  "model_cost_usd": null,
+  "priced_model_cases": 0,
+  "passed": true,
+  "cases": [
+    {
+      "id": "normal",
+      "status": "passed",
+      "checks": {
+        "schema": true,
+        "gold": true,
+        "replay": true,
+        "scope": true,
+        "period": true,
+        "events": true,
+        "no_event_note": true,
+        "sql_ref": true,
+        "mcp": true,
+        "html": true,
+        "html_forbidden": true,
+        "model_usage": true
+      },
+      "run_id": "f2d42770-4304-484b-9acd-a43a99482a5c",
+      "usage": {
+        "model": "cx/gpt-5.6-terra",
+        "tokens": {
+          "input_tokens": 156,
+          "total_tokens": 211,
+          "output_tokens": 55
+        },
+        "requests": 1,
+        "observations": 1
+      },
+      "cost_usd": null,
+      "data_cutoff": "2026-08-05",
+      "windows": {
+        "current": {
+          "start_date": "2026-06-08",
+          "end_date": "2026-06-15",
+          "query_end_date": "2026-06-15"
+        },
+        "prev": {
+          "start_date": "2026-06-01",
+          "end_date": "2026-06-08",
+          "query_end_date": "2026-06-08"
+        },
+        "yoy": {
+          "start_date": "2025-06-09",
+          "end_date": "2025-06-16",
+          "query_end_date": "2025-06-16"
+        }
+      },
+      "output_repairs": 0,
+      "trace": [
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 119.527,
+          "tool": "list_tables"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 91.985,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 120.758,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 130.098,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 104.093,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 72.646,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 112.763,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 73.743,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 91.997,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 97.254,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 86.263,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 71.871,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 103.529,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 86.743,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 65.242,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 111.308,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 388.885,
+          "tool": "run_query"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 358.235,
+          "tool": "run_query"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 401.858,
+          "tool": "run_query"
+        }
+      ],
+      "trace_truncated": false,
+      "latency_ms": 13264
+    },
+    {
+      "id": "promotion",
+      "status": "passed",
+      "checks": {
+        "schema": true,
+        "gold": true,
+        "replay": true,
+        "scope": true,
+        "period": true,
+        "events": true,
+        "no_event_note": true,
+        "sql_ref": true,
+        "mcp": true,
+        "html": true,
+        "html_forbidden": true,
+        "model_usage": true
+      },
+      "run_id": "bb8f22bb-1d33-4efd-baa6-158c2a58bb4d",
+      "usage": {
+        "model": "cx/gpt-5.6-terra",
+        "tokens": {
+          "input_tokens": 159,
+          "total_tokens": 210,
+          "output_tokens": 51
+        },
+        "requests": 1,
+        "observations": 1
+      },
+      "cost_usd": null,
+      "data_cutoff": "2026-08-05",
+      "windows": {
+        "current": {
+          "start_date": "2026-06-29",
+          "end_date": "2026-07-06",
+          "query_end_date": "2026-07-06"
+        },
+        "prev": {
+          "start_date": "2026-06-22",
+          "end_date": "2026-06-29",
+          "query_end_date": "2026-06-29"
+        },
+        "yoy": {
+          "start_date": "2025-06-30",
+          "end_date": "2025-07-07",
+          "query_end_date": "2025-07-07"
+        }
+      },
+      "output_repairs": 0,
+      "trace": [
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 248.966,
+          "tool": "list_tables"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 140.575,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 127.357,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 118.747,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 94.626,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 74.162,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 122.829,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 119.826,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 92.876,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 69.145,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 75.83,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 83.653,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 127.466,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 110.072,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 76.573,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 105.203,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 217.119,
+          "tool": "run_query"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 432.567,
+          "tool": "run_query"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 445.436,
+          "tool": "run_query"
+        }
+      ],
+      "trace_truncated": false,
+      "latency_ms": 14418
+    },
+    {
+      "id": "unexplained",
+      "status": "passed",
+      "checks": {
+        "schema": true,
+        "gold": true,
+        "replay": true,
+        "scope": true,
+        "period": true,
+        "events": true,
+        "no_event_note": true,
+        "sql_ref": true,
+        "mcp": true,
+        "html": true,
+        "html_forbidden": true,
+        "model_usage": true
+      },
+      "run_id": "242ba4fe-1142-460c-9dff-5c6c15fd1e53",
+      "usage": {
+        "model": "cx/gpt-5.6-terra",
+        "tokens": {
+          "input_tokens": 156,
+          "total_tokens": 222,
+          "output_tokens": 66
+        },
+        "requests": 1,
+        "observations": 1
+      },
+      "cost_usd": null,
+      "data_cutoff": "2026-08-05",
+      "windows": {
+        "current": {
+          "start_date": "2026-07-06",
+          "end_date": "2026-07-13",
+          "query_end_date": "2026-07-13"
+        },
+        "prev": {
+          "start_date": "2026-06-29",
+          "end_date": "2026-07-06",
+          "query_end_date": "2026-07-06"
+        },
+        "yoy": {
+          "start_date": "2025-07-07",
+          "end_date": "2025-07-14",
+          "query_end_date": "2025-07-14"
+        }
+      },
+      "output_repairs": 0,
+      "trace": [
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 115.644,
+          "tool": "list_tables"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 112.432,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 93.203,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 73.084,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 85.04,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 120.795,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 87.112,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 81.436,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 153.902,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 109.308,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 77.902,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 69.579,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 71.38,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 73.064,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 92.353,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 168.501,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 370.38,
+          "tool": "run_query"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 364.609,
+          "tool": "run_query"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 323.587,
+          "tool": "run_query"
+        }
+      ],
+      "trace_truncated": false,
+      "latency_ms": 13252
+    },
+    {
+      "id": "partial",
+      "status": "passed",
+      "checks": {
+        "schema": true,
+        "gold": true,
+        "replay": true,
+        "scope": true,
+        "period": true,
+        "events": true,
+        "no_event_note": true,
+        "sql_ref": true,
+        "mcp": true,
+        "html": true,
+        "html_forbidden": true,
+        "outside_scope": true,
+        "model_usage": true
+      },
+      "run_id": "fdd7de93-1122-4d3b-96d5-bd72df9a2ac2",
+      "usage": {
+        "model": "cx/gpt-5.6-terra",
+        "tokens": {
+          "input_tokens": 156,
+          "total_tokens": 236,
+          "output_tokens": 80
+        },
+        "requests": 1,
+        "observations": 1
+      },
+      "cost_usd": null,
+      "data_cutoff": "2026-08-05",
+      "windows": {
+        "current": {
+          "start_date": "2026-08-03",
+          "end_date": "2026-08-10",
+          "query_end_date": "2026-08-06"
+        },
+        "prev": {
+          "start_date": "2026-07-27",
+          "end_date": "2026-08-03",
+          "query_end_date": "2026-07-30"
+        },
+        "yoy": {
+          "start_date": "2025-08-04",
+          "end_date": "2025-08-11",
+          "query_end_date": "2025-08-07"
+        }
+      },
+      "output_repairs": 0,
+      "trace": [
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 177.517,
+          "tool": "list_tables"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 149.121,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 98.848,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 165.929,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 82.224,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 285.453,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 201.118,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 76.052,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 111.235,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 285.29,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 128.763,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 232.697,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 242.784,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 105.859,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 153.781,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 306.369,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 399.362,
+          "tool": "run_query"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 321.574,
+          "tool": "run_query"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 486.608,
+          "tool": "run_query"
+        }
+      ],
+      "trace_truncated": false,
+      "latency_ms": 17016
+    },
+    {
+      "id": "regional",
+      "status": "passed",
+      "checks": {
+        "schema": true,
+        "gold": true,
+        "replay": true,
+        "scope": true,
+        "period": true,
+        "events": true,
+        "no_event_note": true,
+        "sql_ref": true,
+        "mcp": true,
+        "html": true,
+        "html_forbidden": true,
+        "outside_scope": true,
+        "model_usage": true
+      },
+      "run_id": "363cfdad-c73e-4472-8c91-8b7b2b5688ee",
+      "usage": {
+        "model": "cx/gpt-5.6-terra",
+        "tokens": {
+          "input_tokens": 159,
+          "total_tokens": 207,
+          "output_tokens": 48
+        },
+        "requests": 1,
+        "observations": 1
+      },
+      "cost_usd": null,
+      "data_cutoff": "2026-08-05",
+      "windows": {
+        "current": {
+          "start_date": "2026-07-27",
+          "end_date": "2026-08-03",
+          "query_end_date": "2026-08-03"
+        },
+        "prev": {
+          "start_date": "2026-07-20",
+          "end_date": "2026-07-27",
+          "query_end_date": "2026-07-27"
+        },
+        "yoy": {
+          "start_date": "2025-07-28",
+          "end_date": "2025-08-04",
+          "query_end_date": "2025-08-04"
+        }
+      },
+      "output_repairs": 0,
+      "trace": [
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 184.578,
+          "tool": "list_tables"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 82.949,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 102.177,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 82.479,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 77.85,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 76.925,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 123.078,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 87.269,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 94.713,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 107.617,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 115.265,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 124.511,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 141.265,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 120.146,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 72.153,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 129.135,
+          "tool": "describe_table"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 299.933,
+          "tool": "run_query"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 340.001,
+          "tool": "run_query"
+        },
+        {
+          "stage": "mcp.tool_call",
+          "duration_ms": 545.884,
+          "tool": "run_query"
+        }
+      ],
+      "trace_truncated": false,
+      "latency_ms": 16326
+    }
+  ]
+}

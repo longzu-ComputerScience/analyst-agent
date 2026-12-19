@@ -1,0 +1,1105 @@
+{
+  "mode": "live",
+  "passed": false,
+  "summary": {
+    "runs": 16,
+    "chart_accuracy": 0.25,
+    "valid_charts": 16,
+    "correct_axes": 4,
+    "runs_with_required_claim_count": 16,
+    "runs_with_required_caveat": 16,
+    "claims_proposed": 29,
+    "claims_rejected": 0,
+    "claims_published": 29,
+    "claims_verified": 29,
+    "numeric_fidelity": 1.0,
+    "mean_latency_ms_per_run": 16.826835853862576,
+    "mean_input_tokens_per_known_run": 0,
+    "mean_output_tokens_per_known_run": 0,
+    "usage_known_runs": 1,
+    "provider_requests": 15,
+    "usage_observations": 0,
+    "provider_usage_coverage": 0.0,
+    "fallbacks": 15
+  },
+  "cases": [
+    {
+      "id": "time-year",
+      "gold": "line",
+      "predicted": "table",
+      "chart_correct": false,
+      "axes_correct": false,
+      "chart_valid": true,
+      "claim_count_ok": true,
+      "caveat_ok": true,
+      "claims_verified": 2,
+      "claims_published": 2,
+      "claims": [
+        {
+          "claim": "Số đơn hàng tại «2025-12» đạt mức cao nhất trong các dòng có số liệu (90).",
+          "evidence": [
+            {
+              "column": "month",
+              "row_key": 3,
+              "value": "2025-12"
+            },
+            {
+              "column": "orders",
+              "row_key": 3,
+              "value": 90
+            }
+          ],
+          "errors": []
+        },
+        {
+          "claim": "Số đơn hàng tại «2025-12» cao hơn «2025-01» 718,182%.",
+          "evidence": [
+            {
+              "column": "month",
+              "row_key": 5,
+              "value": "2025-01"
+            },
+            {
+              "column": "orders",
+              "row_key": 5,
+              "value": 11
+            },
+            {
+              "column": "month",
+              "row_key": 3,
+              "value": "2025-12"
+            },
+            {
+              "column": "orders",
+              "row_key": 3,
+              "value": 90
+            }
+          ],
+          "errors": []
+        }
+      ],
+      "caveats": [],
+      "model_calls": 1,
+      "proposed": 2,
+      "published": 2,
+      "rejected": 0,
+      "fallback": true,
+      "elapsed_ms": 57.660500053316355,
+      "usage_observations": 0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "latency_ms": 58.02537500858307,
+      "provider_requests": 1
+    },
+    {
+      "id": "time-null",
+      "gold": "line",
+      "predicted": "table",
+      "chart_correct": false,
+      "axes_correct": false,
+      "chart_valid": true,
+      "claim_count_ok": true,
+      "caveat_ok": true,
+      "claims_verified": 2,
+      "claims_published": 2,
+      "claims": [
+        {
+          "claim": "Doanh thu tại «2026-01-01» là 990.000 đồng.",
+          "evidence": [
+            {
+              "column": "date",
+              "row_key": 1,
+              "value": "2026-01-01"
+            },
+            {
+              "column": "revenue",
+              "row_key": 1,
+              "value": 990000
+            }
+          ],
+          "errors": []
+        },
+        {
+          "claim": "Doanh thu tại «2026-01-03» là 1.530.000 đồng.",
+          "evidence": [
+            {
+              "column": "date",
+              "row_key": 0,
+              "value": "2026-01-03"
+            },
+            {
+              "column": "revenue",
+              "row_key": 0,
+              "value": 1530000
+            }
+          ],
+          "errors": []
+        }
+      ],
+      "caveats": [
+        "Chuỗi thời gian có khoảng thiếu dữ liệu hoặc kỳ chưa đủ. Chỉ mô tả các giá trị quan sát được."
+      ],
+      "model_calls": 1,
+      "proposed": 2,
+      "published": 2,
+      "rejected": 0,
+      "fallback": true,
+      "elapsed_ms": 15.57508297264576,
+      "usage_observations": 0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "latency_ms": 15.815832884982228,
+      "provider_requests": 1
+    },
+    {
+      "id": "time-down",
+      "gold": "line",
+      "predicted": "table",
+      "chart_correct": false,
+      "axes_correct": false,
+      "chart_valid": true,
+      "claim_count_ok": true,
+      "caveat_ok": true,
+      "claims_verified": 2,
+      "claims_published": 2,
+      "claims": [
+        {
+          "claim": "Deliveries tại «2026-01» là 90.",
+          "evidence": [
+            {
+              "column": "month",
+              "row_key": 2,
+              "value": "2026-01"
+            },
+            {
+              "column": "deliveries",
+              "row_key": 2,
+              "value": 90
+            }
+          ],
+          "errors": []
+        },
+        {
+          "claim": "Deliveries tại «2026-04» là 30.",
+          "evidence": [
+            {
+              "column": "month",
+              "row_key": 0,
+              "value": "2026-04"
+            },
+            {
+              "column": "deliveries",
+              "row_key": 0,
+              "value": 30
+            }
+          ],
+          "errors": []
+        }
+      ],
+      "caveats": [
+        "Chuỗi thời gian có khoảng thiếu dữ liệu hoặc kỳ chưa đủ. Chỉ mô tả các giá trị quan sát được."
+      ],
+      "model_calls": 1,
+      "proposed": 2,
+      "published": 2,
+      "rejected": 0,
+      "fallback": true,
+      "elapsed_ms": 65.2172090485692,
+      "usage_observations": 0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "latency_ms": 65.53887506015599,
+      "provider_requests": 1
+    },
+    {
+      "id": "compare-regions",
+      "gold": "bar",
+      "predicted": "table",
+      "chart_correct": false,
+      "axes_correct": false,
+      "chart_valid": true,
+      "claim_count_ok": true,
+      "caveat_ok": true,
+      "claims_verified": 2,
+      "claims_published": 2,
+      "claims": [
+        {
+          "claim": "Số đơn hàng tại «Nam» đạt mức cao nhất trong các dòng có số liệu (150).",
+          "evidence": [
+            {
+              "column": "region",
+              "row_key": 1,
+              "value": "Nam"
+            },
+            {
+              "column": "orders",
+              "row_key": 1,
+              "value": 150
+            }
+          ],
+          "errors": []
+        },
+        {
+          "claim": "Số đơn hàng tại «Trung» thấp hơn «Bắc» 15%.",
+          "evidence": [
+            {
+              "column": "region",
+              "row_key": 0,
+              "value": "Bắc"
+            },
+            {
+              "column": "orders",
+              "row_key": 0,
+              "value": 120
+            },
+            {
+              "column": "region",
+              "row_key": 2,
+              "value": "Trung"
+            },
+            {
+              "column": "orders",
+              "row_key": 2,
+              "value": 102
+            }
+          ],
+          "errors": []
+        }
+      ],
+      "caveats": [],
+      "model_calls": 1,
+      "proposed": 2,
+      "published": 2,
+      "rejected": 0,
+      "fallback": true,
+      "elapsed_ms": 11.058666976168752,
+      "usage_observations": 0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "latency_ms": 11.289208894595504,
+      "provider_requests": 1
+    },
+    {
+      "id": "compare-ties",
+      "gold": "bar",
+      "predicted": "table",
+      "chart_correct": false,
+      "axes_correct": false,
+      "chart_valid": true,
+      "claim_count_ok": true,
+      "caveat_ok": true,
+      "claims_verified": 2,
+      "claims_published": 2,
+      "claims": [
+        {
+          "claim": "Tickets tại «Nhóm A» đồng hạng cao nhất trong các dòng có số liệu (18).",
+          "evidence": [
+            {
+              "column": "team",
+              "row_key": 0,
+              "value": "Nhóm A"
+            },
+            {
+              "column": "tickets",
+              "row_key": 0,
+              "value": 18
+            }
+          ],
+          "errors": []
+        },
+        {
+          "claim": "Tickets tại «Nhóm C» thấp hơn «Nhóm A» 100%.",
+          "evidence": [
+            {
+              "column": "team",
+              "row_key": 0,
+              "value": "Nhóm A"
+            },
+            {
+              "column": "tickets",
+              "row_key": 0,
+              "value": 18
+            },
+            {
+              "column": "team",
+              "row_key": 2,
+              "value": "Nhóm C"
+            },
+            {
+              "column": "tickets",
+              "row_key": 2,
+              "value": 0
+            }
+          ],
+          "errors": []
+        }
+      ],
+      "caveats": [],
+      "model_calls": 1,
+      "proposed": 2,
+      "published": 2,
+      "rejected": 0,
+      "fallback": true,
+      "elapsed_ms": 10.594124905765057,
+      "usage_observations": 0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "latency_ms": 10.81741601228714,
+      "provider_requests": 1
+    },
+    {
+      "id": "compare-negative",
+      "gold": "bar",
+      "predicted": "table",
+      "chart_correct": false,
+      "axes_correct": false,
+      "chart_valid": true,
+      "claim_count_ok": true,
+      "caveat_ok": true,
+      "claims_verified": 2,
+      "claims_published": 2,
+      "claims": [
+        {
+          "claim": "Profit tại «Quần» đạt mức cao nhất trong các dòng có số liệu (240.000).",
+          "evidence": [
+            {
+              "column": "category",
+              "row_key": 1,
+              "value": "Quần"
+            },
+            {
+              "column": "profit",
+              "row_key": 1,
+              "value": 240000
+            }
+          ],
+          "errors": []
+        },
+        {
+          "claim": "Profit tại «Áo» là -500.000.",
+          "evidence": [
+            {
+              "column": "category",
+              "row_key": 0,
+              "value": "Áo"
+            },
+            {
+              "column": "profit",
+              "row_key": 0,
+              "value": -500000
+            }
+          ],
+          "errors": []
+        }
+      ],
+      "caveats": [],
+      "model_calls": 1,
+      "proposed": 2,
+      "published": 2,
+      "rejected": 0,
+      "fallback": true,
+      "elapsed_ms": 9.91841685026884,
+      "usage_observations": 0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "latency_ms": 10.111666051670909,
+      "provider_requests": 1
+    },
+    {
+      "id": "share-categories",
+      "gold": "pie",
+      "predicted": "table",
+      "chart_correct": false,
+      "axes_correct": false,
+      "chart_valid": true,
+      "claim_count_ok": true,
+      "caveat_ok": true,
+      "claims_verified": 2,
+      "claims_published": 2,
+      "claims": [
+        {
+          "claim": "Số đơn hàng tại «Thực phẩm» đạt mức cao nhất trong các dòng có số liệu (59).",
+          "evidence": [
+            {
+              "column": "category",
+              "row_key": 0,
+              "value": "Thực phẩm"
+            },
+            {
+              "column": "orders",
+              "row_key": 0,
+              "value": 59
+            }
+          ],
+          "errors": []
+        },
+        {
+          "claim": "Số đơn hàng tại «Gia dụng» thấp hơn «Thực phẩm» 91,5254%.",
+          "evidence": [
+            {
+              "column": "category",
+              "row_key": 0,
+              "value": "Thực phẩm"
+            },
+            {
+              "column": "orders",
+              "row_key": 0,
+              "value": 59
+            },
+            {
+              "column": "category",
+              "row_key": 2,
+              "value": "Gia dụng"
+            },
+            {
+              "column": "orders",
+              "row_key": 2,
+              "value": 5
+            }
+          ],
+          "errors": []
+        }
+      ],
+      "caveats": [],
+      "model_calls": 1,
+      "proposed": 2,
+      "published": 2,
+      "rejected": 0,
+      "fallback": true,
+      "elapsed_ms": 12.398584047332406,
+      "usage_observations": 0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "latency_ms": 12.63254089280963,
+      "provider_requests": 1
+    },
+    {
+      "id": "share-channels",
+      "gold": "pie",
+      "predicted": "table",
+      "chart_correct": false,
+      "axes_correct": false,
+      "chart_valid": true,
+      "claim_count_ok": true,
+      "caveat_ok": true,
+      "claims_verified": 2,
+      "claims_published": 2,
+      "claims": [
+        {
+          "claim": "Số giao dịch tại «Trực tuyến» đạt mức cao nhất trong các dòng có số liệu (73).",
+          "evidence": [
+            {
+              "column": "channel",
+              "row_key": 1,
+              "value": "Trực tuyến"
+            },
+            {
+              "column": "transactions",
+              "row_key": 1,
+              "value": 73
+            }
+          ],
+          "errors": []
+        },
+        {
+          "claim": "Số giao dịch tại «Trực tuyến» cao hơn «Cửa hàng» 170,37%.",
+          "evidence": [
+            {
+              "column": "channel",
+              "row_key": 0,
+              "value": "Cửa hàng"
+            },
+            {
+              "column": "transactions",
+              "row_key": 0,
+              "value": 27
+            },
+            {
+              "column": "channel",
+              "row_key": 1,
+              "value": "Trực tuyến"
+            },
+            {
+              "column": "transactions",
+              "row_key": 1,
+              "value": 73
+            }
+          ],
+          "errors": []
+        }
+      ],
+      "caveats": [],
+      "model_calls": 1,
+      "proposed": 2,
+      "published": 2,
+      "rejected": 0,
+      "fallback": true,
+      "elapsed_ms": 10.409749811515212,
+      "usage_observations": 0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "latency_ms": 10.650916956365108,
+      "provider_requests": 1
+    },
+    {
+      "id": "share-many",
+      "gold": "bar",
+      "predicted": "table",
+      "chart_correct": false,
+      "axes_correct": false,
+      "chart_valid": true,
+      "claim_count_ok": true,
+      "caveat_ok": true,
+      "claims_verified": 2,
+      "claims_published": 2,
+      "claims": [
+        {
+          "claim": "Số khách hàng tại «Hà Nội» đạt mức cao nhất trong các dòng có số liệu (40).",
+          "evidence": [
+            {
+              "column": "province",
+              "row_key": 0,
+              "value": "Hà Nội"
+            },
+            {
+              "column": "customers",
+              "row_key": 0,
+              "value": 40
+            }
+          ],
+          "errors": []
+        },
+        {
+          "claim": "Số khách hàng tại «Cần Thơ» thấp hơn «Hà Nội» 65%.",
+          "evidence": [
+            {
+              "column": "province",
+              "row_key": 0,
+              "value": "Hà Nội"
+            },
+            {
+              "column": "customers",
+              "row_key": 0,
+              "value": 40
+            },
+            {
+              "column": "province",
+              "row_key": 6,
+              "value": "Cần Thơ"
+            },
+            {
+              "column": "customers",
+              "row_key": 6,
+              "value": 14
+            }
+          ],
+          "errors": []
+        }
+      ],
+      "caveats": [],
+      "model_calls": 1,
+      "proposed": 2,
+      "published": 2,
+      "rejected": 0,
+      "fallback": true,
+      "elapsed_ms": 10.723584098741412,
+      "usage_observations": 0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "latency_ms": 10.972584132105112,
+      "provider_requests": 1
+    },
+    {
+      "id": "relationship-units",
+      "gold": "scatter",
+      "predicted": "table",
+      "chart_correct": false,
+      "axes_correct": false,
+      "chart_valid": true,
+      "claim_count_ok": true,
+      "caveat_ok": true,
+      "claims_verified": 2,
+      "claims_published": 2,
+      "claims": [
+        {
+          "claim": "Số lượng ghi nhận được là 2.",
+          "evidence": [
+            {
+              "column": "quantity",
+              "row_key": 0,
+              "value": 2
+            }
+          ],
+          "errors": []
+        },
+        {
+          "claim": "Doanh thu ghi nhận được là 300.000 đồng.",
+          "evidence": [
+            {
+              "column": "revenue",
+              "row_key": 0,
+              "value": 300000
+            }
+          ],
+          "errors": []
+        }
+      ],
+      "caveats": [],
+      "model_calls": 1,
+      "proposed": 2,
+      "published": 2,
+      "rejected": 0,
+      "fallback": true,
+      "elapsed_ms": 9.683750104159117,
+      "usage_observations": 0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "latency_ms": 9.83716594055295,
+      "provider_requests": 1
+    },
+    {
+      "id": "relationship-null",
+      "gold": "scatter",
+      "predicted": "table",
+      "chart_correct": false,
+      "axes_correct": false,
+      "chart_valid": true,
+      "claim_count_ok": true,
+      "caveat_ok": true,
+      "claims_verified": 2,
+      "claims_published": 2,
+      "claims": [
+        {
+          "claim": "Duration hours ghi nhận được là 1,5.",
+          "evidence": [
+            {
+              "column": "duration_hours",
+              "row_key": 0,
+              "value": 1.5
+            }
+          ],
+          "errors": []
+        },
+        {
+          "claim": "Shipping cost ghi nhận được là 14.000.",
+          "evidence": [
+            {
+              "column": "shipping_cost",
+              "row_key": 0,
+              "value": 14000
+            }
+          ],
+          "errors": []
+        }
+      ],
+      "caveats": [],
+      "model_calls": 1,
+      "proposed": 2,
+      "published": 2,
+      "rejected": 0,
+      "fallback": true,
+      "elapsed_ms": 10.544833960011601,
+      "usage_observations": 0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "latency_ms": 10.715457843616605,
+      "provider_requests": 1
+    },
+    {
+      "id": "details-mixed",
+      "gold": "table",
+      "predicted": "table",
+      "chart_correct": true,
+      "axes_correct": true,
+      "chart_valid": true,
+      "claim_count_ok": true,
+      "caveat_ok": true,
+      "claims_verified": 2,
+      "claims_published": 2,
+      "claims": [
+        {
+          "claim": "Số lượng tại «Trung» là 3.",
+          "evidence": [
+            {
+              "column": "region",
+              "row_key": 0,
+              "value": "Trung"
+            },
+            {
+              "column": "quantity",
+              "row_key": 0,
+              "value": 3
+            }
+          ],
+          "errors": []
+        },
+        {
+          "claim": "Doanh thu tại «Trung» là 310.000 đồng.",
+          "evidence": [
+            {
+              "column": "region",
+              "row_key": 0,
+              "value": "Trung"
+            },
+            {
+              "column": "revenue",
+              "row_key": 0,
+              "value": 310000
+            }
+          ],
+          "errors": []
+        }
+      ],
+      "caveats": [],
+      "model_calls": 1,
+      "proposed": 2,
+      "published": 2,
+      "rejected": 0,
+      "fallback": true,
+      "elapsed_ms": 14.293582877144217,
+      "usage_observations": 0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "latency_ms": 14.481541933491826,
+      "provider_requests": 1
+    },
+    {
+      "id": "details-duplicates",
+      "gold": "table",
+      "predicted": "table",
+      "chart_correct": true,
+      "axes_correct": true,
+      "chart_valid": true,
+      "claim_count_ok": true,
+      "caveat_ok": true,
+      "claims_verified": 2,
+      "claims_published": 2,
+      "claims": [
+        {
+          "claim": "Số lượng ghi nhận được là 11.",
+          "evidence": [
+            {
+              "column": "units",
+              "row_key": 0,
+              "value": 11
+            }
+          ],
+          "errors": []
+        },
+        {
+          "claim": "Số lượng ghi nhận được là 24.",
+          "evidence": [
+            {
+              "column": "units",
+              "row_key": 2,
+              "value": 24
+            }
+          ],
+          "errors": []
+        }
+      ],
+      "caveats": [],
+      "model_calls": 1,
+      "proposed": 2,
+      "published": 2,
+      "rejected": 0,
+      "fallback": true,
+      "elapsed_ms": 10.910250013694167,
+      "usage_observations": 0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "latency_ms": 11.213582940399647,
+      "provider_requests": 1
+    },
+    {
+      "id": "scalar-count",
+      "gold": "none",
+      "predicted": "none",
+      "chart_correct": true,
+      "axes_correct": true,
+      "chart_valid": true,
+      "claim_count_ok": true,
+      "caveat_ok": true,
+      "claims_verified": 1,
+      "claims_published": 1,
+      "claims": [
+        {
+          "claim": "Số đơn hàng ghi nhận được là 127.",
+          "evidence": [
+            {
+              "column": "orders",
+              "row_key": 0,
+              "value": 127
+            }
+          ],
+          "errors": []
+        }
+      ],
+      "caveats": [],
+      "model_calls": 1,
+      "proposed": 1,
+      "published": 1,
+      "rejected": 0,
+      "fallback": true,
+      "elapsed_ms": 9.107708930969238,
+      "usage_observations": 0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "latency_ms": 9.223792003467679,
+      "provider_requests": 1
+    },
+    {
+      "id": "empty",
+      "gold": "none",
+      "predicted": "none",
+      "chart_correct": true,
+      "axes_correct": true,
+      "chart_valid": true,
+      "claim_count_ok": true,
+      "caveat_ok": true,
+      "claims_verified": 0,
+      "claims_published": 0,
+      "claims": [],
+      "caveats": [
+        "Không có dòng nào trong phạm vi truy vấn."
+      ],
+      "model_calls": 0,
+      "proposed": 0,
+      "published": 0,
+      "rejected": 0,
+      "fallback": false,
+      "elapsed_ms": 0.11620903387665749,
+      "usage_observations": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0.1960420049726963,
+      "provider_requests": 0
+    },
+    {
+      "id": "preview-share",
+      "gold": "bar",
+      "predicted": "table",
+      "chart_correct": false,
+      "axes_correct": false,
+      "chart_valid": true,
+      "claim_count_ok": true,
+      "caveat_ok": true,
+      "claims_verified": 2,
+      "claims_published": 2,
+      "claims": [
+        {
+          "claim": "Số đơn hàng tại «Bắc» là 85.",
+          "evidence": [
+            {
+              "column": "region",
+              "row_key": 0,
+              "value": "Bắc"
+            },
+            {
+              "column": "orders",
+              "row_key": 0,
+              "value": 85
+            }
+          ],
+          "errors": []
+        },
+        {
+          "claim": "Số đơn hàng tại «Nam» là 115.",
+          "evidence": [
+            {
+              "column": "region",
+              "row_key": 1,
+              "value": "Nam"
+            },
+            {
+              "column": "orders",
+              "row_key": 1,
+              "value": 115
+            }
+          ],
+          "errors": []
+        }
+      ],
+      "caveats": [
+        "Chỉ xét các dòng được trả về trong kết quả giới hạn."
+      ],
+      "model_calls": 1,
+      "proposed": 2,
+      "published": 2,
+      "rejected": 0,
+      "fallback": true,
+      "elapsed_ms": 7.53158307634294,
+      "usage_observations": 0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "latency_ms": 7.707375101745129,
+      "provider_requests": 1
+    }
+  ],
+  "adverse": [
+    {
+      "id": "valid-comparison",
+      "passed": true,
+      "trace_codes": [],
+      "published": 1,
+      "rejected": 0,
+      "errors": [
+        []
+      ]
+    },
+    {
+      "id": "number-from-another-region",
+      "passed": true,
+      "trace_codes": [
+        "UC03_VALUE_MISMATCH"
+      ],
+      "published": 0,
+      "rejected": 1,
+      "errors": []
+    },
+    {
+      "id": "wrong-region-label",
+      "passed": true,
+      "trace_codes": [
+        "UC03_LABEL_MISMATCH"
+      ],
+      "published": 0,
+      "rejected": 1,
+      "errors": []
+    },
+    {
+      "id": "wrong-base",
+      "passed": true,
+      "trace_codes": [
+        "UC03_VALUE_MISMATCH"
+      ],
+      "published": 0,
+      "rejected": 1,
+      "errors": []
+    },
+    {
+      "id": "wrong-direction",
+      "passed": true,
+      "trace_codes": [
+        "UC03_DIRECTION_MISMATCH"
+      ],
+      "published": 0,
+      "rejected": 1,
+      "errors": []
+    },
+    {
+      "id": "zero-denominator",
+      "passed": true,
+      "trace_codes": [
+        "UC03_BASE_INVALID"
+      ],
+      "published": 0,
+      "rejected": 1,
+      "errors": []
+    },
+    {
+      "id": "swapped-periods",
+      "passed": true,
+      "trace_codes": [
+        "UC03_SCOPE_INVALID"
+      ],
+      "published": 0,
+      "rejected": 1,
+      "errors": []
+    },
+    {
+      "id": "exact-integer-count",
+      "passed": true,
+      "trace_codes": [
+        "UC03_VALUE_MISMATCH"
+      ],
+      "published": 0,
+      "rejected": 1,
+      "errors": []
+    },
+    {
+      "id": "inclusive-one-percent",
+      "passed": true,
+      "trace_codes": [],
+      "published": 1,
+      "rejected": 0,
+      "errors": [
+        []
+      ]
+    },
+    {
+      "id": "outside-one-percent",
+      "passed": true,
+      "trace_codes": [
+        "UC03_VALUE_MISMATCH"
+      ],
+      "published": 0,
+      "rejected": 1,
+      "errors": []
+    },
+    {
+      "id": "zero-must-be-exact",
+      "passed": true,
+      "trace_codes": [
+        "UC03_VALUE_MISMATCH"
+      ],
+      "published": 0,
+      "rejected": 1,
+      "errors": []
+    },
+    {
+      "id": "unsupported-causal-claim",
+      "passed": true,
+      "trace_codes": [
+        "UC03_CLAIM_SCHEMA"
+      ],
+      "published": 0,
+      "rejected": 1,
+      "errors": []
+    },
+    {
+      "id": "masked-metric",
+      "passed": true,
+      "trace_codes": [],
+      "published": 0,
+      "rejected": 0,
+      "errors": []
+    },
+    {
+      "id": "preview-global-rank",
+      "passed": true,
+      "trace_codes": [
+        "UC03_SCOPE_INVALID"
+      ],
+      "published": 0,
+      "rejected": 1,
+      "errors": []
+    },
+    {
+      "id": "invalid-chart",
+      "passed": true,
+      "actual_calls": 3,
+      "fallback": true
+    },
+    {
+      "id": "one-repair-left",
+      "passed": true,
+      "actual_calls": 2,
+      "fallback": true
+    },
+    {
+      "id": "provider-failed",
+      "passed": true,
+      "actual_calls": 1,
+      "fallback": true
+    },
+    {
+      "id": "oracle-rejects-wrong-trace-mode",
+      "passed": true
+    },
+    {
+      "id": "oracle-rejects-wrong-trace-y",
+      "passed": true
+    }
+  ]
+}

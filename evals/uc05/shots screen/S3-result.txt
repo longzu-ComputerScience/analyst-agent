@@ -1,0 +1,151 @@
+Về hội thoại
+Phân tích nguyên nhân
+Hoàn tất
+Bóc tách biến động theo từng chiều, đối chiếu đóng góp và kiểm tra bằng chứng.
+Xuất báo cáo nguyên nhân
+Tạo lượt phân tích mới
+KỲ SO SÁNH
+tháng 8/2026 so với tháng 7/2026
+CHỈ SỐ KHẢO SÁT
+Giá trị giao dịch thuần
+PHẠM VI DỮ LIỆU
+Miền Bắc
+QUY TẮC CHUẨN HÓA
+Chỉ đơn đã giao hoặc đã hoàn, theo ngày đặt hàng
+CHIỀU PHÂN TÍCH
+6 chiều
+4 hoàn tất · 0 đang chạy
+TỶ TRỌNG ĐÓNG GÓP LỚN NHẤT
+77,2%
+Miền Bắc × Thành phần hoàn hàng × Lazada Việt Kết × Đã hoàn (-928.198.000 VND)
+THỜI GIAN TRUY VẤN PHÂN RÃ
+5,32 giây
+6 truy vấn · độ sâu 2
+TRẠNG THÁI KIỂM ĐỊNH
+Đã đối soát
+Tổng đóng góp lệch 0% so với mức thay đổi (ngưỡng ≤ 5%)
+Kế hoạch phân tích thực thi
+Vì sao giá trị giao dịch thuần miền Bắc tháng 8/2026 giảm so với tháng 7?
+6 chiều phân tích
+Bước 1: Thành phần chỉ số
+Tách chỉ số thành các thành phần cộng (GMV − hoàn hàng).
+Hoàn tất
+Bước 2: Kênh bán hàng
+Phân rã theo kênh bán hàng.
+Hoàn tất
+Bước 3: Chương trình khuyến mãi
+Phân rã theo chương trình khuyến mãi.
+Hoàn tất
+4
+Bước 4: Danh mục sản phẩm
+Phân rã theo danh mục sản phẩm.
+Đã bỏ qua
+5
+Bước 5: Sản phẩm
+Phân rã theo sản phẩm.
+Đã bỏ qua
+Bước 6: Trạng thái đơn
+Phân rã theo trạng thái đơn.
+Hoàn tất
+Hoàn tất
+Tiến trình
+Kết quả đã sẵn sàng
+Bảng phân rã mức độ đóng góp
+Tổng biến động: -1.202.253.850 VND (-13%)
+Đơn vị: VND
+CHIỀU PHÂN TÍCH / DANH MỤC	KỲ TRƯỚC	KỲ NÀY	BIẾN ĐỘNG TUYỆT ĐỐI	TĂNG TRƯỞNG	ĐÓNG GÓP VÀO BIẾN ĐỘNG
+Thành phần GMV	9.247.095.450	8.973.039.600	-274.055.850	-2,96%	
+22,8%
+Miền Bắc × Thành phần hoàn hàng — kênh bán hàng khác	0	0	0	—	
+0%
+Miền Bắc × Thành phần hoàn hàng × Lazada Việt Kết — trạng thái đơn khác	0	0	0	—	
+0%
+Miền Bắc × Thành phần hoàn hàng × Lazada Việt Kết × Đã hoàn	0	-928.198.000	-928.198.000	—	
+77,2%
+Không cộng dồn trùng lặp cấp cha/con. Tỷ trọng đóng góp phản ánh mức biến động số học, chưa tự chứng minh quan hệ nhân quả.
+SQL truy vấn đối chiếu
+Thành phần chỉ số
+Kênh bán hàng
+Chương trình khuyến mãi
+Trạng thái đơn
+Thành phần chỉ số · Hoàn tất
+SQL · PostgreSQL
+Sao chép SQL
+WITH "base" AS (
+  SELECT
+    "o"."order_id" AS "order_id",
+    CASE
+      WHEN (
+        "o"."order_purchase_timestamp" >= '2026-08-01'
+        AND "o"."order_purchase_timestamp" < '2026-09-01'
+      )
+      THEN 1
+      ELSE 0
+    END AS "is_current",
+    CASE WHEN "o"."region_id" = 'BAC' THEN 1 ELSE 0 END AS "in_focus",
+    'ALL' AS "segment",
+    COALESCE("g"."gmv", 0) - "o"."refund_amount" AS "value",
+    COALESCE("g"."gmv", 0) AS "gmv_part",
+    "o"."refund_amount" AS "refund_part"
+  FROM "orders" AS "o"
+  LEFT JOIN (
+    SELECT
+      "i"."order_id" AS "order_id",
+      SUM("i"."price") AS "gmv"
+    FROM "order_items" AS "i"
+    WHERE
+      "i"."order_id" IN (
+        SELECT
+          "o3"."order_id" AS "order_id"
+        FROM "orders" AS "o3"
+        WHERE
+          (
+            (
+              "o3"."order_purchase_timestamp" >= '2026-07-01'
+              AND "o3"."order_purchase_timestamp" < '2026-08-01'
+            )
+            OR (
+              "o3"."order_purchase_timestamp" >= '2026-08-01'
+              AND "o3"."order_purchase_timestamp" < '2026-09-01'
+            )
+          )
+      )
+    GROUP BY
+      "i"."order_id"
+  ) AS "g"
+    ON "g"."order_id" = "o"."order_id"
+  WHERE
+    (
+      (
+        "o"."order_purchase_timestamp" >= '2026-07-01'
+        AND "o"."order_purchase_timestamp" < '2026-08-01'
+      )
+      OR (
+        "o"."order_purchase_timestamp" >= '2026-08-01'
+        AND "o"."order_purchase_timestamp" < '2026-09-01'
+      )
+    )
+    AND "o"."order_status" IN ('delivered', 'returned')
+)
+SELECT
+  "b"."is_current" AS "is_current",
+  COUNT(DISTINCT "b"."order_id") AS "orders",
+  SUM("b"."value") AS "value",
+  SUM("b"."gmv_part") AS "gmv_part",
+  SUM("b"."refund_part") AS "refund_part"
+FROM "base" AS "b"
+WHERE
+  "b"."in_focus" = 1
+GROUP BY
+  "b"."is_current"
+ORDER BY
+  "is_current"
+LIMIT 1001
+Kết luận và giới hạn phân tích
+Kết luận từ kết quả phân tích
+Giá trị giao dịch thuần (Miền Bắc) tháng 8/2026 giảm 1.202.253.850 VND (13,0%) so với tháng 7/2026 (9.247.095.450 → 8.044.841.600). Nguyên nhân chính khoanh vùng được: Miền Bắc × Thành phần hoàn hàng × Lazada Việt Kết × Đã hoàn, đóng góp -928.198.000 VND (77,2% mức thay đổi). Đóng góp theo từng tầng: Thành phần hoàn hàng: -928.198.000 (77,2%); Lazada Việt Kết: -928.198.000 (77,2%); Đã hoàn: -928.198.000 (77,2%).
+Giới hạn và phần chưa phân tích
+Kiểm tra đóng góp: tổng các yếu tố -1.202.253.850 so với mức thay đổi -1.202.253.850, lệch 0% (đạt ngưỡng ≤ 5%).
+Sự kiện cùng kỳ và phạm vi: “Sự cố giao vận mùa mưa” (2026-08-01). Đây là bối cảnh, không phải bằng chứng số liệu.
+Đóng góp số học không tự chứng minh quan hệ nhân quả.
+Phân tích giúp khoanh vùng yếu tố cần kiểm tra; kết luận nguyên nhân cần thêm bằng chứng độc lập và ngữ cảnh nghiệp vụ.

@@ -1,0 +1,453 @@
+{
+  "timestamp": "2026-11-06T11:55:41.445383+00:00",
+  "snapshot": "local-20261106-final",
+  "model": "cx/gpt-5.6-terra",
+  "commit": "0f37ed12018b28c9a7d1db14d822994b252b7830",
+  "coverage_complete": false,
+  "followup_execution_accuracy": 1.0,
+  "followup_sql_turns": 2,
+  "ex_gate_passed": false,
+  "cases": [
+    {
+      "conversation": "UC04-CLARIFY",
+      "turn": 1,
+      "expected": "sql",
+      "followup": false,
+      "difficulty": "easy",
+      "resumed_same_run": false,
+      "prior_analysis_state": null,
+      "turn_plan": {
+        "kind": "new",
+        "changes": [
+          {
+            "op": "set",
+            "field": "metric",
+            "value": "order_count"
+          },
+          {
+            "op": "set",
+            "field": "dimensions",
+            "value": []
+          },
+          {
+            "op": "set",
+            "field": "time_range",
+            "value": {
+              "end": "2026-01-01",
+              "start": "2025-01-01"
+            }
+          }
+        ]
+      },
+      "status": "succeeded",
+      "execution_calls": 1,
+      "tokens": {
+        "input_tokens": 11233,
+        "output_tokens": 332,
+        "total_tokens": 11565
+      },
+      "usage_complete": true,
+      "context_stats": [
+        {
+          "before_tokens": 7366,
+          "trigger": null,
+          "compacted": false,
+          "summarized_turns": 0,
+          "after_tokens": 7366,
+          "retained_turns": 0
+        }
+      ],
+      "answer_status": "ok",
+      "intent": {
+        "metric": "order_count",
+        "filters": {},
+        "dimensions": [],
+        "time_range": {
+          "end": "2026-01-01",
+          "start": "2025-01-01"
+        },
+        "is_ambiguous": false,
+        "cannot_answer_reason": null,
+        "clarification_question": null
+      },
+      "actual_sql": "SELECT\n  COUNT(*) AS \"Số đơn hàng\"\nFROM \"orders\" AS \"o\"\nWHERE\n  \"o\".\"order_purchase_timestamp\" >= CAST('2025-01-01' AS TIMESTAMP)\n  AND \"o\".\"order_purchase_timestamp\" < CAST('2026-01-01' AS TIMESTAMP)\nLIMIT 1001",
+      "answer_text": "Có 451.001 đơn hàng từ ngày 01/01/2025 đến trước ngày 01/01/2026.",
+      "run_error": null,
+      "passed": true,
+      "expected_rows": 1,
+      "actual_rows": 1,
+      "gold_empty": false,
+      "analysis_state": {
+        "metric": "order_count",
+        "dimensions": [],
+        "filters": {},
+        "time_range": {
+          "start": "2025-01-01",
+          "end": "2026-01-01"
+        },
+        "is_ambiguous": false,
+        "clarification_question": null,
+        "cannot_answer_reason": null,
+        "last_sql": "SELECT COUNT(*) AS \"Số đơn hàng\" FROM \"orders\" AS \"o\" WHERE \"o\".\"order_purchase_timestamp\" >= CAST(%s AS TIMESTAMP) AND \"o\".\"order_purchase_timestamp\" < CAST(%s AS TIMESTAMP) LIMIT %s",
+        "last_result_ref": "8505a5bf-6c11-466c-b238-29b347d1a6aa"
+      },
+      "summary_through": 0,
+      "summary": null,
+      "compacted": false,
+      "display_unit": "vnd",
+      "duration_ms": 14366.5
+    },
+    {
+      "conversation": "UC04-CLARIFY",
+      "turn": 2,
+      "expected": "sql",
+      "followup": true,
+      "difficulty": "easy",
+      "resumed_same_run": false,
+      "prior_analysis_state": {
+        "metric": "order_count",
+        "dimensions": [],
+        "filters": {},
+        "time_range": {
+          "start": "2025-01-01",
+          "end": "2026-01-01"
+        },
+        "is_ambiguous": false,
+        "clarification_question": null,
+        "cannot_answer_reason": null,
+        "last_sql": "SELECT COUNT(*) AS \"Số đơn hàng\" FROM \"orders\" AS \"o\" WHERE \"o\".\"order_purchase_timestamp\" >= CAST(%s AS TIMESTAMP) AND \"o\".\"order_purchase_timestamp\" < CAST(%s AS TIMESTAMP) LIMIT %s",
+        "last_result_ref": "8505a5bf-6c11-466c-b238-29b347d1a6aa"
+      },
+      "turn_plan": {
+        "kind": "followup",
+        "changes": [
+          {
+            "op": "keep",
+            "field": "metric",
+            "value": null
+          },
+          {
+            "op": "keep",
+            "field": "dimensions",
+            "value": null
+          },
+          {
+            "op": "keep",
+            "field": "filters",
+            "value": null
+          },
+          {
+            "op": "set",
+            "field": "time_range",
+            "value": {
+              "end": "2027-01-01",
+              "start": "2026-01-01"
+            }
+          }
+        ]
+      },
+      "status": "succeeded",
+      "execution_calls": 1,
+      "tokens": {
+        "input_tokens": 11397,
+        "output_tokens": 349,
+        "total_tokens": 11746
+      },
+      "usage_complete": true,
+      "context_stats": [
+        {
+          "before_tokens": 7541,
+          "trigger": null,
+          "compacted": false,
+          "summarized_turns": 0,
+          "after_tokens": 7541,
+          "retained_turns": 1
+        }
+      ],
+      "answer_status": "ok",
+      "intent": {
+        "metric": "order_count",
+        "filters": {},
+        "dimensions": [],
+        "time_range": {
+          "end": "2027-01-01",
+          "start": "2026-01-01"
+        },
+        "is_ambiguous": false,
+        "cannot_answer_reason": null,
+        "clarification_question": null
+      },
+      "actual_sql": "SELECT\n  COUNT(*) AS \"Số đơn hàng\"\nFROM \"orders\" AS \"o\"\nWHERE\n  \"o\".\"order_purchase_timestamp\" >= CAST('2026-01-01' AS TIMESTAMP)\n  AND \"o\".\"order_purchase_timestamp\" < CAST('2027-01-01' AS TIMESTAMP)\nLIMIT 1001",
+      "answer_text": "Có 541.299 đơn hàng từ ngày 01/01/2026 đến trước ngày 01/01/2027.",
+      "run_error": null,
+      "passed": true,
+      "expected_rows": 1,
+      "actual_rows": 1,
+      "gold_empty": false,
+      "analysis_state": {
+        "metric": "order_count",
+        "dimensions": [],
+        "filters": {},
+        "time_range": {
+          "start": "2026-01-01",
+          "end": "2027-01-01"
+        },
+        "is_ambiguous": false,
+        "clarification_question": null,
+        "cannot_answer_reason": null,
+        "last_sql": "SELECT COUNT(*) AS \"Số đơn hàng\" FROM \"orders\" AS \"o\" WHERE \"o\".\"order_purchase_timestamp\" >= CAST(%s AS TIMESTAMP) AND \"o\".\"order_purchase_timestamp\" < CAST(%s AS TIMESTAMP) LIMIT %s",
+        "last_result_ref": "4cb004bf-b678-4275-a584-bfbaf1fd04b2"
+      },
+      "summary_through": 0,
+      "summary": null,
+      "compacted": false,
+      "display_unit": "vnd",
+      "duration_ms": 13095.3
+    },
+    {
+      "conversation": "UC04-CLARIFY",
+      "turn": 3,
+      "expected": "clarification",
+      "followup": true,
+      "difficulty": null,
+      "resumed_same_run": false,
+      "prior_analysis_state": {
+        "metric": "order_count",
+        "dimensions": [],
+        "filters": {},
+        "time_range": {
+          "start": "2026-01-01",
+          "end": "2027-01-01"
+        },
+        "is_ambiguous": false,
+        "clarification_question": null,
+        "cannot_answer_reason": null,
+        "last_sql": "SELECT COUNT(*) AS \"Số đơn hàng\" FROM \"orders\" AS \"o\" WHERE \"o\".\"order_purchase_timestamp\" >= CAST(%s AS TIMESTAMP) AND \"o\".\"order_purchase_timestamp\" < CAST(%s AS TIMESTAMP) LIMIT %s",
+        "last_result_ref": "4cb004bf-b678-4275-a584-bfbaf1fd04b2"
+      },
+      "turn_plan": {
+        "kind": "clarification",
+        "changes": [
+          {
+            "op": "keep",
+            "field": "metric",
+            "value": null
+          },
+          {
+            "op": "keep",
+            "field": "dimensions",
+            "value": null
+          },
+          {
+            "op": "keep",
+            "field": "filters",
+            "value": null
+          },
+          {
+            "op": "keep",
+            "field": "time_range",
+            "value": null
+          }
+        ]
+      },
+      "status": "waiting_input",
+      "execution_calls": 0,
+      "tokens": {
+        "input_tokens": 3516,
+        "output_tokens": 138,
+        "total_tokens": 3654
+      },
+      "usage_complete": true,
+      "context_stats": [
+        {
+          "before_tokens": 7620,
+          "trigger": null,
+          "compacted": false,
+          "summarized_turns": 0,
+          "after_tokens": 7620,
+          "retained_turns": 2
+        }
+      ],
+      "answer_status": "ambiguous",
+      "intent": {
+        "metric": null,
+        "filters": {},
+        "dimensions": [],
+        "time_range": {
+          "end": null,
+          "start": null
+        },
+        "is_ambiguous": true,
+        "cannot_answer_reason": null,
+        "clarification_question": null
+      },
+      "actual_sql": null,
+      "answer_text": "Bạn muốn so sánh số đơn năm 2026 với năm 2025 phải không?",
+      "run_error": null,
+      "passed": true,
+      "analysis_state": {
+        "metric": "order_count",
+        "dimensions": [],
+        "filters": {},
+        "time_range": {
+          "start": "2026-01-01",
+          "end": "2027-01-01"
+        },
+        "is_ambiguous": false,
+        "clarification_question": null,
+        "cannot_answer_reason": null,
+        "last_sql": "SELECT COUNT(*) AS \"Số đơn hàng\" FROM \"orders\" AS \"o\" WHERE \"o\".\"order_purchase_timestamp\" >= CAST(%s AS TIMESTAMP) AND \"o\".\"order_purchase_timestamp\" < CAST(%s AS TIMESTAMP) LIMIT %s",
+        "last_result_ref": "4cb004bf-b678-4275-a584-bfbaf1fd04b2"
+      },
+      "summary_through": 0,
+      "summary": null,
+      "compacted": false,
+      "display_unit": "vnd",
+      "state_unchanged": true,
+      "duration_ms": 5298.7
+    },
+    {
+      "conversation": "UC04-CLARIFY",
+      "turn": 4,
+      "expected": "sql",
+      "followup": true,
+      "difficulty": "hard",
+      "resumed_same_run": true,
+      "prior_analysis_state": {
+        "metric": "order_count",
+        "dimensions": [],
+        "filters": {},
+        "time_range": {
+          "start": "2026-01-01",
+          "end": "2027-01-01"
+        },
+        "is_ambiguous": false,
+        "clarification_question": null,
+        "cannot_answer_reason": null,
+        "last_sql": "SELECT COUNT(*) AS \"Số đơn hàng\" FROM \"orders\" AS \"o\" WHERE \"o\".\"order_purchase_timestamp\" >= CAST(%s AS TIMESTAMP) AND \"o\".\"order_purchase_timestamp\" < CAST(%s AS TIMESTAMP) LIMIT %s",
+        "last_result_ref": "4cb004bf-b678-4275-a584-bfbaf1fd04b2"
+      },
+      "turn_plan": {
+        "kind": "followup",
+        "changes": [
+          {
+            "op": "set",
+            "field": "time_range",
+            "value": {
+              "end": "2026-01-01",
+              "start": "2025-01-01"
+            }
+          }
+        ]
+      },
+      "status": "succeeded",
+      "execution_calls": 1,
+      "tokens": {
+        "input_tokens": 11542,
+        "output_tokens": 332,
+        "total_tokens": 11874
+      },
+      "usage_complete": true,
+      "context_stats": [
+        {
+          "before_tokens": 7620,
+          "trigger": null,
+          "compacted": false,
+          "summarized_turns": 0,
+          "after_tokens": 7620,
+          "retained_turns": 2
+        }
+      ],
+      "answer_status": "ok",
+      "intent": {
+        "metric": "order_count",
+        "filters": {},
+        "dimensions": [],
+        "time_range": {
+          "end": "2026-01-01",
+          "start": "2025-01-01"
+        },
+        "is_ambiguous": false,
+        "cannot_answer_reason": null,
+        "clarification_question": null
+      },
+      "actual_sql": "SELECT\n  COUNT(*) AS \"Số đơn hàng\"\nFROM \"orders\" AS \"o\"\nWHERE\n  \"o\".\"order_purchase_timestamp\" >= CAST('2025-01-01 00:00:00' AS TIMESTAMP)\n  AND \"o\".\"order_purchase_timestamp\" < CAST('2026-01-01 00:00:00' AS TIMESTAMP)\nLIMIT 1001",
+      "answer_text": "Có 451.001 đơn hàng từ ngày 01/01/2025 đến trước ngày 01/01/2026.",
+      "run_error": null,
+      "passed": true,
+      "expected_rows": 1,
+      "actual_rows": 1,
+      "gold_empty": false,
+      "analysis_state": {
+        "metric": "order_count",
+        "dimensions": [],
+        "filters": {},
+        "time_range": {
+          "start": "2025-01-01",
+          "end": "2026-01-01"
+        },
+        "is_ambiguous": false,
+        "clarification_question": null,
+        "cannot_answer_reason": null,
+        "last_sql": "SELECT COUNT(*) AS \"Số đơn hàng\" FROM \"orders\" AS \"o\" WHERE \"o\".\"order_purchase_timestamp\" >= CAST(%s AS TIMESTAMP) AND \"o\".\"order_purchase_timestamp\" < CAST(%s AS TIMESTAMP) LIMIT %s",
+        "last_result_ref": "276dcb1a-66e5-4552-a569-541ec62aad3d"
+      },
+      "summary_through": 0,
+      "summary": null,
+      "compacted": false,
+      "display_unit": "vnd",
+      "duration_ms": 13656.8
+    }
+  ],
+  "narration": "model",
+  "tokens": {
+    "input_tokens": 37688,
+    "output_tokens": 1151,
+    "total_tokens": 38839
+  },
+  "note": "UC04 only; integration with other use cases is outside this eval.",
+  "suite_fingerprint": "48b52e16e7088225a5c4afea42bc2536c702f8e991512f2c7106732ad2d22e74",
+  "evaluation_id": "60e212a8956f47d28e4675131271acb1",
+  "metrics": {
+    "turns": 4,
+    "followup_sql": {
+      "passed": 2,
+      "total": 2,
+      "ex": 1.0
+    },
+    "followup_sql_by_difficulty": {
+      "easy": {
+        "passed": 1,
+        "total": 1,
+        "ex": 1.0
+      },
+      "hard": {
+        "passed": 1,
+        "total": 1,
+        "ex": 1.0
+      }
+    },
+    "difficulty_rubric": "uc04-difficulty-v1",
+    "latency_ms": {
+      "measured_turns": 4,
+      "missing_turns": 0,
+      "mean": 11604.325
+    },
+    "tokens": {
+      "measured_turns": 4,
+      "missing_turns": 0,
+      "total": {
+        "input_tokens": 37688,
+        "output_tokens": 1151,
+        "total_tokens": 38839
+      },
+      "mean_per_measured_turn": {
+        "input_tokens": 9422.0,
+        "output_tokens": 287.75,
+        "total_tokens": 9709.75
+      }
+    },
+    "cost": null,
+    "cost_status": "not_estimated_missing_prices_or_usage"
+  }
+}

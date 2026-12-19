@@ -1,0 +1,20 @@
+{"id":"UC02-R01","question":"Tính GMV theo từng tháng trong năm 2025.","gold_citations":["METRIC_GMV"]}
+{"id":"UC02-R02","question":"Giá trị giao dịch thuần theo từng miền trong năm 2026 là bao nhiêu?","gold_citations":["METRIC_NET_TRANSACTION_VALUE"]}
+{"id":"UC02-R03","question":"Top 5 tỉnh có GMV cao nhất trong quý 3 năm 2026 là tỉnh nào?","gold_citations":["METRIC_GMV"]}
+{"id":"UC02-R05","question":"Giá trị giao dịch thuần theo kênh bán trong năm 2026 là bao nhiêu? Không được trừ refund_amount nhiều lần cho một đơn.","gold_citations":["METRIC_NET_TRANSACTION_VALUE"]}
+{"id":"UC02-R07","question":"Tìm các sản phẩm đóng góp vào 80% GMV lũy kế đầu tiên trong năm 2025, tính theo GMV sản phẩm giảm dần.","gold_citations":["METRIC_GMV"]}
+{"id":"UC02-R08","question":"Các danh mục sản phẩm đóng góp GMV bao nhiêu trong năm 2025? Sắp xếp giảm dần.","gold_citations":["METRIC_GMV"]}
+{"id":"UC02-R09","question":"Top 10 nhà bán có GMV cao nhất trong năm 2025 là những ai?","gold_citations":["METRIC_GMV"]}
+{"id":"UC02-R10","question":"Tổng giá trị hàng hóa đã giao thành công (GMV) trong năm 2025 theo từng tháng.","gold_citations":["METRIC_GMV"]}
+{"id":"UC02-R11","question":"Giá trị giao dịch ròng theo từng vùng trong năm 2026.","gold_citations":["METRIC_NET_TRANSACTION_VALUE"]}
+{"id":"UC02-R12","question":"Khách hàng active được xác định như thế nào trong báo cáo?","gold_citations":["METRIC_ACTIVE_CUSTOMER"]}
+{"id":"UC02-R13","question":"Trong 90 ngày gần nhất, khách hàng nào được xem là đang hoạt động?","gold_citations":["METRIC_ACTIVE_CUSTOMER"]}
+{"id":"UC02-R14","question":"Khi nối đơn hàng với các dòng hàng, grain thay đổi thế nào và tránh đếm trùng đơn ra sao?","gold_citations":["document:join-rules#section=orders-order_items"]}
+{"id":"UC02-R15","question":"Join orders với payments có thể làm phình số dòng thế nào?","gold_citations":["document:join-rules#section=orders-payments"]}
+{"id":"UC02-R16","question":"Khách hàng hoạt động được tính thế nào?","gold_citations":["METRIC_ACTIVE_CUSTOMER"]}
+{"id":"UC02-R17","question":"Chỉ số NPS của Việt Kết được tính như thế nào?","gold_citations":[],"expected_no_match":true}
+{"id":"UC02-N18","question":"Tỷ lệ khách hàng rời bỏ (churn rate) được định nghĩa và tính như thế nào?","gold_citations":[],"expected_no_match":true}
+{"id":"UC02-N19","question":"ARPU của Việt Kết là bao nhiêu và lấy doanh thu nào làm tử số?","gold_citations":[],"expected_no_match":true}
+{"id":"UC02-N20","question":"Thời gian giao hàng trung bình được tính từ mốc nào đến mốc nào?","gold_citations":[],"expected_no_match":true}
+{"id":"UC02-N21","question":"Nêu công thức tính customer lifetime value của khách hàng Việt Kết.","gold_citations":[],"expected_no_match":true}
+{"id":"UC02-R18","question":"GMV còn được gọi bằng tên nào trong từ điển nghiệp vụ?","gold_citations":["METRIC_GMV"]}

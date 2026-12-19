@@ -1,0 +1,4 @@
+BEGIN;
+ALTER TABLE index_jobs ADD COLUMN IF NOT EXISTS activation JSONB;
+ALTER TABLE documents ADD COLUMN IF NOT EXISTS based_on_version INTEGER;
+COMMIT;

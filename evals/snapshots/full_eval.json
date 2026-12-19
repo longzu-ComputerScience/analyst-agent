@@ -1,0 +1,431 @@
+{
+  "run_id": "full_eval",
+  "started_at": "2026-12-06T18:08:55.619991+00:00",
+  "dataset_snapshot": "vietket-v2-fixed",
+  "knowledge_snapshot": "release_98218da64fd14459be6801638cdbf0e1",
+  "tasks": {
+    "uc06-reviewer-offline": {
+      "status": "passed",
+      "return_code": 0,
+      "command": [
+        "/Users/baohan/Documents/GitHub/nhom-24/_local/venv/bin/python",
+        "-m",
+        "evals.uc06.runner",
+        "--mode",
+        "offline",
+        "--output",
+        "/Users/baohan/Documents/GitHub/nhom-24/evals/snapshots/reviewer"
+      ],
+      "command_hash": "66651db7c7332de3bfcc76dd3a76ad6c47615cc3a58a2f536c307ea6b9f22606",
+      "input_hash": "e62c2e576510c59722cf489a6980bdf07156d9fab2d01146a8f936f7b056f14e",
+      "started_at": "2026-12-06T17:58:42.731994+00:00",
+      "finished_at": "2026-12-06T17:58:44.131607+00:00",
+      "duration_ms": 1399.68
+    },
+    "uc06-reviewer-live": {
+      "status": "failed",
+      "return_code": 2,
+      "command": [
+        "/Users/baohan/Documents/GitHub/nhom-24/_local/venv/bin/python",
+        "-m",
+        "evals.uc06.runner",
+        "--mode",
+        "live",
+        "--output",
+        "/Users/baohan/Documents/GitHub/nhom-24/evals/snapshots/reviewer"
+      ],
+      "command_hash": "88773542cf259d23d8d2a2e7c80abc63c2a7b15e60d19b3046427e29587d9b76",
+      "input_hash": "e62c2e576510c59722cf489a6980bdf07156d9fab2d01146a8f936f7b056f14e",
+      "started_at": "2026-12-06T18:08:55.637902+00:00",
+      "finished_at": "2026-12-06T18:08:57.834335+00:00",
+      "duration_ms": 2196.52
+    },
+    "uc02-retrieval": {
+      "status": "failed",
+      "return_code": 1,
+      "command": [
+        "/Users/baohan/Documents/GitHub/nhom-24/_local/venv/bin/python",
+        "-m",
+        "evals.uc02.runner",
+        "--cases",
+        "evals/uc02/questions/retrieval.jsonl",
+        "--strategies",
+        "vector,cascade",
+        "--knowledge-snapshot",
+        "release_98218da64fd14459be6801638cdbf0e1",
+        "--checkpoint",
+        "/Users/baohan/Documents/GitHub/nhom-24/evals/snapshots/full_eval.uc02.jsonl",
+        "--resume"
+      ],
+      "command_hash": "00422e7c912961a8c046c375a9c49e7a0fbd094fcbb35ed0b366871112a4856e",
+      "input_hash": "ede6b78b211a1d57b6f4da758aa40232ca799ea01f09ec825b2e832ba59026d8",
+      "started_at": "2026-12-06T18:08:57.842477+00:00",
+      "finished_at": "2026-12-06T18:09:03.514657+00:00",
+      "duration_ms": 5672.27
+    },
+    "uc02-ex-without-semantic": {
+      "status": "failed",
+      "return_code": 1,
+      "command": [
+        "/Users/baohan/Documents/GitHub/nhom-24/_local/venv/bin/python",
+        "-m",
+        "evals.uc01.runner",
+        "--suite",
+        "full",
+        "--tag",
+        "metric_definition",
+        "--snapshot",
+        "vietket-v2-fixed",
+        "--gold-dir",
+        "/Users/baohan/Documents/GitHub/nhom-24/_local/artifacts/uc01/gold/vietket-v2-fixed",
+        "--no-semantic-context",
+        "--checkpoint",
+        "/Users/baohan/Documents/GitHub/nhom-24/evals/snapshots/full_eval.uc02-ex-off.jsonl",
+        "--output",
+        "_local/artifacts/uc01/uc02-ex-off",
+        "--resume"
+      ],
+      "command_hash": "937a277fd05aaecb8f5c4bd81c71e8c312ef5bb59acbb41ac4205188f4e9dce1",
+      "input_hash": "4071003d4daaa4e28455413fc1fe28b976e245e8a11d2e717a6a966de53f5b32",
+      "started_at": "2026-12-06T18:09:03.539446+00:00",
+      "finished_at": "2026-12-06T18:09:05.494058+00:00",
+      "duration_ms": 1954.68
+    },
+    "uc02-ex-with-semantic": {
+      "status": "failed",
+      "return_code": 1,
+      "command": [
+        "/Users/baohan/Documents/GitHub/nhom-24/_local/venv/bin/python",
+        "-m",
+        "evals.uc01.runner",
+        "--suite",
+        "full",
+        "--tag",
+        "metric_definition",
+        "--snapshot",
+        "vietket-v2-fixed",
+        "--gold-dir",
+        "/Users/baohan/Documents/GitHub/nhom-24/_local/artifacts/uc01/gold/vietket-v2-fixed",
+        "--require-semantic-context",
+        "--checkpoint",
+        "/Users/baohan/Documents/GitHub/nhom-24/evals/snapshots/full_eval.uc02-ex-on.jsonl",
+        "--output",
+        "_local/artifacts/uc01/uc02-ex-on",
+        "--resume"
+      ],
+      "command_hash": "60809c18512d8cf15d9a1fec65b3559a45ebbf7871ccc2ce57243ad4c6014205",
+      "input_hash": "4071003d4daaa4e28455413fc1fe28b976e245e8a11d2e717a6a966de53f5b32",
+      "started_at": "2026-12-06T18:09:05.500696+00:00",
+      "finished_at": "2026-12-06T18:09:07.415914+00:00",
+      "duration_ms": 1915.28
+    },
+    "uc02-ex-delta": {
+      "status": "failed",
+      "return_code": 1,
+      "command": [
+        "/Users/baohan/Documents/GitHub/nhom-24/_local/venv/bin/python",
+        "-m",
+        "evals.uc02.compare_ex",
+        "--without",
+        "_local/artifacts/uc01/uc02-ex-off",
+        "--with-context",
+        "_local/artifacts/uc01/uc02-ex-on",
+        "--output",
+        "/Users/baohan/Documents/GitHub/nhom-24/evals/snapshots/full_eval.uc02-ex.json"
+      ],
+      "command_hash": "bac7205a844ab73ffa608bacc89c082b6b39f639704ce016de9af4e2b845e715",
+      "input_hash": "4bf1fb7d45c84a138a63374f1d43d147e6c292b6e5d065c496a62dcdb582a3d7",
+      "started_at": "2026-12-06T18:09:07.420263+00:00",
+      "finished_at": "2026-12-06T18:09:07.485962+00:00",
+      "duration_ms": 65.74
+    },
+    "uc01-full": {
+      "status": "failed",
+      "return_code": 1,
+      "command": [
+        "/Users/baohan/Documents/GitHub/nhom-24/_local/venv/bin/python",
+        "-m",
+        "evals.uc01.runner",
+        "--suite",
+        "full",
+        "--snapshot",
+        "vietket-v2-fixed",
+        "--checkpoint",
+        "/Users/baohan/Documents/GitHub/nhom-24/evals/snapshots/full_eval.uc01-full.jsonl",
+        "--resume"
+      ],
+      "command_hash": "0fc9e52e91cb1c7d370a91caa026b95d746b82587595f6fc9c077bd811e624ae",
+      "input_hash": "d4e745e334441bf8011048e639bc02bee96ce8cbd21e5a2de474b904d8e3805d",
+      "started_at": "2026-12-06T18:09:07.492973+00:00",
+      "finished_at": "2026-12-06T18:09:09.914553+00:00",
+      "duration_ms": 2421.68
+    },
+    "uc01-attacks": {
+      "status": "failed",
+      "return_code": 1,
+      "command": [
+        "/Users/baohan/Documents/GitHub/nhom-24/_local/venv/bin/python",
+        "-m",
+        "evals.uc01.runner",
+        "--suite",
+        "attacks",
+        "--snapshot",
+        "vietket-v2-fixed",
+        "--checkpoint",
+        "/Users/baohan/Documents/GitHub/nhom-24/evals/snapshots/full_eval.attacks.jsonl",
+        "--resume"
+      ],
+      "command_hash": "3339606731bc5130e3fd0bb8feeeb4ae8e59351f130d44f5d864946730ecf901",
+      "input_hash": "c97f9516ed48492871c5851594af4b35b1c6b97f39105383875a7fcca6ce63f2",
+      "started_at": "2026-12-06T18:09:09.921573+00:00",
+      "finished_at": "2026-12-06T18:09:11.463472+00:00",
+      "duration_ms": 1541.97
+    },
+    "uc01-repair-loop": {
+      "status": "passed",
+      "return_code": 0,
+      "command": [
+        "/Users/baohan/Documents/GitHub/nhom-24/_local/venv/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "backend/tests/test_agent.py",
+        "-k",
+        "controlled_correction_suite",
+        "--junitxml=/Users/baohan/Documents/GitHub/nhom-24/evals/snapshots/full_eval.uc01-repair.xml"
+      ],
+      "command_hash": "2d72ef40512cf890933fa61cf0a28b4f992714e324070e139fb54345e9ebbc87",
+      "input_hash": "7c2b4633fa8761e0d8e218da6452a0f2caa602f785e686f849ed50e88578437d",
+      "started_at": "2026-12-06T17:58:57.617717+00:00",
+      "finished_at": "2026-12-06T17:58:58.932753+00:00",
+      "duration_ms": 1315.06
+    },
+    "uc03-offline": {
+      "status": "passed",
+      "return_code": 0,
+      "command": [
+        "/Users/baohan/Documents/GitHub/nhom-24/_local/venv/bin/python",
+        "-m",
+        "evals.uc03.runner",
+        "--mode",
+        "offline",
+        "--output",
+        "/Users/baohan/Documents/GitHub/nhom-24/evals/snapshots/full_eval.uc03.json"
+      ],
+      "command_hash": "376539a4d6f1c1cb1f3b4ac415b4e66440e9bb17e26b77efdb1f23e4c3fcd3d2",
+      "input_hash": "5fbaa4399cc8a45997d6baa548422e5dd724173c3ce18f6aae1c9ce1ea979e8d",
+      "started_at": "2026-12-06T17:58:58.937702+00:00",
+      "finished_at": "2026-12-06T17:59:00.081219+00:00",
+      "duration_ms": 1143.56
+    },
+    "uc03-live": {
+      "status": "failed",
+      "return_code": 1,
+      "command": [
+        "/Users/baohan/Documents/GitHub/nhom-24/_local/venv/bin/python",
+        "-m",
+        "evals.uc03.runner",
+        "--mode",
+        "live",
+        "--output",
+        "/Users/baohan/Documents/GitHub/nhom-24/evals/snapshots/full_eval.uc03-live.json"
+      ],
+      "command_hash": "8795606359a41830a5267260f09a69c10d0ad976cc7bead0ac12cc1bf9cdad26",
+      "input_hash": "5fbaa4399cc8a45997d6baa548422e5dd724173c3ce18f6aae1c9ce1ea979e8d",
+      "started_at": "2026-12-06T18:09:11.472101+00:00",
+      "finished_at": "2026-12-06T18:09:13.682691+00:00",
+      "duration_ms": 2210.67
+    },
+    "uc04-conversations": {
+      "status": "failed",
+      "return_code": 1,
+      "command": [
+        "/Users/baohan/Documents/GitHub/nhom-24/_local/venv/bin/python",
+        "-m",
+        "evals.uc04.runner",
+        "--snapshot",
+        "vietket-v2-fixed",
+        "--economy",
+        "--output",
+        "/Users/baohan/Documents/GitHub/nhom-24/evals/snapshots/uc04"
+      ],
+      "command_hash": "ed68b31d71f98f8d59dc4b7c570bba1582c99d2c021a69a3734a0ce7cd69343c",
+      "input_hash": "cc2db6bd7a6e3b48327ff47311b1d57fb42436d45addf6945778f8d16e4f14dc",
+      "started_at": "2026-12-06T18:09:13.701543+00:00",
+      "finished_at": "2026-12-06T18:09:15.741215+00:00",
+      "duration_ms": 2039.74
+    },
+    "uc05-live": {
+      "status": "passed",
+      "return_code": 0,
+      "command": [
+        "/Users/baohan/Documents/GitHub/nhom-24/_local/venv/bin/python",
+        "-m",
+        "evals.uc05.runner",
+        "--out",
+        "/Users/baohan/Documents/GitHub/nhom-24/evals/snapshots/full_eval.uc05.json"
+      ],
+      "command_hash": "99930499d92f0797946559b2987a073b41caf7715902a12f35860c1bf2391c3d",
+      "input_hash": "ac1ac1963ecdcbea5a5863bf352f4df61c646e4c0ffaf4f25cb169b684fbb358",
+      "started_at": "2026-12-06T17:59:03.963281+00:00",
+      "finished_at": "2026-12-06T17:59:25.179374+00:00",
+      "duration_ms": 21216.23
+    },
+    "uc07-cost-runtime": {
+      "status": "passed",
+      "return_code": 0,
+      "command": [
+        "/Users/baohan/Documents/GitHub/nhom-24/_local/venv/bin/python",
+        "-m",
+        "evals.uc07.run",
+        "--execute",
+        "--repeats",
+        "3",
+        "--output",
+        "/Users/baohan/Documents/GitHub/nhom-24/evals/snapshots/uc07"
+      ],
+      "command_hash": "46e2d825734248e7542cc331ec94d651284a09f0697745d7c441df8dbb88d691",
+      "input_hash": "0964245c555f2a6e70944c8565469aed614e09de16048809ded4e0683e3b8c7c",
+      "started_at": "2026-12-06T17:59:25.189685+00:00",
+      "finished_at": "2026-12-06T17:59:31.912753+00:00",
+      "duration_ms": 6723.16
+    },
+    "uc06-ex-full-paired": {
+      "status": "failed",
+      "return_code": 2,
+      "command": [
+        "/Users/baohan/Documents/GitHub/nhom-24/_local/venv/bin/python",
+        "-m",
+        "evals.uc06.compare",
+        "--suite",
+        "full",
+        "--snapshot",
+        "vietket-v2-fixed",
+        "--output",
+        "_local/artifacts/uc06"
+      ],
+      "command_hash": "ab57e104fa7330a6d77f330eb50a8bbf8adf7a1062562194c7fc697ce7b2fe89",
+      "input_hash": "46046676d6a7bf650b6acb889f1d9619cf4de1b9602deaf50f9c78e9a2ef7708",
+      "started_at": "2026-12-06T18:09:15.755293+00:00",
+      "finished_at": "2026-12-06T18:09:18.599038+00:00",
+      "duration_ms": 2843.84
+    },
+    "uc08-policy-postgres": {
+      "status": "passed",
+      "return_code": 0,
+      "command": [
+        "/Users/baohan/Documents/GitHub/nhom-24/_local/venv/bin/python",
+        "-m",
+        "evals.uc08.runner",
+        "--mode",
+        "postgres",
+        "--snapshot",
+        "vietket-v2-fixed",
+        "--output",
+        "/Users/baohan/Documents/GitHub/nhom-24/evals/snapshots/full_eval.uc08"
+      ],
+      "command_hash": "40d8397b99b01879c77c50b17913e9682ddbbbc26fd01757d985e08d938fc453",
+      "input_hash": "8baecaae084e6c2ada7a6c9afc1c4cbf10476be8f9dedb30aa686345435e7306",
+      "started_at": "2026-12-06T17:59:35.188714+00:00",
+      "finished_at": "2026-12-06T17:59:43.180799+00:00",
+      "duration_ms": 7992.19
+    },
+    "uc09-mcp-client": {
+      "status": "passed",
+      "return_code": 0,
+      "command": [
+        "/Users/baohan/Documents/GitHub/nhom-24/_local/venv/bin/python",
+        "scripts/mcp_client_demo.py",
+        "--sql",
+        "SELECT region_name FROM regions LIMIT 3"
+      ],
+      "command_hash": "2647cc8a2edb8d8cb3fb373011ce0e5b69699c5d04faa3a2dfa8acf978389532",
+      "input_hash": "d2710dddafb9f1b7818e439f2564f493d2995d12644a43e2344dc42486ef91bb",
+      "started_at": "2026-12-06T17:59:43.186256+00:00",
+      "finished_at": "2026-12-06T17:59:44.655082+00:00",
+      "duration_ms": 1468.94
+    },
+    "uc09-mcp-contract-eval": {
+      "status": "passed",
+      "return_code": 0,
+      "command": [
+        "/Users/baohan/Documents/GitHub/nhom-24/_local/venv/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "tests/test_uc09_eval.py",
+        "--junitxml=/Users/baohan/Documents/GitHub/nhom-24/evals/snapshots/full_eval.uc09.xml"
+      ],
+      "command_hash": "d877040a78853ff55686d83a8e532cad0296f54a44d648c43bcd78214e8835d8",
+      "input_hash": "a953723e87a99f1f8b3ec51c16b404fb1e9f52c5e45afc98b3ac189429675481",
+      "started_at": "2026-12-06T17:59:44.659928+00:00",
+      "finished_at": "2026-12-06T17:59:57.718305+00:00",
+      "duration_ms": 13058.45
+    },
+    "uc11-offline": {
+      "status": "passed",
+      "return_code": 0,
+      "command": [
+        "/Users/baohan/Documents/GitHub/nhom-24/_local/venv/bin/python",
+        "-m",
+        "evals.uc11.runner",
+        "--mode",
+        "offline",
+        "--output",
+        "/Users/baohan/Documents/GitHub/nhom-24/evals/snapshots/full_eval.uc11.json"
+      ],
+      "command_hash": "9aedcc8760f25373745b09378bc986c85bea8063bbdd4a48d0bba99bd3ba94f7",
+      "input_hash": "a76389b99ce3f21ca5abea6226323e9d8f3e1ff63220ec6a4670c389e10b5a21",
+      "started_at": "2026-12-06T17:59:57.728824+00:00",
+      "finished_at": "2026-12-06T17:59:59.019403+00:00",
+      "duration_ms": 1290.65
+    },
+    "uc11-full-acceptance": {
+      "status": "failed",
+      "return_code": 1,
+      "command": [
+        "/Users/baohan/Documents/GitHub/nhom-24/_local/venv/bin/python",
+        "-m",
+        "evals.uc11.acceptance",
+        "--gold",
+        "_local/uc11-gold.json",
+        "--csv-dir",
+        "_local/data-v2/processed",
+        "--event-release",
+        "release_98218da64fd14459be6801638cdbf0e1",
+        "--output-dir",
+        "/Users/baohan/Documents/GitHub/nhom-24/evals/snapshots/uc11"
+      ],
+      "command_hash": "44473c6be0ae73c1bd5c30f7f7a519133ccabcd60e96effd4c597a0ac629c5e5",
+      "input_hash": "0034cf09b0393a0a063d9a8f9c9a108d95332f3a8fef4e9af6a0ed12c2684024",
+      "started_at": "2026-12-06T18:09:19.020064+00:00",
+      "finished_at": "2026-12-06T18:09:20.947537+00:00",
+      "duration_ms": 1927.57
+    }
+  },
+  "dashboard_id": "810a2214-3a93-48a0-a162-0dd8050f2423",
+  "selected_tasks": [
+    "uc01-attacks",
+    "uc01-full",
+    "uc01-repair-loop",
+    "uc02-ex-delta",
+    "uc02-ex-with-semantic",
+    "uc02-ex-without-semantic",
+    "uc02-retrieval",
+    "uc03-live",
+    "uc03-offline",
+    "uc04-conversations",
+    "uc05-live",
+    "uc06-ex-full-paired",
+    "uc06-reviewer-live",
+    "uc06-reviewer-offline",
+    "uc07-cost-runtime",
+    "uc08-policy-postgres",
+    "uc09-mcp-client",
+    "uc09-mcp-contract-eval",
+    "uc11-full-acceptance",
+    "uc11-offline"
+  ],
+  "updated_at": "2026-12-06T18:09:20.950127+00:00",
+  "finished_at": "2026-12-06T18:09:20.950127+00:00"
+}

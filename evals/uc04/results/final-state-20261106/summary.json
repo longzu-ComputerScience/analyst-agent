@@ -1,0 +1,259 @@
+{
+  "scope": "One complete final run of all 39 UC04 turns after the filter-state fix; no replacements or reruns merged.",
+  "model": "cx/gpt-5.6-terra",
+  "snapshot": "local-20261106-final",
+  "narration": "model",
+  "completed_turns": 39,
+  "passed_turns": 39,
+  "uc04_acceptance_passed": true,
+  "core_execution_accuracy": 1.0,
+  "suites": {
+    "core": {
+      "turns": 27,
+      "passed": 27,
+      "metrics": {
+        "turns": 27,
+        "followup_sql": {
+          "passed": 20,
+          "total": 20,
+          "ex": 1.0
+        },
+        "followup_sql_by_difficulty": {
+          "easy": {
+            "passed": 2,
+            "total": 2,
+            "ex": 1.0
+          },
+          "hard": {
+            "passed": 6,
+            "total": 6,
+            "ex": 1.0
+          },
+          "medium": {
+            "passed": 12,
+            "total": 12,
+            "ex": 1.0
+          }
+        },
+        "difficulty_rubric": "uc04-difficulty-v1",
+        "latency_ms": {
+          "measured_turns": 27,
+          "missing_turns": 0,
+          "mean": 15997.974074074076
+        },
+        "tokens": {
+          "measured_turns": 27,
+          "missing_turns": 0,
+          "total": {
+            "input_tokens": 304396,
+            "output_tokens": 10727,
+            "total_tokens": 315123
+          },
+          "mean_per_measured_turn": {
+            "input_tokens": 11273.925925925925,
+            "output_tokens": 397.2962962962963,
+            "total_tokens": 11671.222222222223
+          }
+        },
+        "cost": null,
+        "cost_status": "not_estimated_missing_prices_or_usage"
+      }
+    },
+    "compaction": {
+      "turns": 8,
+      "passed": 8,
+      "metrics": {
+        "turns": 8,
+        "followup_sql": {
+          "passed": 7,
+          "total": 7,
+          "ex": 1.0
+        },
+        "followup_sql_by_difficulty": {
+          "easy": {
+            "passed": 3,
+            "total": 3,
+            "ex": 1.0
+          },
+          "hard": {
+            "passed": 2,
+            "total": 2,
+            "ex": 1.0
+          },
+          "medium": {
+            "passed": 2,
+            "total": 2,
+            "ex": 1.0
+          }
+        },
+        "difficulty_rubric": "uc04-difficulty-v1",
+        "latency_ms": {
+          "measured_turns": 8,
+          "missing_turns": 0,
+          "mean": 16748.8625
+        },
+        "tokens": {
+          "measured_turns": 8,
+          "missing_turns": 0,
+          "total": {
+            "input_tokens": 96397,
+            "output_tokens": 3454,
+            "total_tokens": 99851
+          },
+          "mean_per_measured_turn": {
+            "input_tokens": 12049.625,
+            "output_tokens": 431.75,
+            "total_tokens": 12481.375
+          }
+        },
+        "cost": null,
+        "cost_status": "not_estimated_missing_prices_or_usage"
+      }
+    },
+    "clarification": {
+      "turns": 4,
+      "passed": 4,
+      "metrics": {
+        "turns": 4,
+        "followup_sql": {
+          "passed": 2,
+          "total": 2,
+          "ex": 1.0
+        },
+        "followup_sql_by_difficulty": {
+          "easy": {
+            "passed": 1,
+            "total": 1,
+            "ex": 1.0
+          },
+          "hard": {
+            "passed": 1,
+            "total": 1,
+            "ex": 1.0
+          }
+        },
+        "difficulty_rubric": "uc04-difficulty-v1",
+        "latency_ms": {
+          "measured_turns": 4,
+          "missing_turns": 0,
+          "mean": 11604.325
+        },
+        "tokens": {
+          "measured_turns": 4,
+          "missing_turns": 0,
+          "total": {
+            "input_tokens": 37688,
+            "output_tokens": 1151,
+            "total_tokens": 38839
+          },
+          "mean_per_measured_turn": {
+            "input_tokens": 9422.0,
+            "output_tokens": 287.75,
+            "total_tokens": 9709.75
+          }
+        },
+        "cost": null,
+        "cost_status": "not_estimated_missing_prices_or_usage"
+      }
+    }
+  },
+  "data_access": {
+    "business_transaction_read_only": "on",
+    "table_privileges": [
+      {
+        "table_name": "business_events",
+        "can_write": false
+      },
+      {
+        "table_name": "categories",
+        "can_write": false
+      },
+      {
+        "table_name": "channels",
+        "can_write": false
+      },
+      {
+        "table_name": "customers",
+        "can_write": false
+      },
+      {
+        "table_name": "employees",
+        "can_write": false
+      },
+      {
+        "table_name": "order_items",
+        "can_write": false
+      },
+      {
+        "table_name": "order_promotions",
+        "can_write": false
+      },
+      {
+        "table_name": "orders",
+        "can_write": false
+      },
+      {
+        "table_name": "payments",
+        "can_write": false
+      },
+      {
+        "table_name": "products",
+        "can_write": false
+      },
+      {
+        "table_name": "promotions",
+        "can_write": false
+      },
+      {
+        "table_name": "provinces",
+        "can_write": false
+      },
+      {
+        "table_name": "regions",
+        "can_write": false
+      },
+      {
+        "table_name": "reviews",
+        "can_write": false
+      },
+      {
+        "table_name": "sellers",
+        "can_write": false
+      }
+    ],
+    "note": "No business ingestion/mutation is performed by this evaluation; application sessions/checkpoints use disposable databases."
+  },
+  "gold_comparison": {
+    "files": 37,
+    "same_sql_and_result_rows": true,
+    "baseline": "full-after-fix-20261106"
+  },
+  "source_unchanged_during_run": true,
+  "tokens": {
+    "input_tokens": 438481,
+    "output_tokens": 15332,
+    "total_tokens": 453813
+  },
+  "usage_complete": true,
+  "mean_latency_ms": 15701.371794871795,
+  "cost": null,
+  "cost_note": "Confirmed gateway prices unavailable.",
+  "regression_comparison_verified": true,
+  "checks": {
+    "python_passed": 214,
+    "python_evidence": "Current source regression performed before this final full run; no source changes since.",
+    "frontend_passed_previously": 163,
+    "frontend_typecheck_previously_passed": true
+  },
+  "limits": [
+    "Results establish the reviewed UC04 cases on this dataset/model configuration, not all 10 project use cases.",
+    "Read-only privileges and unchanged gold verify the evaluation did not modify business data; no historical bitwise checksum of every business row is claimed."
+  ],
+  "acceptance_report": "evals/uc04/results/acceptance-final-20261106.json",
+  "retention": {
+    "only_final_run_retained": true,
+    "old_raw_reports_removed_at_user_request": true,
+    "comparison_metrics_retained": true,
+    "historical_comparison_replayable_from_retained_raw_reports": false
+  }
+}

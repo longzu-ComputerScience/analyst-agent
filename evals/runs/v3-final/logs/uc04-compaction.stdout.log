@@ -1,0 +1,10 @@
+{"conversation": "UC04-COMPACT", "turn": 1, "passed": true, "duration_ms": 25953.1}
+{"conversation": "UC04-COMPACT", "turn": 2, "passed": true, "duration_ms": 26276.0}
+{"conversation": "UC04-COMPACT", "turn": 3, "passed": true, "duration_ms": 28329.1}
+{"conversation": "UC04-COMPACT", "turn": 4, "passed": true, "duration_ms": 35504.7}
+{"conversation": "UC04-COMPACT", "turn": 5, "passed": true, "duration_ms": 38316.8}
+{"conversation": "UC04-COMPACT", "turn": 6, "passed": true, "duration_ms": 33691.0}
+{"conversation": "UC04-COMPACT", "turn": 7, "passed": true, "duration_ms": 32527.6}
+{"conversation": "UC04-COMPACT", "turn": 8, "passed": true, "duration_ms": 27978.9}
+Report: D:\01_Study\01_UIT\HK5\SE373\Project\AnalyticAIAgent\evals\runs\v3-final\reports\uc04-compaction\report-20261208T194553.json; EX=1.0; complete=True
+Published 5412b7fa-bc1a-4cf6-9333-37e25394265b: UC04-full, 8 cases, postgres, 938d1f4c84338c9904c56c977b1d609c4f4aaf56

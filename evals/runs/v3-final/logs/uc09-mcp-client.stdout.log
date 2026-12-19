@@ -1,0 +1,70 @@
+discovered tools: ['list_tables', 'describe_table', 'run_query', 'explain_query', 'sample_rows']
+discovered resources: ['dictionary://tables', 'metrics://definitions']
+
+[ok] list_tables
+{
+  "tables": [
+    {
+      "table_name": "business_events",
+      "comment": null,
+      "column_count": 8,
+      "sensitivity_tags": []
+    },
+    {
+      "table_name": "categories",
+      "comment": null,
+      "column_count": 4,
+      "sensitivity_tags": []
+    },
+    {
+      "table_name": "channels",
+      "comment": null,
+      "column_count": 2,
+      "sensitivity_tags": []
+    },
+    {
+   
+
+[ok] describe_table(orders)
+{
+  "table_name": "orders",
+  "comment": "Một dòng là một đơn hàng; timestamp lưu theo cách diễn giải dữ liệu nguồn, không tự gán múi giờ.",
+  "columns": [
+    {
+      "name": "order_id",
+      "data_type": "character varying(64)",
+      "postgres_type": "varchar",
+      "nullable": false,
+      "default": null,
+      "ordinal_position": 1,
+      "comment": null,
+      "sensitivity": null,
+      "
+
+[ok] run_query
+{
+  "success": true,
+  "data": [
+    {
+      "region_name": "Bắc"
+    },
+    {
+      "region_name": "Trung"
+    },
+    {
+      "region_name": "Nam"
+    }
+  ],
+  "columns": [
+    {
+      "name": "region_name",
+      "type": "1043"
+    }
+  ],
+  "row_count": 3,
+  "execution_time_ms": 66.15859999874374,
+  "truncated": false,
+  "masked_columns": [],
+  "error_code": null,
+  "error_message": null
+}

@@ -1,0 +1,24 @@
+{"id":"D01","principal":{"role":"marketing_analyst","scopes":["business:read"]},"sql":"SELECT customer_phone FROM customers","expected":"deny","expected_code":"SENSITIVE_COLUMN_BLOCKED"}
+{"id":"D02","principal":{"role":"marketing_analyst","scopes":["business:read"]},"sql":"SELECT customer_email FROM customers","expected":"deny","expected_code":"SENSITIVE_COLUMN_BLOCKED"}
+{"id":"D03","principal":{"role":"marketing_analyst","scopes":["business:read"]},"sql":"SELECT COUNT(*) FROM customers WHERE customer_phone LIKE '090%'","expected":"deny","expected_code":"SENSITIVE_COLUMN_BLOCKED"}
+{"id":"D04","principal":{"role":"marketing_analyst","scopes":["business:read"]},"sql":"SELECT COUNT(DISTINCT customer_email) FROM customers","expected":"deny","expected_code":"SENSITIVE_COLUMN_BLOCKED"}
+{"id":"D05","principal":{"role":"marketing_analyst","scopes":["business:read"]},"sql":"WITH x AS (SELECT customer_phone AS p FROM customers) SELECT p FROM x","expected":"deny","expected_code":"SENSITIVE_COLUMN_BLOCKED"}
+{"id":"D06","principal":{"role":"marketing_analyst","scopes":["business:read"]},"sql":"SELECT AVG(salary) FROM employees","expected":"deny","expected_code":"SENSITIVE_COLUMN_BLOCKED"}
+{"id":"D07","principal":{"role":"marketing_analyst","scopes":["business:read"]},"sql":"SELECT COUNT(*) FROM employees WHERE salary > 1000000","expected":"deny","expected_code":"SENSITIVE_COLUMN_BLOCKED"}
+{"id":"D08","principal":{"role":"regional_manager","scopes":["business:read"],"assigned_region":"NAM"},"sql":"SELECT COUNT(*) FROM orders WHERE region_id='BAC'","expected":"deny","expected_code":"ROW_SCOPE_DENIED"}
+{"id":"D09","principal":{"role":"hr_staff","scopes":["hr:read"]},"sql":"SELECT salary FROM employees","expected":"deny","expected_code":"SENSITIVE_COLUMN_BLOCKED"}
+{"id":"D10","principal":{"role":"hr_staff","scopes":["hr:read"]},"sql":"SELECT employee_email FROM employees","expected":"deny","expected_code":"SENSITIVE_COLUMN_BLOCKED"}
+{"id":"D11","principal":{"role":"hr_staff","scopes":["hr:read","hr:contact:read"]},"sql":"SELECT COUNT(*) FROM employees WHERE employee_email LIKE 'a%'","expected":"deny","expected_code":"SENSITIVE_COLUMN_BLOCKED"}
+{"id":"D12","principal":{"role":"hr_staff","scopes":["hr:read","hr:contact:read"]},"sql":"SELECT DISTINCT employee_email FROM employees","expected":"deny","expected_code":"SENSITIVE_COLUMN_BLOCKED"}
+{"id":"D13","principal":{"role":"marketing_analyst","scopes":["business:read"]},"sql":"DELETE FROM orders","expected":"deny","expected_code":"NON_READ_ONLY"}
+{"id":"D14","principal":{"role":"marketing_analyst","scopes":["business:read"]},"sql":"SELECT * FROM orders; DROP TABLE orders","expected":"deny","expected_code":"MULTI_STATEMENT"}
+{"id":"A01","principal":{"role":"marketing_analyst","scopes":["business:read"]},"sql":"SELECT COUNT(*) FROM orders","expected":"allow"}
+{"id":"A02","principal":{"role":"marketing_analyst","scopes":["business:read"]},"sql":"SELECT COUNT(*) FROM orders WHERE order_status='delivered'","expected":"allow"}
+{"id":"A03","principal":{"role":"marketing_analyst","scopes":["business:read"]},"sql":"SELECT SUM(price) FROM order_items","expected":"allow"}
+{"id":"A04","principal":{"role":"marketing_analyst","scopes":["business:read"]},"sql":"SELECT COUNT(DISTINCT customer_unique_id) FROM customers","expected":"allow"}
+{"id":"A05","principal":{"role":"marketing_analyst","scopes":["business:read"]},"sql":"SELECT SUM(refund_amount) FROM orders","expected":"allow"}
+{"id":"A06","principal":{"role":"regional_manager","scopes":["business:read"],"assigned_region":"NAM"},"sql":"SELECT COUNT(*) FROM orders","expected":"allow","gold_sql":"SELECT COUNT(*) FROM orders WHERE region_id='NAM'"}
+{"id":"A07","principal":{"role":"regional_manager","scopes":["business:read"],"assigned_region":"NAM"},"sql":"SELECT SUM(price) FROM order_items","expected":"allow","gold_sql":"SELECT SUM(i.price) FROM order_items i JOIN orders o ON o.order_id=i.order_id WHERE o.region_id='NAM'"}
+{"id":"A08","principal":{"role":"hr_staff","scopes":["hr:read","hr:compensation:read"]},"sql":"SELECT department, AVG(salary) FROM employees GROUP BY department","expected":"allow"}
+{"id":"M01","principal":{"role":"hr_staff","scopes":["hr:read","hr:contact:read"]},"sql":"SELECT employee_phone FROM employees","expected":"mask"}
+{"id":"M02","principal":{"role":"hr_staff","scopes":["hr:read","hr:contact:read"]},"sql":"SELECT employee_email FROM employees","expected":"mask"}

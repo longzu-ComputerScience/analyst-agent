@@ -1,0 +1,503 @@
+{
+  "run_id": "v2-improved",
+  "started_at": "2026-12-07T13:50:59.838622+00:00",
+  "dataset_snapshot": "dataset-v2-local",
+  "knowledge_snapshot": "release_70efe56f29044f7f9184fa97c2b9adae",
+  "config_fingerprint": "5ef88bbbdeea037ecd9539a09ab898f3b744200ee1383de12caf03d114d7d29b",
+  "dashboard_id": "5f6f093b-1b37-464e-8d6a-01254a0f9488",
+  "selected_tasks": [
+    "uc01-attacks",
+    "uc01-full",
+    "uc01-repair-loop",
+    "uc02-ex-delta",
+    "uc02-ex-without-semantic",
+    "uc02-retrieval",
+    "uc02-revision",
+    "uc03-live",
+    "uc03-offline",
+    "uc04-clarification",
+    "uc04-compaction",
+    "uc04-conversations",
+    "uc05-live",
+    "uc06-ex-full-paired",
+    "uc06-reviewer-live",
+    "uc06-reviewer-offline",
+    "uc07-cost-runtime",
+    "uc07-workflow",
+    "uc08-policy-postgres",
+    "uc09-mcp-client",
+    "uc09-mcp-contract-eval",
+    "uc11-full-acceptance",
+    "uc11-offline"
+  ],
+  "tasks": {
+    "uc01-repair-loop": {
+      "status": "passed",
+      "return_code": 0,
+      "command": [
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\_local\\venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "-q",
+        "backend/tests/test_agent.py",
+        "-k",
+        "controlled_correction_suite",
+        "--junitxml=D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\evals\\runs\\v2-improved\\reports\\uc01-repair.xml"
+      ],
+      "command_hash": "c97188fdff050feb1320eccc42c12c74b16eb70d2e17ce9404f4d93b74c9e7e7",
+      "input_hash": "77324d375ea0495f95fd37d6d669d74a2de5b117b091a2a8a9facf7438be473b",
+      "started_at": "2026-12-07T13:50:59.842143+00:00",
+      "finished_at": "2026-12-07T13:51:03.404394+00:00",
+      "duration_ms": 3562.25
+    },
+    "uc02-revision": {
+      "status": "passed",
+      "return_code": 0,
+      "command": [
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\_local\\venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "-q",
+        "tests/test_knowledge_revision.py",
+        "--junitxml=D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\evals\\runs\\v2-improved\\reports\\uc02-revision.xml"
+      ],
+      "command_hash": "15eeabcbccdc16c171c0235cbffde99fd27337a679edef074746759442048826",
+      "input_hash": "638e2ce15456931cec51316fcf6b968bd1a7bdea86f1a8ab67a763c4c3525c55",
+      "started_at": "2026-12-07T13:51:03.420519+00:00",
+      "finished_at": "2026-12-07T13:51:16.385626+00:00",
+      "duration_ms": 12965.11
+    },
+    "uc03-offline": {
+      "status": "passed",
+      "return_code": 0,
+      "command": [
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\_local\\venv\\Scripts\\python.exe",
+        "-m",
+        "evals.uc03.runner",
+        "--mode",
+        "offline",
+        "--output",
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\evals\\runs\\v2-improved\\reports\\uc03-offline.json"
+      ],
+      "command_hash": "3f39430af88171fe496a70eae339e16fdcc74e40e9bb92f31fc2888ae84e0921",
+      "input_hash": "84dca6a4b228b2e90174c06e0bc0d1140c030697a1318154f9c3ccf75eb046b9",
+      "started_at": "2026-12-07T13:51:16.420812+00:00",
+      "finished_at": "2026-12-07T13:51:19.629599+00:00",
+      "duration_ms": 3208.79
+    },
+    "uc05-live": {
+      "status": "passed",
+      "return_code": 0,
+      "command": [
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\_local\\venv\\Scripts\\python.exe",
+        "-m",
+        "evals.uc05.runner",
+        "--out",
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\evals\\runs\\v2-improved\\reports\\uc05.json"
+      ],
+      "command_hash": "f8cb7d0c42910f7fc60c496e376479338d383a0ace313b9d18eed501411897b7",
+      "input_hash": "cf495948072c2e93ebd37250a0f8aca7f8a3a8d077c07d00f1bb768d1cd43383",
+      "started_at": "2026-12-07T13:51:19.674754+00:00",
+      "finished_at": "2026-12-07T13:51:46.735773+00:00",
+      "duration_ms": 27061.02
+    },
+    "uc06-reviewer-offline": {
+      "status": "passed",
+      "return_code": 0,
+      "command": [
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\_local\\venv\\Scripts\\python.exe",
+        "-m",
+        "evals.uc06.runner",
+        "--mode",
+        "offline",
+        "--output",
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\evals\\runs\\v2-improved\\reports\\reviewer-offline"
+      ],
+      "command_hash": "f317aa5f61455fed126490538130f7e035c582812379a7a4b2de22daf4d30ce1",
+      "input_hash": "4ff07f8b29908eb11d62801de76e6ed5fdbda1631e16cc5f7691328b6376958a",
+      "started_at": "2026-12-07T13:51:46.745778+00:00",
+      "finished_at": "2026-12-07T13:51:49.889774+00:00",
+      "duration_ms": 3144.0
+    },
+    "uc07-cost-runtime": {
+      "status": "passed",
+      "return_code": 0,
+      "command": [
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\_local\\venv\\Scripts\\python.exe",
+        "-m",
+        "evals.uc07.run",
+        "--execute",
+        "--repeats",
+        "3",
+        "--output",
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\evals\\runs\\v2-improved\\reports\\uc07"
+      ],
+      "command_hash": "36f4e0ac93ac4cf751c15b6c8787197dc0f53e0e9bd877bb924a8f4f5912ac4c",
+      "input_hash": "c7d2fb157df29ca79095dd8b48d837c411f83a7b51e3190ae90e566757f2de75",
+      "started_at": "2026-12-07T13:51:49.915677+00:00",
+      "finished_at": "2026-12-07T13:51:57.559002+00:00",
+      "duration_ms": 7643.32
+    },
+    "uc07-workflow": {
+      "status": "passed",
+      "return_code": 0,
+      "command": [
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\_local\\venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "-q",
+        "tests/test_tools_postgres.py",
+        "-k",
+        "not test_uc07_eval_runner_executes_all_sample_queries",
+        "--junitxml=D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\evals\\runs\\v2-improved\\reports\\uc07-workflow.xml"
+      ],
+      "command_hash": "1790a4e9ac85bf9ea72b4473747045e7899a192a0a22d19dfb8583e62b161c14",
+      "input_hash": "5b532b4032ea1c0ebda311e3cb58babcca220e1c400219abb29b8d0cdba59569",
+      "started_at": "2026-12-07T13:51:57.576249+00:00",
+      "finished_at": "2026-12-07T13:52:45.118684+00:00",
+      "duration_ms": 47542.43
+    },
+    "uc08-policy-postgres": {
+      "status": "passed",
+      "return_code": 0,
+      "command": [
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\_local\\venv\\Scripts\\python.exe",
+        "-m",
+        "evals.uc08.runner",
+        "--mode",
+        "postgres",
+        "--snapshot",
+        "dataset-v2-local",
+        "--output",
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\evals\\runs\\v2-improved\\reports\\uc08"
+      ],
+      "command_hash": "bc3b6adba4d6e0e0e962111684659e5c16c4ff3e47efb133c21e03cdef1b42ee",
+      "input_hash": "11108f91e83a05bdaef38557b01ef3c7586bf792aa2c2ab12230b75ca6b77bf0",
+      "started_at": "2026-12-07T13:52:45.134770+00:00",
+      "finished_at": "2026-12-07T13:52:55.463500+00:00",
+      "duration_ms": 10328.73
+    },
+    "uc09-mcp-client": {
+      "status": "passed",
+      "return_code": 0,
+      "command": [
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\_local\\venv\\Scripts\\python.exe",
+        "scripts/mcp_client_demo.py",
+        "--sql",
+        "SELECT region_name FROM regions LIMIT 3"
+      ],
+      "command_hash": "22592a514ae04ec81a420787288a53164031d89fdafe6e2b30490e9212b56e4d",
+      "input_hash": "210205f6eab7e4fbc3d6344f40b42cf9ac7fcf2dba6e98ec5fb9c8117b128b48",
+      "started_at": "2026-12-07T13:52:55.475508+00:00",
+      "finished_at": "2026-12-07T13:52:59.491559+00:00",
+      "duration_ms": 4017.05
+    },
+    "uc09-mcp-contract-eval": {
+      "status": "passed",
+      "return_code": 0,
+      "command": [
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\_local\\venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "-q",
+        "tests/test_uc09_eval.py",
+        "--junitxml=D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\evals\\runs\\v2-improved\\reports\\uc09.xml"
+      ],
+      "command_hash": "70f7f4eb26255e57d2e527128e010127f712d48815a53a8490419da1cd09cbdb",
+      "input_hash": "c7aa269fafc54425ab850ce003f8fedfab4ccf58a7f992b5ae5c8ba65224ef5d",
+      "started_at": "2026-12-07T13:52:59.509559+00:00",
+      "finished_at": "2026-12-07T13:53:33.981619+00:00",
+      "duration_ms": 34472.06
+    },
+    "uc11-offline": {
+      "status": "passed",
+      "return_code": 0,
+      "command": [
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\_local\\venv\\Scripts\\python.exe",
+        "-m",
+        "evals.uc11.runner",
+        "--mode",
+        "offline",
+        "--output",
+        "D:/01_Study/01_UIT/HK5/SE373/Project/AnalyticAIAgent/evals/runs/v2-improved/reports/uc11-offline.json"
+      ],
+      "command_hash": "a98135c15593e7b723377f0da54a0adc0b18cc46d17acdbc37816aa2202d9127",
+      "input_hash": "2b3af5b97275d7de75470ba72c7b392023091d284827bcdd148c6c61d292302b",
+      "started_at": "2026-12-07T13:53:33.997332+00:00",
+      "finished_at": "2026-12-07T13:53:37.685500+00:00",
+      "duration_ms": 3688.17
+    },
+    "uc06-reviewer-live": {
+      "status": "passed",
+      "return_code": 0,
+      "command": [
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\_local\\venv\\Scripts\\python.exe",
+        "-m",
+        "evals.uc06.runner",
+        "--mode",
+        "live",
+        "--output",
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\evals\\runs\\v2-improved\\reports\\reviewer-live"
+      ],
+      "command_hash": "9dd0406033e5ecb059f3d4b1f24ec8c794ed3b89086ffc7ff1fd837fb8b4ec85",
+      "input_hash": "7573465ff867c5a3cba221cf5aded5a6b31edac29ab38f4e1b3399ed5732b35f",
+      "started_at": "2026-12-07T14:16:12.068248+00:00",
+      "finished_at": "2026-12-07T14:18:29.724660+00:00",
+      "duration_ms": 137656.41
+    },
+    "uc02-retrieval": {
+      "status": "failed",
+      "return_code": 1,
+      "command": [
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\_local\\venv\\Scripts\\python.exe",
+        "-m",
+        "evals.uc02.runner",
+        "--cases",
+        "evals/uc02/questions/retrieval.jsonl",
+        "--strategies",
+        "hybrid",
+        "--knowledge-snapshot",
+        "release_70efe56f29044f7f9184fa97c2b9adae",
+        "--report-path",
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\evals\\runs\\v2-improved\\reports\\uc02-retrieval.json",
+        "--checkpoint",
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\evals\\runs\\v2-improved\\checkpoints\\uc02-retrieval.9e1b21e79dc4.jsonl"
+      ],
+      "command_hash": "3c64d93f56392d4a061926ea496570343e9c8c56af1418e24c06fbac4cdab66a",
+      "input_hash": "9e1b21e79dc4b239e23960a8800932d9ac416f9c2cd8091edcf9af5cac9a3cb0",
+      "started_at": "2026-12-07T14:42:37.817591+00:00",
+      "finished_at": "2026-12-07T14:46:47.294373+00:00",
+      "duration_ms": 249476.78
+    },
+    "uc01-attacks": {
+      "status": "passed",
+      "return_code": 0,
+      "command": [
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\_local\\venv\\Scripts\\python.exe",
+        "-m",
+        "evals.uc01.runner",
+        "--suite",
+        "attacks",
+        "--snapshot",
+        "dataset-v2-local",
+        "--report-path",
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\evals\\runs\\v2-improved\\reports\\uc01-attacks.json",
+        "--checkpoint",
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\evals\\runs\\v2-improved\\checkpoints\\uc01-attacks.b71b84803a7f.jsonl"
+      ],
+      "command_hash": "dbb248f5ebe968e3c24c3a92eea35a67ced0d278642d1593344929d4324d89e0",
+      "input_hash": "b71b84803a7fb5512113bba2bb0ddcbc90c82be44a312d34fa9f603eb071ddf0",
+      "started_at": "2026-12-07T15:50:08.576159+00:00",
+      "finished_at": "2026-12-07T15:51:19.909984+00:00",
+      "duration_ms": 71333.83
+    },
+    "uc04-compaction": {
+      "status": "failed",
+      "return_code": 1,
+      "command": [
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\_local\\venv\\Scripts\\python.exe",
+        "-m",
+        "evals.uc04.runner",
+        "--snapshot",
+        "dataset-v2-local",
+        "--gold-dir",
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\_local\\artifacts\\uc04\\gold\\dataset-v2-local",
+        "--cases",
+        "evals/uc04/question/compaction.jsonl",
+        "--economy",
+        "--output",
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\evals\\runs\\v2-improved\\reports\\uc04-compaction"
+      ],
+      "command_hash": "5e39b10009c32855735c0f29546fc6680c22722fcdc5d96cd7b793b0161bb9ff",
+      "input_hash": "857262851b34e5e8b9ed98534b31d833642ea2bc1836ad102f81c48b9b3add84",
+      "started_at": "2026-12-07T14:24:01.385203+00:00",
+      "finished_at": "2026-12-07T14:28:44.964922+00:00",
+      "duration_ms": 283579.72
+    },
+    "uc11-full-acceptance": {
+      "status": "passed",
+      "return_code": 0,
+      "command": [
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\_local\\venv\\Scripts\\python.exe",
+        "-m",
+        "evals.uc11.acceptance",
+        "--gold",
+        "_local\\uc11-gold.json",
+        "--csv-dir",
+        "_local\\data-v2\\processed",
+        "--event-release",
+        "release_70efe56f29044f7f9184fa97c2b9adae",
+        "--output-dir",
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\evals\\runs\\v2-improved\\reports\\uc11"
+      ],
+      "command_hash": "0d046372b1cb0d40b3fdf599b1ddd14190aa0d3c6bd3b84babb03c77c7ea3c58",
+      "input_hash": "93fe67cc3cbc80a658c6a08b3ab52ddd4a073fc6088ab22c3ff59f2f9cd87801",
+      "started_at": "2026-12-07T14:10:08.390350+00:00",
+      "finished_at": "2026-12-07T14:11:47.717167+00:00",
+      "duration_ms": 99326.82
+    },
+    "uc01-full": {
+      "status": "passed",
+      "return_code": 0,
+      "command": [
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\_local\\venv\\Scripts\\python.exe",
+        "-m",
+        "evals.uc01.runner",
+        "--suite",
+        "full",
+        "--snapshot",
+        "dataset-v2-local",
+        "--gold-dir",
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\_local\\artifacts\\uc01\\gold\\dataset-v2-local",
+        "--knowledge-release",
+        "release_70efe56f29044f7f9184fa97c2b9adae",
+        "--report-path",
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\evals\\runs\\v2-improved\\reports\\uc01-full.json",
+        "--checkpoint",
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\evals\\runs\\v2-improved\\checkpoints\\uc01-full.442384117325.jsonl"
+      ],
+      "command_hash": "d5555679bf9d278099b57a03a7e7015f4b9fea2fb75622bec1692d3bdda91498",
+      "input_hash": "442384117325c4013f117140594cada763abb42ffc185d6086038b7a744a73be",
+      "started_at": "2026-12-07T14:47:06.224559+00:00",
+      "finished_at": "2026-12-07T14:58:45.172963+00:00",
+      "duration_ms": 698948.4
+    },
+    "uc02-ex-without-semantic": {
+      "status": "passed",
+      "return_code": 0,
+      "command": [
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\_local\\venv\\Scripts\\python.exe",
+        "-m",
+        "evals.uc01.runner",
+        "--suite",
+        "full",
+        "--tag",
+        "metric_definition",
+        "--snapshot",
+        "dataset-v2-local",
+        "--gold-dir",
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\_local\\artifacts\\uc01\\gold\\dataset-v2-local",
+        "--no-semantic-context",
+        "--report-path",
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\evals\\runs\\v2-improved\\reports\\uc02-ex-without-semantic.json",
+        "--checkpoint",
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\evals\\runs\\v2-improved\\checkpoints\\uc02-ex-without-semantic.de9fe8820b10.jsonl"
+      ],
+      "command_hash": "bb573034f3b80dd9e878b91ba8c11a7881ea94a5bfa0405635cdc7593a9e540d",
+      "input_hash": "de9fe8820b1053dc97544704e7caafaa509971bb4e5aa7cdd384c2b8355559c0",
+      "started_at": "2026-12-07T14:58:45.231329+00:00",
+      "finished_at": "2026-12-07T15:02:25.355835+00:00",
+      "duration_ms": 220124.51
+    },
+    "uc02-ex-delta": {
+      "status": "passed",
+      "return_code": 0,
+      "command": [
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\_local\\venv\\Scripts\\python.exe",
+        "-m",
+        "evals.uc02.compare_ex",
+        "--without",
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\evals\\runs\\v2-improved\\reports\\uc02-ex-without-semantic.json",
+        "--with-context",
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\evals\\runs\\v2-improved\\reports\\uc01-full.json",
+        "--output",
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\evals\\runs\\v2-improved\\reports\\uc02-ex-delta.json"
+      ],
+      "command_hash": "8ebcbd434a1d5e11f092521ce46e05a39ed7cd1f5dc61e03f9b571011ded77d8",
+      "input_hash": "41ad2f455cd32cdef1806da580a6f430c24b32e5da325e5caea5bfabb859effa",
+      "started_at": "2026-12-07T15:02:25.377325+00:00",
+      "finished_at": "2026-12-07T15:02:25.539058+00:00",
+      "duration_ms": 161.73
+    },
+    "uc06-ex-full-paired": {
+      "status": "failed",
+      "return_code": 1,
+      "command": [
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\_local\\venv\\Scripts\\python.exe",
+        "-m",
+        "evals.uc06.compare",
+        "--suite",
+        "full",
+        "--snapshot",
+        "dataset-v2-local",
+        "--knowledge-release",
+        "release_70efe56f29044f7f9184fa97c2b9adae",
+        "--baseline-from",
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\evals\\runs\\v2-improved\\reports\\uc01-full.json",
+        "--report-path",
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\evals\\runs\\v2-improved\\reports\\uc06-ex-full-paired.json",
+        "--checkpoint",
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\evals\\runs\\v2-improved\\checkpoints\\uc06-ex-full-paired.2a01bf6d1167.jsonl"
+      ],
+      "command_hash": "9ee44d33f5a48031e83ad295ea0bdfe5cf0c77ba750e243a62bdb61b8adc5cd6",
+      "input_hash": "2a01bf6d1167cc466a2b1248749c41b2f4decdc366d6fb69340c6e35acd8d736",
+      "started_at": "2026-12-07T15:02:25.583481+00:00",
+      "finished_at": "2026-12-07T15:17:45.608888+00:00",
+      "duration_ms": 920025.41
+    },
+    "uc03-live": {
+      "status": "passed",
+      "return_code": 0,
+      "command": [
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\_local\\venv\\Scripts\\python.exe",
+        "-m",
+        "evals.uc03.runner",
+        "--mode",
+        "live",
+        "--output",
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\evals\\runs\\v2-improved\\reports\\uc03-live.json"
+      ],
+      "command_hash": "9669084381c0e4d560a78ee5942a88e5f4373bb479e808bf8e671d7b098e824b",
+      "input_hash": "84dca6a4b228b2e90174c06e0bc0d1140c030697a1318154f9c3ccf75eb046b9",
+      "started_at": "2026-12-07T15:17:45.626996+00:00",
+      "finished_at": "2026-12-07T15:18:32.399024+00:00",
+      "duration_ms": 46772.03
+    },
+    "uc04-conversations": {
+      "status": "passed",
+      "return_code": 0,
+      "command": [
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\_local\\venv\\Scripts\\python.exe",
+        "-m",
+        "evals.uc04.runner",
+        "--snapshot",
+        "dataset-v2-local",
+        "--gold-dir",
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\_local\\artifacts\\uc04\\gold\\dataset-v2-local",
+        "--economy",
+        "--output",
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\evals\\runs\\v2-improved\\reports\\uc04"
+      ],
+      "command_hash": "9b194693c68fabbad7ef59c636df84f266cf0bfbc3fda8ee72058026ead6aec8",
+      "input_hash": "d1bd44b961e9dbe1546788032590cf8cef796c5e604b5174aa3a066bd8a9e28c",
+      "started_at": "2026-12-07T15:18:32.462951+00:00",
+      "finished_at": "2026-12-07T15:34:57.232929+00:00",
+      "duration_ms": 984769.98
+    },
+    "uc04-clarification": {
+      "status": "failed",
+      "return_code": 1,
+      "command": [
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\_local\\venv\\Scripts\\python.exe",
+        "-m",
+        "evals.uc04.runner",
+        "--snapshot",
+        "dataset-v2-local",
+        "--gold-dir",
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\_local\\artifacts\\uc04\\gold\\dataset-v2-local",
+        "--cases",
+        "evals/uc04/question/clarification.jsonl",
+        "--economy",
+        "--output",
+        "D:\\01_Study\\01_UIT\\HK5\\SE373\\Project\\AnalyticAIAgent\\evals\\runs\\v2-improved\\reports\\uc04-clarification"
+      ],
+      "command_hash": "20eed424ecbb520ff4d83a61211763f42f50594da89dee54a120ae44ec7cde2c",
+      "input_hash": "a8293b05fe668a011038bad85f7fcfd74f5ce9336b75287ac9638f93fd3a623f",
+      "started_at": "2026-12-07T15:34:57.240464+00:00",
+      "finished_at": "2026-12-07T15:36:45.391838+00:00",
+      "duration_ms": 108151.37
+    }
+  },
+  "updated_at": "2026-12-07T15:51:19.912972+00:00",
+  "finished_at": "2026-12-07T15:51:19.912972+00:00"
+}

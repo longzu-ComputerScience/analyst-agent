@@ -1,0 +1,6 @@
+offline: 5/5 passed
+Published f3e9aced-35f2-4c1f-8225-d05bfeefdbcd: UC11-offline, 5 cases, offline, unknown
+retrieval: 11/11 passed
+Published b6d7210d-8435-4916-8f75-7f1b0dbd93d6: UC11-live, 11 cases, live, unknown
+integrated: 5/5 passed
+Published abac6fdd-31e7-4287-ad57-9f04150bac6f: UC11-full, 5 cases, postgres, unknown

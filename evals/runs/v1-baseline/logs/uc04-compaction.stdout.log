@@ -1,0 +1,10 @@
+{"conversation": "UC04-COMPACT", "turn": 1, "passed": true, "duration_ms": 38778.6}
+{"conversation": "UC04-COMPACT", "turn": 2, "passed": true, "duration_ms": 28498.9}
+{"conversation": "UC04-COMPACT", "turn": 3, "passed": true, "duration_ms": 29808.0}
+{"conversation": "UC04-COMPACT", "turn": 4, "passed": false, "duration_ms": 40814.3}
+{"conversation": "UC04-COMPACT", "turn": 5, "passed": false, "duration_ms": 45405.5}
+{"conversation": "UC04-COMPACT", "turn": 6, "passed": false, "duration_ms": 42599.2}
+{"conversation": "UC04-COMPACT", "turn": 7, "passed": true, "duration_ms": 37189.4}
+{"conversation": "UC04-COMPACT", "turn": 8, "passed": false, "duration_ms": 36954.1}
+Report: D:\01_Study\01_UIT\HK5\SE373\Project\AnalyticAIAgent\evals\runs\v1-baseline\reports\uc04-compaction\report-20261207T131303.json; EX=0.42857142857142855; complete=False
+Published 60e27c7f-8060-459b-b71c-07e6e3dfe64d: UC04-smoke, 8 cases, postgres, 02e285fa17630c9a37e74c7025086d403c8a23dd

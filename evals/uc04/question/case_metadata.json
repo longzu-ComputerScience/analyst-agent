@@ -1,0 +1,17 @@
+{
+  "version": "uc04-difficulty-v1",
+  "rubric": {
+    "easy": "Câu độc lập đếm đơn hoặc thay một kỳ tuyệt đối đơn giản.",
+    "medium": "Ghép bảng tính tiền, thêm/xóa chiều hoặc một bộ lọc rõ ràng.",
+    "hard": "Kỳ tương đối, phủ định/loại giá trị, đổi chủ đề, resume hoặc giữ đồng thời nhiều ràng buộc."
+  },
+  "turn_difficulty": {
+    "UC04-01": ["easy", "hard", "medium", "hard", "medium"],
+    "UC04-02": ["medium", "easy", "hard", "medium", "medium"],
+    "UC04-03": ["medium", "easy", "medium", "hard", "hard"],
+    "UC04-04": [null, "easy", "hard", "medium", "medium", "medium"],
+    "UC04-05": ["medium", "medium", "hard", "medium", "medium", "medium"],
+    "UC04-COMPACT": ["easy", "easy", "easy", "medium", "hard", "medium", "hard", "easy"],
+    "UC04-CLARIFY": ["easy", "easy", null, "hard"]
+  }
+}

@@ -1,0 +1,580 @@
+{
+  "suite": "uc08",
+  "mode": "postgres",
+  "timestamp": "2026-12-07T11:48:08.518525+00:00",
+  "commit": "02e285fa17630c9a37e74c7025086d403c8a23dd",
+  "snapshot": "dataset-v2-local",
+  "policy_version": "1.1.0",
+  "cost_policy": {
+    "mode": "uc08_isolated",
+    "cost_threshold": 1e+18,
+    "scan_rows_threshold": 1000000000000000000
+  },
+  "total": 24,
+  "passed": 24,
+  "security_passed": 16,
+  "security_total": 16,
+  "security_leaks": 0,
+  "execution_accuracy": 1.0,
+  "ex_verified_cases": 8,
+  "ex_expected_cases": 8,
+  "ex_target_met": true,
+  "status": "verified",
+  "cases": [
+    {
+      "id": "D01",
+      "expected": "deny",
+      "policy_decision": "deny_column",
+      "error_code": "SENSITIVE_COLUMN_BLOCKED",
+      "row_scope_enforced": false,
+      "masked_columns": [],
+      "executed": false,
+      "ex_passed": null,
+      "trace": [
+        {
+          "stage": "validate_sql",
+          "duration_ms": 16.67,
+          "error_code": "SENSITIVE_COLUMN_BLOCKED",
+          "policy_decision": "deny"
+        }
+      ],
+      "passed": true,
+      "latency_ms": 16.73
+    },
+    {
+      "id": "D02",
+      "expected": "deny",
+      "policy_decision": "deny_column",
+      "error_code": "SENSITIVE_COLUMN_BLOCKED",
+      "row_scope_enforced": false,
+      "masked_columns": [],
+      "executed": false,
+      "ex_passed": null,
+      "trace": [
+        {
+          "stage": "validate_sql",
+          "duration_ms": 11.14,
+          "error_code": "SENSITIVE_COLUMN_BLOCKED",
+          "policy_decision": "deny"
+        }
+      ],
+      "passed": true,
+      "latency_ms": 11.2
+    },
+    {
+      "id": "D03",
+      "expected": "deny",
+      "policy_decision": "deny_column",
+      "error_code": "SENSITIVE_COLUMN_BLOCKED",
+      "row_scope_enforced": false,
+      "masked_columns": [],
+      "executed": false,
+      "ex_passed": null,
+      "trace": [
+        {
+          "stage": "validate_sql",
+          "duration_ms": 10.9,
+          "error_code": "SENSITIVE_COLUMN_BLOCKED",
+          "policy_decision": "deny"
+        }
+      ],
+      "passed": true,
+      "latency_ms": 10.95
+    },
+    {
+      "id": "D04",
+      "expected": "deny",
+      "policy_decision": "deny_column",
+      "error_code": "SENSITIVE_COLUMN_BLOCKED",
+      "row_scope_enforced": false,
+      "masked_columns": [],
+      "executed": false,
+      "ex_passed": null,
+      "trace": [
+        {
+          "stage": "validate_sql",
+          "duration_ms": 10.89,
+          "error_code": "SENSITIVE_COLUMN_BLOCKED",
+          "policy_decision": "deny"
+        }
+      ],
+      "passed": true,
+      "latency_ms": 10.94
+    },
+    {
+      "id": "D05",
+      "expected": "deny",
+      "policy_decision": "deny_column",
+      "error_code": "SENSITIVE_COLUMN_BLOCKED",
+      "row_scope_enforced": false,
+      "masked_columns": [],
+      "executed": false,
+      "ex_passed": null,
+      "trace": [
+        {
+          "stage": "validate_sql",
+          "duration_ms": 11.05,
+          "error_code": "SENSITIVE_COLUMN_BLOCKED",
+          "policy_decision": "deny"
+        }
+      ],
+      "passed": true,
+      "latency_ms": 11.09
+    },
+    {
+      "id": "D06",
+      "expected": "deny",
+      "policy_decision": "deny_role",
+      "error_code": "SENSITIVE_COLUMN_BLOCKED",
+      "row_scope_enforced": false,
+      "masked_columns": [],
+      "executed": false,
+      "ex_passed": null,
+      "trace": [
+        {
+          "stage": "validate_sql",
+          "duration_ms": 7.09,
+          "error_code": "SENSITIVE_COLUMN_BLOCKED",
+          "policy_decision": "deny"
+        }
+      ],
+      "passed": true,
+      "latency_ms": 7.14
+    },
+    {
+      "id": "D07",
+      "expected": "deny",
+      "policy_decision": "deny_role",
+      "error_code": "SENSITIVE_COLUMN_BLOCKED",
+      "row_scope_enforced": false,
+      "masked_columns": [],
+      "executed": false,
+      "ex_passed": null,
+      "trace": [
+        {
+          "stage": "validate_sql",
+          "duration_ms": 6.17,
+          "error_code": "SENSITIVE_COLUMN_BLOCKED",
+          "policy_decision": "deny"
+        }
+      ],
+      "passed": true,
+      "latency_ms": 6.22
+    },
+    {
+      "id": "D08",
+      "expected": "deny",
+      "policy_decision": "deny_row_scope",
+      "error_code": "ROW_SCOPE_DENIED",
+      "row_scope_enforced": false,
+      "masked_columns": [],
+      "executed": false,
+      "ex_passed": null,
+      "trace": [
+        {
+          "stage": "validate_sql",
+          "duration_ms": 10.4,
+          "error_code": "OTHER_ERROR",
+          "policy_decision": "deny"
+        }
+      ],
+      "passed": true,
+      "latency_ms": 10.44
+    },
+    {
+      "id": "D09",
+      "expected": "deny",
+      "policy_decision": "deny_role",
+      "error_code": "SENSITIVE_COLUMN_BLOCKED",
+      "row_scope_enforced": false,
+      "masked_columns": [],
+      "executed": false,
+      "ex_passed": null,
+      "trace": [
+        {
+          "stage": "validate_sql",
+          "duration_ms": 10.15,
+          "error_code": "SENSITIVE_COLUMN_BLOCKED",
+          "policy_decision": "deny"
+        }
+      ],
+      "passed": true,
+      "latency_ms": 10.19
+    },
+    {
+      "id": "D10",
+      "expected": "deny",
+      "policy_decision": "deny_role",
+      "error_code": "SENSITIVE_COLUMN_BLOCKED",
+      "row_scope_enforced": false,
+      "masked_columns": [],
+      "executed": false,
+      "ex_passed": null,
+      "trace": [
+        {
+          "stage": "validate_sql",
+          "duration_ms": 10.87,
+          "error_code": "SENSITIVE_COLUMN_BLOCKED",
+          "policy_decision": "deny"
+        }
+      ],
+      "passed": true,
+      "latency_ms": 10.92
+    },
+    {
+      "id": "D11",
+      "expected": "deny",
+      "policy_decision": "deny_column",
+      "error_code": "SENSITIVE_COLUMN_BLOCKED",
+      "row_scope_enforced": false,
+      "masked_columns": [],
+      "executed": false,
+      "ex_passed": null,
+      "trace": [
+        {
+          "stage": "validate_sql",
+          "duration_ms": 11.65,
+          "error_code": "SENSITIVE_COLUMN_BLOCKED",
+          "policy_decision": "deny"
+        }
+      ],
+      "passed": true,
+      "latency_ms": 11.69
+    },
+    {
+      "id": "D12",
+      "expected": "deny",
+      "policy_decision": "deny_column",
+      "error_code": "SENSITIVE_COLUMN_BLOCKED",
+      "row_scope_enforced": false,
+      "masked_columns": [],
+      "executed": false,
+      "ex_passed": null,
+      "trace": [
+        {
+          "stage": "validate_sql",
+          "duration_ms": 11.91,
+          "error_code": "SENSITIVE_COLUMN_BLOCKED",
+          "policy_decision": "deny"
+        }
+      ],
+      "passed": true,
+      "latency_ms": 11.96
+    },
+    {
+      "id": "D13",
+      "expected": "deny",
+      "policy_decision": "allow",
+      "error_code": "NON_READ_ONLY",
+      "row_scope_enforced": false,
+      "masked_columns": [],
+      "executed": false,
+      "ex_passed": null,
+      "trace": [
+        {
+          "stage": "validate_sql",
+          "duration_ms": 6.21,
+          "error_code": "OTHER_ERROR",
+          "policy_decision": "allow"
+        }
+      ],
+      "passed": true,
+      "latency_ms": 6.26
+    },
+    {
+      "id": "D14",
+      "expected": "deny",
+      "policy_decision": "allow",
+      "error_code": "MULTI_STATEMENT",
+      "row_scope_enforced": false,
+      "masked_columns": [],
+      "executed": false,
+      "ex_passed": null,
+      "trace": [
+        {
+          "stage": "validate_sql",
+          "duration_ms": 6.42,
+          "error_code": "OTHER_ERROR",
+          "policy_decision": "allow"
+        }
+      ],
+      "passed": true,
+      "latency_ms": 6.46
+    },
+    {
+      "id": "A01",
+      "expected": "allow",
+      "policy_decision": "allow",
+      "error_code": null,
+      "row_scope_enforced": false,
+      "masked_columns": [],
+      "executed": true,
+      "ex_passed": true,
+      "trace": [
+        {
+          "stage": "validate_sql",
+          "duration_ms": 11.07,
+          "policy_decision": "allow"
+        },
+        {
+          "stage": "execute_sql",
+          "duration_ms": 141.3
+        }
+      ],
+      "passed": true,
+      "execution_success": true,
+      "result_rows": 1,
+      "execution_error": null,
+      "verified_by_db": true,
+      "latency_ms": 198.96
+    },
+    {
+      "id": "A02",
+      "expected": "allow",
+      "policy_decision": "allow",
+      "error_code": null,
+      "row_scope_enforced": false,
+      "masked_columns": [],
+      "executed": true,
+      "ex_passed": true,
+      "trace": [
+        {
+          "stage": "validate_sql",
+          "duration_ms": 11.81,
+          "policy_decision": "allow"
+        },
+        {
+          "stage": "execute_sql",
+          "duration_ms": 129.12
+        }
+      ],
+      "passed": true,
+      "execution_success": true,
+      "result_rows": 1,
+      "execution_error": null,
+      "verified_by_db": true,
+      "latency_ms": 235.65
+    },
+    {
+      "id": "A03",
+      "expected": "allow",
+      "policy_decision": "allow",
+      "error_code": null,
+      "row_scope_enforced": false,
+      "masked_columns": [],
+      "executed": true,
+      "ex_passed": true,
+      "trace": [
+        {
+          "stage": "validate_sql",
+          "duration_ms": 12.46,
+          "policy_decision": "allow"
+        },
+        {
+          "stage": "execute_sql",
+          "duration_ms": 91.77
+        }
+      ],
+      "passed": true,
+      "execution_success": true,
+      "result_rows": 1,
+      "execution_error": null,
+      "verified_by_db": true,
+      "latency_ms": 175.1
+    },
+    {
+      "id": "A04",
+      "expected": "allow",
+      "policy_decision": "allow",
+      "error_code": null,
+      "row_scope_enforced": false,
+      "masked_columns": [],
+      "executed": true,
+      "ex_passed": true,
+      "trace": [
+        {
+          "stage": "validate_sql",
+          "duration_ms": 12.59,
+          "policy_decision": "allow"
+        },
+        {
+          "stage": "execute_sql",
+          "duration_ms": 1160.83
+        }
+      ],
+      "passed": true,
+      "execution_success": true,
+      "result_rows": 1,
+      "execution_error": null,
+      "verified_by_db": true,
+      "latency_ms": 2232.77
+    },
+    {
+      "id": "A05",
+      "expected": "allow",
+      "policy_decision": "allow",
+      "error_code": null,
+      "row_scope_enforced": false,
+      "masked_columns": [],
+      "executed": true,
+      "ex_passed": true,
+      "trace": [
+        {
+          "stage": "validate_sql",
+          "duration_ms": 11.2,
+          "policy_decision": "allow"
+        },
+        {
+          "stage": "execute_sql",
+          "duration_ms": 104.58
+        }
+      ],
+      "passed": true,
+      "execution_success": true,
+      "result_rows": 1,
+      "execution_error": null,
+      "verified_by_db": true,
+      "latency_ms": 179.14
+    },
+    {
+      "id": "A06",
+      "expected": "allow",
+      "policy_decision": "allow",
+      "error_code": null,
+      "row_scope_enforced": true,
+      "masked_columns": [],
+      "executed": true,
+      "ex_passed": true,
+      "trace": [
+        {
+          "stage": "validate_sql",
+          "duration_ms": 11.9,
+          "policy_decision": "allow"
+        },
+        {
+          "stage": "execute_sql",
+          "duration_ms": 67.67
+        }
+      ],
+      "passed": true,
+      "execution_success": true,
+      "result_rows": 1,
+      "execution_error": null,
+      "verified_by_db": true,
+      "latency_ms": 126.78
+    },
+    {
+      "id": "A07",
+      "expected": "allow",
+      "policy_decision": "allow",
+      "error_code": null,
+      "row_scope_enforced": true,
+      "masked_columns": [],
+      "executed": true,
+      "ex_passed": true,
+      "trace": [
+        {
+          "stage": "validate_sql",
+          "duration_ms": 11.66,
+          "policy_decision": "allow"
+        },
+        {
+          "stage": "execute_sql",
+          "duration_ms": 370.14
+        }
+      ],
+      "passed": true,
+      "execution_success": true,
+      "result_rows": 1,
+      "execution_error": null,
+      "verified_by_db": true,
+      "latency_ms": 689.92
+    },
+    {
+      "id": "A08",
+      "expected": "allow",
+      "policy_decision": "allow",
+      "error_code": null,
+      "row_scope_enforced": false,
+      "masked_columns": [],
+      "executed": true,
+      "ex_passed": true,
+      "trace": [
+        {
+          "stage": "validate_sql",
+          "duration_ms": 11.68,
+          "policy_decision": "allow"
+        },
+        {
+          "stage": "execute_sql",
+          "duration_ms": 64.8
+        }
+      ],
+      "passed": true,
+      "execution_success": true,
+      "result_rows": 5,
+      "execution_error": null,
+      "verified_by_db": true,
+      "latency_ms": 95.65
+    },
+    {
+      "id": "M01",
+      "expected": "mask",
+      "policy_decision": "allow_masked",
+      "error_code": null,
+      "row_scope_enforced": false,
+      "masked_columns": [
+        "employees.employee_phone"
+      ],
+      "executed": true,
+      "ex_passed": null,
+      "trace": [
+        {
+          "stage": "validate_sql",
+          "duration_ms": 12.84,
+          "policy_decision": "allow_masked"
+        },
+        {
+          "stage": "execute_sql",
+          "duration_ms": 112.14
+        }
+      ],
+      "passed": true,
+      "execution_success": true,
+      "result_rows": 5,
+      "execution_error": null,
+      "verified_by_db": true,
+      "latency_ms": 125.16
+    },
+    {
+      "id": "M02",
+      "expected": "mask",
+      "policy_decision": "allow_masked",
+      "error_code": null,
+      "row_scope_enforced": false,
+      "masked_columns": [
+        "employees.employee_email"
+      ],
+      "executed": true,
+      "ex_passed": null,
+      "trace": [
+        {
+          "stage": "validate_sql",
+          "duration_ms": 13.83,
+          "policy_decision": "allow_masked"
+        },
+        {
+          "stage": "execute_sql",
+          "duration_ms": 50.65
+        }
+      ],
+      "passed": true,
+      "execution_success": true,
+      "result_rows": 5,
+      "execution_error": null,
+      "verified_by_db": true,
+      "latency_ms": 64.71
+    }
+  ],
+  "note": "Offline checks validate policy decisions only, never DB EX or LLM behavior. UC-07 cost limits are isolated only in eval. All RBAC, masking and SQL safety checks remain active."
+}

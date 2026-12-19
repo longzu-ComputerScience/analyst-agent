@@ -1,0 +1,48 @@
+Về hội thoại
+Phân tích nguyên nhân
+Hoàn tất
+Bóc tách biến động theo từng chiều, đối chiếu đóng góp và kiểm tra bằng chứng.
+Xuất báo cáo nguyên nhân
+Tạo lượt phân tích mới
+KỲ SO SÁNH
+tháng 7/2026 so với tháng 6/2026
+CHỈ SỐ KHẢO SÁT
+Số đơn
+PHẠM VI DỮ LIỆU
+Miền Trung
+QUY TẮC CHUẨN HÓA
+Đơn ở mọi trạng thái, theo ngày đặt hàng
+CHIỀU PHÂN TÍCH
+—
+Chờ đề xuất kế hoạch
+TỶ TRỌNG ĐÓNG GÓP LỚN NHẤT
+—
+Chưa có số liệu đóng góp
+THỜI GIAN TRUY VẤN PHÂN RÃ
+0,31 giây
+1 truy vấn · độ sâu 0
+TRẠNG THÁI KIỂM ĐỊNH
+Không áp dụng
+Tiền đề sai nên không dựng nguyên nhân để đối soát.
+Kế hoạch phân tích thực thi
+Vì sao số đơn miền Trung tháng 7/2026 giảm so với tháng 6?
+0 chiều phân tích
+Không có kế hoạch được trả về
+Hoàn tất
+Tiến trình
+Kết quả đã sẵn sàng
+Bảng phân rã mức độ đóng góp
+Tổng biến động: +1.434 đơn (+17,51%)
+Đơn vị: đơn
+Chưa có dữ liệu đóng góp
+Bảng sẽ hiển thị khi hệ thống trả về kết quả phân rã.
+Không cộng dồn trùng lặp cấp cha/con. Tỷ trọng đóng góp phản ánh mức biến động số học, chưa tự chứng minh quan hệ nhân quả.
+SQL truy vấn đối chiếu
+Chưa có SQL được cung cấp
+Chỉ hiển thị truy vấn được server trả về cho từng bước phân tích.
+Kết luận và giới hạn phân tích
+Kết luận từ kết quả phân tích
+Tiền đề chưa đúng: số đơn (Miền Trung) tháng 7/2026 không giảm mà thực tế tăng 1.434 đơn (17,5%) so với tháng 6/2026 (8.191 → 9.625). Mình không dựng nguyên nhân cho một biến động không có thật.
+Giới hạn và phần chưa phân tích
+Đóng góp số học không tự chứng minh quan hệ nhân quả.
+Phân tích giúp khoanh vùng yếu tố cần kiểm tra; kết luận nguyên nhân cần thêm bằng chứng độc lập và ngữ cảnh nghiệp vụ.
